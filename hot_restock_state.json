@@ -151,6 +151,20 @@
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Tin-Fall-ex-assorted/3478501",
         "fetch_via": "jina_reader"
       },
+      "3530351": {
+        "name": "Pokemon Mega Evolution Delta Reign Booster Bundle",
+        "price": null,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-Reign-Booster-Bundle/3530351",
+        "fetch_via": "preserved_previous_scan"
+      },
+      "3502023": {
+        "name": "Pokemon TCG Sylveon/Greninja ex Box 30th Celebration - assorted",
+        "price": null,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-SylveonGreninja-ex-Box-30th-Celebration-assorted/3502023",
+        "fetch_via": "preserved_previous_scan"
+      },
       "3530348": {
         "name": "Pokemon ex Box Sylveon 30th Celebration",
         "price": null,
@@ -177,20 +191,6 @@
         "price": 199.0,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-Reign-Blister-3-pack/3530352",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3530351": {
-        "name": "Pokemon Mega Evolution Delta Reign Booster Bundle",
-        "price": null,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-Reign-Booster-Bundle/3530351",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3502023": {
-        "name": "Pokemon TCG Sylveon/Greninja ex Box 30th Celebration - assorted",
-        "price": null,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-SylveonGreninja-ex-Box-30th-Celebration-assorted/3502023",
         "fetch_via": "preserved_previous_scan"
       },
       "3478497": {
@@ -1050,10 +1050,10 @@
     "proshop": {
       "backoff_level": 0,
       "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-11-28T16:13:30.352718+00:00",
-      "last_success_at": "2026-11-28T16:14:18.551394+00:00"
+      "generic_failures": 1,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-11-28T16:39:15.199224+00:00",
+      "last_success_at": "2026-11-28T16:38:17.433696+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1795883714.6186004,
+      "next_allowed_at": 1795884007.536277,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-11-28T16:31:14.618568+00:00"
+      "last_success_at": "2026-11-28T16:36:07.536247+00:00"
     }
   },
-  "updated_at": "2026-11-28T16:34:54.422803+00:00",
+  "updated_at": "2026-11-28T16:39:30.879186+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-11-28T16:31:13.415893+00:00"
+          "last_checked": "2026-11-28T16:36:06.655393+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1795883472.1472628,
+      "last_discovery_epoch": 1795883765.8619223,
       "last_full_discovery_epoch": 1795868078.0307293,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1180,19 +1180,19 @@
   },
   "proshop_detail_checks": {
     "3417744": 1795883358.175879,
-    "3447592": 1795882838.8267734,
+    "3447592": 1795883786.9467394,
     "3478496": 1795883559.5340931,
     "3478497": 1795883676.6635103,
     "3478498": 1795883246.5133057,
     "3519999": 1795883615.2323728,
     "3530350": 1795883449.4770846,
-    "3530351": 1795882838.8267734,
+    "3530351": 1795883786.9467394,
     "3530352": 1795883136.1266441,
-    "3530353": 1795882759.57541,
+    "3530353": 1795883732.1949267,
     "3421827": 1795883449.4770846,
     "3447590": 1795883136.1266441,
     "3478501": 1795883358.175879,
-    "3502023": 1795882759.57541,
+    "3502023": 1795883732.1949267,
     "3519996": 1795883505.7752943,
     "3530348": 1795883615.2323728,
     "3530349": 1795883676.6635103,
@@ -1215,15 +1215,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 5,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-11-28T16:34:36.663399+00:00",
-    "details_or_listings_count": 5
+    "checked_at": "2026-11-28T16:39:15.199128+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 5,
-  "proshop_last_usable_at": "2026-11-28T16:34:40.542867+00:00",
+  "proshop_last_usable_at": "2026-11-28T16:38:17.433708+00:00",
   "proshop_broad_next_index": 0
 }
