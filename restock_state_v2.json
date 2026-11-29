@@ -372,6 +372,13 @@
       "stock": "BESTILLINGSVARE",
       "url": "https://www.proshop.dk/Pokemon/Pokemon-Tin-Fall-ex-assorted/3478501",
       "fetch_via": "jina_reader"
+    },
+    "3478496": {
+      "name": "Pokemon TCG Mega Greninja ex Premium Collection",
+      "price": null,
+      "stock": "UDSOLGT",
+      "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Greninja-ex-Premium-Collection/3478496",
+      "fetch_via": "jina_verified_detail"
     }
   },
   "br": {
@@ -456,7 +463,7 @@
     "200279925": {
       "name": "Pokémon Battle Academy 2024",
       "price": 299.0,
-      "online_count": 140,
+      "online_count": 134,
       "online_stock": true,
       "is_exposed": true,
       "store_count": 32,
@@ -826,7 +833,7 @@
     "200279925": {
       "name": "Pokémon Battle Academy 2024",
       "price": 299.0,
-      "online_count": 140,
+      "online_count": 134,
       "online_stock": true,
       "is_exposed": true,
       "store_count": 19,
@@ -1046,7 +1053,7 @@
     "200279925": {
       "name": "Pokémon Battle Academy 2024",
       "price": 299.0,
-      "online_count": 140,
+      "online_count": 134,
       "online_stock": true,
       "is_exposed": true,
       "store_count": 1,
@@ -90719,7 +90726,7 @@
         "last_seen": "2026-11-25T23:34:01.244175+01:00"
       }
     },
-    "updated_at": "2026-11-29T01:02:45.100752+01:00"
+    "updated_at": "2026-11-29T01:08:06.749441+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -105177,21 +105184,21 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-11-29T00:01:28.185425+00:00",
+      "last_attempt": "2026-11-29T00:06:13.620354+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 1194,
+      "consecutive_failures": 1195,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "failed",
-      "last_attempt": "2026-11-29T00:01:28.310220+00:00",
-      "consecutive_failures": 1,
-      "last_error": "Proshop utilgængelig (Jina Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort; pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
-      "observed_count": null,
-      "last_success": "2026-11-28T23:56:16.651171+00:00",
-      "last_count": 5,
+      "status": "ok",
+      "last_attempt": "2026-11-29T00:06:18.805676+00:00",
+      "consecutive_failures": 0,
+      "last_error": "",
+      "observed_count": 6,
+      "last_success": "2026-11-29T00:06:18.805691+00:00",
+      "last_count": 6,
       "transport_status": "available",
       "coverage_status": "unverified",
       "category_count": 5
@@ -105286,11 +105293,11 @@
     },
     "nostalgic": {
       "status": "failed",
-      "last_attempt": "2026-11-29T00:02:01.015230+00:00",
+      "last_attempt": "2026-11-29T00:06:57.132988+00:00",
       "last_success": "2026-11-28T23:46:50.788579+00:00",
       "last_count": 44,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://nostalgiccollectibles.dk/wp-json/wc/store/v1/products?category=15&per_page=100&page=1&orderby=id&order=desc"
     },
     "andcards": {
@@ -105304,11 +105311,11 @@
     },
     "pokecards": {
       "status": "failed",
-      "last_attempt": "2026-11-29T00:02:16.030831+00:00",
+      "last_attempt": "2026-11-29T00:07:29.178535+00:00",
       "last_success": "2026-11-28T23:47:30.622490+00:00",
       "last_count": 1001,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://pokecards.dk/wp-json/wc/store/v1/products?category=16&per_page=100&page=1&orderby=id&order=desc"
     },
     "epicpanda": {
@@ -105331,11 +105338,11 @@
     },
     "nextlevel": {
       "status": "failed",
-      "last_attempt": "2026-11-29T00:02:44.245197+00:00",
+      "last_attempt": "2026-11-29T00:08:05.399502+00:00",
       "last_success": "2026-11-28T23:49:06.868124+00:00",
       "last_count": 29,
       "observed_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "mistænkeligt lavt produktantal: 0 < 5"
     },
     "symbizon": {
@@ -105403,11 +105410,11 @@
     },
     "pokemonsdk": {
       "status": "failed",
-      "last_attempt": "2026-11-29T00:02:16.766109+00:00",
+      "last_attempt": "2026-11-29T00:07:30.175685+00:00",
       "last_success": "2026-11-28T23:47:37.897865+00:00",
       "last_count": 822,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://www.pokemons.dk/wp-json/wc/store/v1/products?search=booster&per_page=100&page=1&orderby=id&order=desc"
     },
     "pocketmonster": {
@@ -105491,8 +105498,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-11-29T00:02:27.736586+00:00",
-      "consecutive_failures": 2881,
+      "last_attempt": "2026-11-29T00:07:42.757419+00:00",
+      "consecutive_failures": 2882,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -105500,8 +105507,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-11-29T00:02:28.643252+00:00",
-      "consecutive_failures": 9456,
+      "last_attempt": "2026-11-29T00:07:43.801900+00:00",
+      "consecutive_failures": 9457,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -105525,11 +105532,11 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-11-29T00:02:31.571586+00:00",
+      "last_attempt": "2026-11-29T00:07:47.781467+00:00",
       "last_success": "2026-11-28T23:48:50.426523+00:00",
       "last_count": 2273,
       "observed_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "mistænkeligt lavt produktantal: 0 < 20"
     },
     "faraos": {
@@ -118717,14 +118724,14 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1795910565,
+  "_last_full_scan_epoch": 1795910886,
   "proshop_detail_checks": {
     "3417744": 1795909275.7221894,
     "3447592": 1795910173.7108989,
-    "3478496": 1795907161.5575073,
+    "3478496": 1795910775.1331754,
     "3478497": 1795908965.415909,
     "3478498": 1795908965.415909,
-    "3519999": 1795905375.618027,
+    "3519999": 1795910775.1331754,
     "3530351": 1795710383.2611804,
     "3530352": 1795710737.468431,
     "3530353": 1795701641.7005248,
