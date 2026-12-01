@@ -1049,10 +1049,10 @@
     },
     "proshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1796161781.6231122,
-      "generic_failures": 2,
-      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
-      "last_failure_at": "2026-12-01T21:34:41.623084+00:00",
+      "next_allowed_at": 1796162749.7135963,
+      "generic_failures": 3,
+      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "last_failure_at": "2026-12-01T21:50:49.713583+00:00",
       "last_success_at": "2026-12-01T21:28:27.850111+00:00"
     },
     "br": {
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796161804.6555474,
+      "next_allowed_at": 1796162109.4533446,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-01T21:46:04.655518+00:00"
+      "last_success_at": "2026-12-01T21:51:09.453309+00:00"
     }
   },
-  "updated_at": "2026-12-01T21:49:39.702725+00:00",
+  "updated_at": "2026-12-01T21:54:43.914147+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-01T21:46:03.749560+00:00"
+          "last_checked": "2026-12-01T21:51:08.004240+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796161562.625199,
+      "last_discovery_epoch": 1796161866.9628966,
       "last_full_discovery_epoch": 1796151363.9921544,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1220,8 +1220,7 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-01T21:34:36.197439+00:00",
-    "details_or_listings_count": 0
+    "checked_at": "2026-12-01T21:50:49.713515+00:00"
   },
   "proshop_last_usable_count": 5,
   "proshop_last_usable_at": "2026-12-01T21:28:27.850146+00:00",
