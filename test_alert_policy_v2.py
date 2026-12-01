@@ -1,5 +1,5 @@
 import unittest
-from datetime import date
+from datetime import date, timedelta
 
 from alert_policy import (
     backup_retail_signal_allowed,
@@ -136,7 +136,7 @@ class RestockV2PolicyTests(unittest.TestCase):
             backup_retail_signal_allowed(
                 "Some New Set Booster Pack",
                 event="RESTOCK",
-                release_date="2026-09-01",
+                release_date=(date.today() - timedelta(days=5)).isoformat(),
             )
         )
 
