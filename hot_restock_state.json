@@ -123,39 +123,39 @@
       }
     },
     "proshop": {
-      "3530348": {
-        "name": "Pokemon ex Box Sylveon 30th Celebration",
-        "price": null,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-ex-Box-Sylveon-30th-Celebration/3530348",
-        "fetch_via": "jina_verified_detail"
-      },
-      "3421827": {
-        "name": "Pokemon TCG 2024 World Championships Deck",
-        "price": 329.0,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2024-World-Championships-Deck/3421827",
-        "fetch_via": "jina_verified_detail"
-      },
       "3519993": {
         "name": "Pokemon TCG Figure Collection 30th Celebration assorted",
         "price": null,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Figure-Collection-30th-Celebration-assorted/3519993",
-        "fetch_via": "preserved_previous_scan"
+        "fetch_via": "jina_reader"
       },
       "3478501": {
         "name": "Pokemon Tin Fall ex assorted",
         "price": null,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Tin-Fall-ex-assorted/3478501",
-        "fetch_via": "preserved_previous_scan"
+        "fetch_via": "jina_reader"
       },
       "3530350": {
         "name": "Pokemon Mega Evolution Delta reign Elite Trainer Box",
         "price": null,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-reign-Elite-Trainer-Box/3530350",
+        "fetch_via": "jina_reader"
+      },
+      "3530348": {
+        "name": "Pokemon ex Box Sylveon 30th Celebration",
+        "price": null,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-ex-Box-Sylveon-30th-Celebration/3530348",
+        "fetch_via": "preserved_previous_scan"
+      },
+      "3421827": {
+        "name": "Pokemon TCG 2024 World Championships Deck",
+        "price": 329.0,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2024-World-Championships-Deck/3421827",
         "fetch_via": "preserved_previous_scan"
       },
       "3417744": {
@@ -1048,12 +1048,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 3,
-      "next_allowed_at": 1796159147.5652633,
-      "generic_failures": 4,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "backoff_level": 2,
+      "next_allowed_at": 1796159499.7009063,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-01T20:50:47.565257+00:00",
-      "last_success_at": "2026-12-01T20:39:22.429784+00:00"
+      "last_success_at": "2026-12-01T21:06:39.700887+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796159121.9785974,
+      "next_allowed_at": 1796159394.4023874,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-01T21:01:21.978567+00:00"
+      "last_success_at": "2026-12-01T21:05:54.402355+00:00"
     }
   },
-  "updated_at": "2026-12-01T21:04:55.994630+00:00",
+  "updated_at": "2026-12-01T21:09:31.070888+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-01T21:01:20.997386+00:00"
+          "last_checked": "2026-12-01T21:05:53.358551+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796158880.263139,
+      "last_discovery_epoch": 1796159152.313029,
       "last_full_discovery_epoch": 1796151363.9921544,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1180,7 +1180,7 @@
   },
   "proshop_detail_checks": {
     "3417744": 1796157501.7419558,
-    "3447592": 1796157059.8366213,
+    "3447592": 1796159194.964027,
     "3478496": 1796157862.4437006,
     "3478497": 1796157112.9136918,
     "3478498": 1796157221.2532055,
@@ -1196,11 +1196,11 @@
     "3519996": 1796157862.4437006,
     "3530348": 1796157556.744097,
     "3530349": 1796157166.0990272,
-    "3519993": 1796157059.8366213,
+    "3519993": 1796159194.964027,
     "3519997": 1796157641.7949295,
     "3519992": 1796157393.3244712
   },
-  "proshop_broad_attempt_at": 1796157696.6983514,
+  "proshop_broad_attempt_at": 1796159193.505781,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1215,14 +1215,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
+    "transport_status": "available",
+    "primary_count": 4,
     "broad_count": 0,
-    "checked_at": "2026-12-01T20:50:47.565229+00:00"
+    "checked_at": "2026-12-01T21:06:34.963774+00:00",
+    "details_or_listings_count": 4
   },
-  "proshop_last_usable_count": 2,
-  "proshop_last_usable_at": "2026-12-01T20:39:22.429808+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_last_usable_count": 4,
+  "proshop_last_usable_at": "2026-12-01T21:06:39.700930+00:00",
+  "proshop_broad_next_index": 1
 }
