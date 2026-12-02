@@ -91231,7 +91231,7 @@
         "last_seen": "2026-12-01T21:19:22.343850+01:00"
       }
     },
-    "updated_at": "2026-12-02T21:24:05.095266+01:00"
+    "updated_at": "2026-12-02T21:28:35.023429+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -105834,18 +105834,18 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-02T20:21:13.413260+00:00",
+      "last_attempt": "2026-12-02T20:26:00.691338+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 2075,
+      "consecutive_failures": 2076,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
       "status": "failed",
-      "last_attempt": "2026-12-02T20:21:17.623957+00:00",
-      "consecutive_failures": 1,
-      "last_error": "Proshop utilgængelig (Jina Reader: Jina Reader returned too little raw Proshop data (0 product links); pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
+      "last_attempt": "2026-12-02T20:26:00.834061+00:00",
+      "consecutive_failures": 2,
+      "last_error": "Proshop utilgængelig (Jina Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort; pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
       "observed_count": null,
       "last_success": "2026-12-02T20:16:17.120531+00:00",
       "last_count": 5,
@@ -105952,11 +105952,11 @@
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-02T20:22:26.858857+00:00",
+      "last_attempt": "2026-12-02T20:27:11.243565+00:00",
       "last_success": "2026-12-02T20:02:44.967987+00:00",
       "last_count": 280,
       "observed_count": null,
-      "consecutive_failures": 4,
+      "consecutive_failures": 5,
       "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
@@ -106148,8 +106148,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-02T20:22:55.352273+00:00",
-      "consecutive_failures": 3762,
+      "last_attempt": "2026-12-02T20:27:40.997196+00:00",
+      "consecutive_failures": 3763,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -106157,8 +106157,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-02T20:22:56.247447+00:00",
-      "consecutive_failures": 10337,
+      "last_attempt": "2026-12-02T20:27:41.841442+00:00",
+      "consecutive_failures": 10338,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -106182,12 +106182,12 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-12-02T20:23:48.677572+00:00",
+      "last_attempt": "2026-12-02T20:28:19.860341+00:00",
       "last_success": "2026-12-02T20:14:45.974660+00:00",
       "last_count": 2273,
       "observed_count": null,
-      "consecutive_failures": 1,
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=24"
+      "consecutive_failures": 2,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=4"
     },
     "faraos": {
       "status": "ok",
@@ -119462,7 +119462,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796243045,
+  "_last_full_scan_epoch": 1796243315,
   "proshop_detail_checks": {
     "3417744": 1796242573.2068982,
     "3447592": 1796240784.8017883,
