@@ -149,7 +149,7 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2-pack-Booster/3478497",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3530352": {
         "name": "Pokemon Mega Evolution Delta Reign Blister 3-pack",
@@ -535,7 +535,7 @@
           },
           "1659": {
             "name": "Bilka Esbjerg",
-            "stock": 3
+            "stock": 2
           }
         },
         "quantity_limit": 6,
@@ -1041,19 +1041,19 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1796223255.0947542,
-      "generic_failures": 653,
+      "next_allowed_at": 1796224158.3671687,
+      "generic_failures": 654,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-02T14:39:15.094725+00:00",
+      "last_failure_at": "2026-12-02T14:54:18.367141+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-02T14:48:35.268200+00:00",
-      "last_success_at": "2026-12-02T14:49:29.302867+00:00"
+      "backoff_level": 1,
+      "next_allowed_at": 1796223271.350181,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-02T14:52:31.350168+00:00",
+      "last_success_at": "2026-12-02T14:50:41.215750+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796223015.8155773,
+      "next_allowed_at": 1796223304.0000293,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-02T14:46:15.815545+00:00"
+      "last_success_at": "2026-12-02T14:51:03.999997+00:00"
     }
   },
-  "updated_at": "2026-12-02T14:49:45.841390+00:00",
+  "updated_at": "2026-12-02T14:54:33.782075+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-02T14:46:14.892722+00:00"
+          "last_checked": "2026-12-02T14:51:03.033712+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796222773.7753067,
+      "last_discovery_epoch": 1796223061.9765399,
       "last_full_discovery_epoch": 1796217070.7143354,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1200,7 +1200,7 @@
     "3519997": 1796222655.2090347,
     "3519992": 1796222545.0638657
   },
-  "proshop_broad_attempt_at": 1796222745.313977,
+  "proshop_broad_attempt_at": 1796223095.348025,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1215,15 +1215,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 4,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-02T14:49:25.258198+00:00",
-    "details_or_listings_count": 5
+    "checked_at": "2026-12-02T14:52:31.350070+00:00",
+    "details_or_listings_count": 0
   },
-  "proshop_last_usable_count": 5,
-  "proshop_last_usable_at": "2026-12-02T14:49:29.302892+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_last_usable_count": 4,
+  "proshop_last_usable_at": "2026-12-02T14:50:41.215770+00:00",
+  "proshop_broad_next_index": 1
 }
