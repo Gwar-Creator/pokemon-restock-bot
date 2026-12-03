@@ -35232,7 +35232,7 @@
         "name": "Booster Bundle (6 stk. booster packs) – SV10.5 Black Bolt",
         "game": "POKÉMON",
         "price": 999.99,
-        "in_stock": true,
+        "in_stock": false,
         "preorder": false,
         "url": "https://pokecards.dk/vare/booster-bundle-6-stk-booster-packs-sv10-5-black-bolt/"
       },
@@ -41738,7 +41738,7 @@
         "name": "Booster Bundle (6 stk. booster packs) – SV10.5 Black Bolt",
         "game": "POKÉMON",
         "price": 999.99,
-        "in_stock": true,
+        "in_stock": false,
         "preorder": false,
         "url": "https://www.pokemons.dk/product/booster-bundle-6-stk-booster-packs-sv10-5-black-bolt/"
       },
@@ -77634,9 +77634,9 @@
         "set": "Black Bolt",
         "type": "BOOSTER BUNDLE",
         "price": 999.99,
-        "in_stock": true,
+        "in_stock": false,
         "url": "https://pokecards.dk/vare/booster-bundle-6-stk-booster-packs-sv10-5-black-bolt/",
-        "last_seen": "2026-10-26T14:04:09.914614+01:00"
+        "last_seen": "2026-12-03T15:48:29.631035+01:00"
       },
       "436203dab0962962c76239186f6ea7d5": {
         "source": "pokecards",
@@ -78402,9 +78402,9 @@
         "set": "Black Bolt",
         "type": "BOOSTER BUNDLE",
         "price": 999.99,
-        "in_stock": true,
+        "in_stock": false,
         "url": "https://www.pokemons.dk/product/booster-bundle-6-stk-booster-packs-sv10-5-black-bolt/",
-        "last_seen": "2026-10-26T14:04:09.914614+01:00"
+        "last_seen": "2026-12-03T15:48:29.631035+01:00"
       },
       "ee73e8c24bd11fd7b59ce11cb05d8b5a": {
         "source": "pokemonsdk",
@@ -91271,7 +91271,7 @@
         "last_seen": "2026-12-03T14:14:43.871113+01:00"
       }
     },
-    "updated_at": "2026-12-03T15:44:21.313716+01:00"
+    "updated_at": "2026-12-03T15:48:29.631035+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -105982,17 +105982,17 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-03T14:41:16.565889+00:00",
+      "last_attempt": "2026-12-03T14:46:12.596098+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 2295,
+      "consecutive_failures": 2296,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
       "status": "failed",
-      "last_attempt": "2026-12-03T14:41:20.683845+00:00",
-      "consecutive_failures": 2,
+      "last_attempt": "2026-12-03T14:46:16.408850+00:00",
+      "consecutive_failures": 3,
       "last_error": "Proshop utilgængelig (Jina Reader: Jina Reader returned too little raw Proshop data (0 product links); pokemon-kort: HTTP 403; Pokemon fallback: 200 men ingen TCG-produkter parsed)",
       "observed_count": null,
       "last_success": "2026-12-03T14:31:42.893817+00:00",
@@ -106100,11 +106100,11 @@
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-03T14:42:38.041643+00:00",
+      "last_attempt": "2026-12-03T14:47:24.955732+00:00",
       "last_success": "2026-12-03T14:12:06.061838+00:00",
       "last_count": 273,
       "observed_count": null,
-      "consecutive_failures": 4,
+      "consecutive_failures": 5,
       "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
@@ -106296,17 +106296,17 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-03T14:43:53.367653+00:00",
-      "consecutive_failures": 3982,
-      "last_error": "HTTPSConnectionPool(host='pokemonportalen.dk', port=443): Read timed out. (read timeout=30)",
-      "observed_count": null,
+      "last_attempt": "2026-12-03T14:48:02.697228+00:00",
+      "consecutive_failures": 3983,
+      "last_error": "mistænkeligt lavt produktantal: 0 < 10",
+      "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
       "last_count": 192
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-03T14:43:54.512509+00:00",
-      "consecutive_failures": 10557,
+      "last_attempt": "2026-12-03T14:48:03.690977+00:00",
+      "consecutive_failures": 10558,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -106330,12 +106330,12 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-12-03T14:44:02.482203+00:00",
+      "last_attempt": "2026-12-03T14:48:11.895053+00:00",
       "last_success": "2026-12-03T14:09:00.243198+00:00",
       "last_count": 2273,
       "observed_count": null,
-      "consecutive_failures": 6,
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=5"
+      "consecutive_failures": 7,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=2"
     },
     "faraos": {
       "status": "ok",
@@ -119637,7 +119637,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796309061,
+  "_last_full_scan_epoch": 1796309309,
   "proshop_detail_checks": {
     "3417744": 1796308296.1866589,
     "3447592": 1796304972.9750886,
