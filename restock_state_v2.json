@@ -70656,14 +70656,6 @@
         "preorder": false,
         "url": "https://www.hyggeonkel.dk/produkt/lorcana-archazias-island-single-player-deck-amethyst-steel"
       },
-      "1a4ecc7767041a1bea2d": {
-        "name": "Disney Lorcana: Azurite Sea (Set 6) - Booster Pack",
-        "game": "LORCANA",
-        "price": 54.95,
-        "in_stock": false,
-        "preorder": false,
-        "url": "https://www.hyggeonkel.dk/produkt/lorcana-azurite-sea-booster-pack"
-      },
       "dca60fc8fe10b112ea70": {
         "name": "Disney Lorcana: Azurite Sea (Set 6) - Emerald & Sapphire - Starter Deck",
         "game": "LORCANA",
@@ -70671,6 +70663,14 @@
         "in_stock": false,
         "preorder": false,
         "url": "https://www.hyggeonkel.dk/produkt/lorcana-azurite-sea-single-player-deck-emerald-sapphire"
+      },
+      "1a4ecc7767041a1bea2d": {
+        "name": "Disney Lorcana: Azurite Sea (Set 6) - Booster Pack",
+        "game": "LORCANA",
+        "price": 54.95,
+        "in_stock": false,
+        "preorder": false,
+        "url": "https://www.hyggeonkel.dk/produkt/lorcana-azurite-sea-booster-pack"
       },
       "2b48c63681cb42bfb44d": {
         "name": "Disney Lorcana: Azurite Sea (Set 6) - Booster Display",
@@ -91183,7 +91183,7 @@
         "last_seen": "2026-12-01T21:19:22.343850+01:00"
       }
     },
-    "updated_at": "2026-12-03T06:59:00.880581+01:00"
+    "updated_at": "2026-12-03T07:04:43.743426+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -105831,19 +105831,19 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-03T05:56:07.596635+00:00",
+      "last_attempt": "2026-12-03T06:01:48.941574+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 2190,
+      "consecutive_failures": 2191,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "ok",
-      "last_attempt": "2026-12-03T05:56:13.559544+00:00",
-      "consecutive_failures": 0,
-      "last_error": "",
-      "observed_count": 4,
+      "status": "failed",
+      "last_attempt": "2026-12-03T06:01:49.423817+00:00",
+      "consecutive_failures": 1,
+      "last_error": "Proshop utilgængelig (Jina Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort; pokemon-kort: HTTP 403; Pokemon fallback: 200 men ingen TCG-produkter parsed)",
+      "observed_count": null,
       "last_success": "2026-12-03T05:56:13.559560+00:00",
       "last_count": 4,
       "transport_status": "available",
@@ -106145,8 +106145,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-03T05:57:41.945070+00:00",
-      "consecutive_failures": 3877,
+      "last_attempt": "2026-12-03T06:03:29.784497+00:00",
+      "consecutive_failures": 3878,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -106154,8 +106154,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-03T05:57:42.932955+00:00",
-      "consecutive_failures": 10452,
+      "last_attempt": "2026-12-03T06:03:31.418896+00:00",
+      "consecutive_failures": 10453,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -106178,13 +106178,13 @@
       "observed_count": 0
     },
     "kelz0r": {
-      "status": "ok",
-      "last_attempt": "2026-12-03T02:08:46.859708+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-03T06:04:24.053384+00:00",
       "last_success": "2026-12-03T02:08:46.859729+00:00",
       "last_count": 2273,
-      "observed_count": 2273,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=17"
     },
     "faraos": {
       "status": "ok",
@@ -119466,7 +119466,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796277541,
+  "_last_full_scan_epoch": 1796277883,
   "proshop_detail_checks": {
     "3417744": 1796277068.8652203,
     "3447592": 1796277370.3569725,
