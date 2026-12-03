@@ -291,7 +291,7 @@
         "online_stock": false,
         "is_exposed": true,
         "store_count": 17,
-        "kolding_stock": 17,
+        "kolding_stock": 14,
         "esbjerg_stock": 0,
         "quantity_limit": 6,
         "sku": "11398799-EA",
@@ -1041,18 +1041,18 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1796308765.3759024,
-      "generic_failures": 741,
+      "next_allowed_at": 1796309740.2834234,
+      "generic_failures": 742,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-03T14:24:25.375870+00:00",
+      "last_failure_at": "2026-12-03T14:40:40.283399+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1796308840.9286125,
-      "generic_failures": 2,
+      "backoff_level": 3,
+      "next_allowed_at": 1796309805.4386628,
+      "generic_failures": 3,
       "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
-      "last_failure_at": "2026-12-03T14:35:40.928579+00:00",
+      "last_failure_at": "2026-12-03T14:41:45.438633+00:00",
       "last_success_at": "2026-12-03T14:31:59.980503+00:00"
     },
     "br": {
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796308799.0132313,
+      "next_allowed_at": 1796309103.2273798,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-03T14:35:59.013172+00:00"
+      "last_success_at": "2026-12-03T14:41:03.227347+00:00"
     }
   },
-  "updated_at": "2026-12-03T14:39:28.892456+00:00",
+  "updated_at": "2026-12-03T14:44:36.026325+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-03T14:35:57.827047+00:00"
+          "last_checked": "2026-12-03T14:41:02.445635+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796308556.8177776,
+      "last_discovery_epoch": 1796308861.4491153,
       "last_full_discovery_epoch": 1796303822.637467,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1195,12 +1195,12 @@
     "3502023": 1796307950.64598,
     "3519996": 1796306136.422283,
     "3530348": 1796308537.0314,
-    "3530349": 1796306136.422283,
-    "3519993": 1796306059.0276637,
+    "3530349": 1796308901.0917265,
+    "3519993": 1796308901.0917265,
     "3519997": 1796308315.9457889,
     "3519992": 1796308537.0314
   },
-  "proshop_broad_attempt_at": 1796308261.0708973,
+  "proshop_broad_attempt_at": 1796308897.9693508,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1220,10 +1220,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-03T14:35:37.031154+00:00",
+    "checked_at": "2026-12-03T14:41:41.091525+00:00",
     "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 1,
   "proshop_last_usable_at": "2026-12-03T14:31:59.980536+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_broad_next_index": 0
 }
