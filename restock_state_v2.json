@@ -70696,14 +70696,6 @@
         "preorder": false,
         "url": "https://www.hyggeonkel.dk/produkt/lorcana-archazias-island-single-player-deck-amethyst-steel"
       },
-      "1a4ecc7767041a1bea2d": {
-        "name": "Disney Lorcana: Azurite Sea (Set 6) - Booster Pack",
-        "game": "LORCANA",
-        "price": 54.95,
-        "in_stock": false,
-        "preorder": false,
-        "url": "https://www.hyggeonkel.dk/produkt/lorcana-azurite-sea-booster-pack"
-      },
       "dca60fc8fe10b112ea70": {
         "name": "Disney Lorcana: Azurite Sea (Set 6) - Emerald & Sapphire - Starter Deck",
         "game": "LORCANA",
@@ -70711,6 +70703,14 @@
         "in_stock": false,
         "preorder": false,
         "url": "https://www.hyggeonkel.dk/produkt/lorcana-azurite-sea-single-player-deck-emerald-sapphire"
+      },
+      "1a4ecc7767041a1bea2d": {
+        "name": "Disney Lorcana: Azurite Sea (Set 6) - Booster Pack",
+        "game": "LORCANA",
+        "price": 54.95,
+        "in_stock": false,
+        "preorder": false,
+        "url": "https://www.hyggeonkel.dk/produkt/lorcana-azurite-sea-booster-pack"
       },
       "2b48c63681cb42bfb44d": {
         "name": "Disney Lorcana: Azurite Sea (Set 6) - Booster Display",
@@ -91271,7 +91271,7 @@
         "last_seen": "2026-12-03T14:14:43.871113+01:00"
       }
     },
-    "updated_at": "2026-12-03T15:19:56.391129+01:00"
+    "updated_at": "2026-12-03T15:25:29.303993+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -105982,11 +105982,11 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-03T14:16:22.518006+00:00",
+      "last_attempt": "2026-12-03T14:21:09.125249+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 2290,
+      "consecutive_failures": 2291,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
@@ -106216,13 +106216,13 @@
       "last_error": ""
     },
     "pocketmonster": {
-      "status": "ok",
-      "last_attempt": "2026-12-03T12:26:40.813275+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-03T14:24:09.823310+00:00",
       "last_success": "2026-12-03T12:26:40.813292+00:00",
       "last_count": 115,
-      "observed_count": 115,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "HTTPSConnectionPool(host='pocketmonster.dk', port=443): Read timed out. (read timeout=30)"
     },
     "cardstorecph": {
       "status": "retired",
@@ -106296,8 +106296,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-03T14:18:54.440493+00:00",
-      "consecutive_failures": 3977,
+      "last_attempt": "2026-12-03T14:24:16.368898+00:00",
+      "consecutive_failures": 3978,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -106305,8 +106305,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-03T14:18:56.003211+00:00",
-      "consecutive_failures": 10552,
+      "last_attempt": "2026-12-03T14:24:17.483497+00:00",
+      "consecutive_failures": 10553,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -106330,12 +106330,12 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-12-03T14:19:36.314353+00:00",
+      "last_attempt": "2026-12-03T14:25:13.341246+00:00",
       "last_success": "2026-12-03T14:09:00.243198+00:00",
       "last_count": 2273,
       "observed_count": null,
-      "consecutive_failures": 1,
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-tins-andet-c-187_457.html?currency=DKK&page=7"
+      "consecutive_failures": 2,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-tins-andet-c-187_457.html?currency=DKK&page=29"
     },
     "faraos": {
       "status": "ok",
@@ -119637,7 +119637,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796307596,
+  "_last_full_scan_epoch": 1796307929,
   "proshop_detail_checks": {
     "3417744": 1796304070.7308435,
     "3447592": 1796304972.9750886,
@@ -119649,9 +119649,9 @@
     "3530352": 1795955764.7855225,
     "3530353": 1796304698.1213295,
     "3421827": 1794599166.5642803,
-    "3447590": 1796303770.2020433,
+    "3447590": 1796307670.7366512,
     "3478501": 1796212901.231989,
-    "3530350": 1796303770.2020433,
+    "3530350": 1796307670.7366512,
     "3519993": 1796304698.1213295,
     "3519997": 1795119075.9466813,
     "3519996": 1795781770.3146296,
