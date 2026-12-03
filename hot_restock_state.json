@@ -144,6 +144,20 @@
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Figure-Collection-30th-Celebration-assorted/3519993",
         "fetch_via": "jina_reader"
       },
+      "3478496": {
+        "name": "Pokemon TCG Mega Greninja ex Premium Collection",
+        "price": 499.0,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Greninja-ex-Premium-Collection/3478496",
+        "fetch_via": "jina_verified_detail"
+      },
+      "3502023": {
+        "name": "Pokemon TCG Sylveon/Greninja ex Box 30th Celebration - assorted",
+        "price": null,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-SylveonGreninja-ex-Box-30th-Celebration-assorted/3502023",
+        "fetch_via": "jina_verified_detail"
+      },
       "3417744": {
         "name": "Pokemon TCG Mega Charizard X ex Ultra-Premium Collection",
         "price": null,
@@ -165,13 +179,6 @@
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2-pack-Booster/3478497",
         "fetch_via": "preserved_previous_scan"
       },
-      "3478496": {
-        "name": "Pokemon TCG Mega Greninja ex Premium Collection",
-        "price": 499.0,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Greninja-ex-Premium-Collection/3478496",
-        "fetch_via": "preserved_previous_scan"
-      },
       "3421827": {
         "name": "Pokemon TCG 2024 World Championships Deck",
         "price": 329.0,
@@ -184,13 +191,6 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Ex-Box-Greninja-30th-Celebration/3530349",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3502023": {
-        "name": "Pokemon TCG Sylveon/Greninja ex Box 30th Celebration - assorted",
-        "price": null,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-SylveonGreninja-ex-Box-30th-Celebration-assorted/3502023",
         "fetch_via": "preserved_previous_scan"
       },
       "3530352": {
@@ -1048,12 +1048,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 3,
-      "next_allowed_at": 1796307874.0150876,
-      "generic_failures": 4,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "backoff_level": 2,
+      "next_allowed_at": 1796308255.5331392,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-03T14:09:34.015079+00:00",
-      "last_success_at": "2026-12-03T13:58:24.321357+00:00"
+      "last_success_at": "2026-12-03T14:25:55.533123+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796307902.5159929,
+      "next_allowed_at": 1796308217.0803947,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-03T14:21:02.515959+00:00"
+      "last_success_at": "2026-12-03T14:26:17.080362+00:00"
     }
   },
-  "updated_at": "2026-12-03T14:24:39.287173+00:00",
+  "updated_at": "2026-12-03T14:29:42.919002+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-03T14:21:01.346429+00:00"
+          "last_checked": "2026-12-03T14:26:16.163808+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796307660.2413495,
+      "last_discovery_epoch": 1796307975.3178637,
       "last_full_discovery_epoch": 1796303822.637467,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1181,7 +1181,7 @@
   "proshop_detail_checks": {
     "3417744": 1796306191.338546,
     "3447592": 1796305838.965679,
-    "3478496": 1796305654.4193063,
+    "3478496": 1796307950.64598,
     "3478497": 1796305895.5842164,
     "3478498": 1796305949.3966768,
     "3519999": 1796306191.338546,
@@ -1192,7 +1192,7 @@
     "3421827": 1796306246.4529998,
     "3447590": 1796306059.0276637,
     "3478501": 1796305949.3966768,
-    "3502023": 1796305654.4193063,
+    "3502023": 1796307950.64598,
     "3519996": 1796306136.422283,
     "3530348": 1796306006.6776435,
     "3530349": 1796306136.422283,
@@ -1200,7 +1200,7 @@
     "3519997": 1796305895.5842164,
     "3519992": 1796306006.6776435
   },
-  "proshop_broad_attempt_at": 1796306357.5721903,
+  "proshop_broad_attempt_at": 1796307946.0618007,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1215,14 +1215,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
+    "transport_status": "available",
+    "primary_count": 4,
     "broad_count": 0,
-    "checked_at": "2026-12-03T14:09:34.015044+00:00"
+    "checked_at": "2026-12-03T14:25:50.645732+00:00",
+    "details_or_listings_count": 6
   },
-  "proshop_last_usable_count": 4,
-  "proshop_last_usable_at": "2026-12-03T13:58:24.321383+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_last_usable_count": 6,
+  "proshop_last_usable_at": "2026-12-03T14:25:55.533157+00:00",
+  "proshop_broad_next_index": 1
 }
