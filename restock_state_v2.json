@@ -339,35 +339,39 @@
   },
   "proshop": {
     "3530353": {
-      "name": "Pokemon Mega Evolution Delta Reign Booster (box with 36 booster packs)",
+      "name": "Pokemon Mega Evolution Delta Reign Booster box with 36 booster packs",
       "price": 1749.0,
       "stock": "PÅ LAGER",
       "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-Reign-Booster-box-with-36-booster-packs/3530353",
-      "fetch_via": "jina_verified_detail"
-    },
-    "3530349": {
-      "name": "Pokemon Ex Box Greninja 30th Celebration",
-      "price": null,
-      "stock": "BESTILLINGSVARE",
-      "url": "https://www.proshop.dk/Pokemon/Pokemon-Ex-Box-Greninja-30th-Celebration/3530349"
+      "fetch_via": "jina_reader"
     },
     "3530350": {
       "name": "Pokemon Mega Evolution Delta reign Elite Trainer Box",
       "price": null,
       "stock": "BESTILLINGSVARE",
-      "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-reign-Elite-Trainer-Box/3530350"
+      "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-reign-Elite-Trainer-Box/3530350",
+      "fetch_via": "jina_reader"
     },
     "3519993": {
       "name": "Pokemon TCG Figure Collection 30th Celebration assorted",
       "price": null,
       "stock": "BESTILLINGSVARE",
-      "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Figure-Collection-30th-Celebration-assorted/3519993"
+      "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Figure-Collection-30th-Celebration-assorted/3519993",
+      "fetch_via": "jina_reader"
     },
     "3447590": {
       "name": "Pokemon TCG Mega Lucario ex League Battle Deck",
       "price": null,
       "stock": "BESTILLINGSVARE",
-      "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Lucario-ex-League-Battle-Deck/3447590"
+      "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Lucario-ex-League-Battle-Deck/3447590",
+      "fetch_via": "jina_reader"
+    },
+    "3478497": {
+      "name": "Pokemon TCG 2-pack Booster",
+      "price": null,
+      "stock": "UDSOLGT",
+      "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2-pack-Booster/3478497",
+      "fetch_via": "jina_verified_detail"
     }
   },
   "br": {
@@ -89961,13 +89965,13 @@
         "source": "proshop",
         "shop": "PROSHOP",
         "raw_id": "3530353",
-        "name": "Pokemon Mega Evolution Delta Reign Booster (box with 36 booster packs)",
+        "name": "Pokemon Mega Evolution Delta Reign Booster box with 36 booster packs",
         "set": "Mega Evolution",
         "type": "BOOSTER BOX",
         "price": 1749.0,
         "in_stock": true,
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-Reign-Booster-box-with-36-booster-packs/3530353",
-        "last_seen": "2026-12-03T17:44:27.747183+01:00"
+        "last_seen": "2026-12-03T17:54:20.314505+01:00"
       },
       "6fe798cadf247b01305dc02f93eb855e": {
         "source": "cardx",
@@ -91266,7 +91270,7 @@
         "last_seen": "2026-12-03T14:14:43.871113+01:00"
       }
     },
-    "updated_at": "2026-12-03T17:49:36.851984+01:00"
+    "updated_at": "2026-12-03T17:54:20.314505+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -105977,24 +105981,24 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-03T16:46:09.583796+00:00",
+      "last_attempt": "2026-12-03T16:51:16.571725+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 2320,
+      "consecutive_failures": 2321,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "failed",
-      "last_attempt": "2026-12-03T16:46:11.300811+00:00",
-      "consecutive_failures": 1,
-      "last_error": "Proshop utilgængelig (Jina Reader: Jina Reader returned too little raw Proshop data (0 product links); pokemon-kort: HTTP 403; Pokemon fallback: 200 men ingen TCG-produkter parsed)",
-      "observed_count": null,
-      "last_success": "2026-12-03T16:36:18.902745+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-03T16:51:22.752818+00:00",
+      "consecutive_failures": 0,
+      "last_error": "",
+      "observed_count": 5,
+      "last_success": "2026-12-03T16:51:22.752842+00:00",
       "last_count": 5,
       "transport_status": "available",
       "coverage_status": "unverified",
-      "category_count": 5
+      "category_count": 4
     },
     "br": {
       "status": "ok",
@@ -106095,11 +106099,11 @@
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-03T16:47:41.400581+00:00",
+      "last_attempt": "2026-12-03T16:52:35.806672+00:00",
       "last_success": "2026-12-03T15:52:21.120475+00:00",
       "last_count": 272,
       "observed_count": null,
-      "consecutive_failures": 11,
+      "consecutive_failures": 12,
       "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
@@ -106291,8 +106295,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-03T16:48:33.226735+00:00",
-      "consecutive_failures": 4007,
+      "last_attempt": "2026-12-03T16:53:35.695987+00:00",
+      "consecutive_failures": 4008,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -106300,8 +106304,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-03T16:48:35.061120+00:00",
-      "consecutive_failures": 10582,
+      "last_attempt": "2026-12-03T16:53:36.667681+00:00",
+      "consecutive_failures": 10583,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -106325,12 +106329,12 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-12-03T16:49:18.186185+00:00",
+      "last_attempt": "2026-12-03T16:54:02.832591+00:00",
       "last_success": "2026-12-03T16:39:19.406617+00:00",
       "last_count": 2273,
       "observed_count": null,
-      "consecutive_failures": 1,
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-tins-andet-c-187_457.html?currency=DKK&page=10"
+      "consecutive_failures": 2,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=15"
     },
     "faraos": {
       "status": "ok",
@@ -119634,12 +119638,12 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796316577,
+  "_last_full_scan_epoch": 1796316860,
   "proshop_detail_checks": {
-    "3417744": 1796313962.167154,
+    "3417744": 1796316678.8292947,
     "3447592": 1796314868.7763414,
     "3478496": 1796315178.2819617,
-    "3478497": 1796313363.5844285,
+    "3478497": 1796316678.8292947,
     "3478498": 1796315178.2819617,
     "3519999": 1796313962.167154,
     "3530351": 1795710383.2611804,
