@@ -91266,7 +91266,7 @@
         "last_seen": "2026-12-03T14:14:43.871113+01:00"
       }
     },
-    "updated_at": "2026-12-03T17:44:27.747183+01:00"
+    "updated_at": "2026-12-03T17:49:36.851984+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -105977,19 +105977,19 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-03T16:41:08.337986+00:00",
+      "last_attempt": "2026-12-03T16:46:09.583796+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 2319,
+      "consecutive_failures": 2320,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "ok",
-      "last_attempt": "2026-12-03T16:36:18.902730+00:00",
-      "consecutive_failures": 0,
-      "last_error": "",
-      "observed_count": 5,
+      "status": "failed",
+      "last_attempt": "2026-12-03T16:46:11.300811+00:00",
+      "consecutive_failures": 1,
+      "last_error": "Proshop utilgængelig (Jina Reader: Jina Reader returned too little raw Proshop data (0 product links); pokemon-kort: HTTP 403; Pokemon fallback: 200 men ingen TCG-produkter parsed)",
+      "observed_count": null,
       "last_success": "2026-12-03T16:36:18.902745+00:00",
       "last_count": 5,
       "transport_status": "available",
@@ -106095,11 +106095,11 @@
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-03T16:42:26.381854+00:00",
+      "last_attempt": "2026-12-03T16:47:41.400581+00:00",
       "last_success": "2026-12-03T15:52:21.120475+00:00",
       "last_count": 272,
       "observed_count": null,
-      "consecutive_failures": 10,
+      "consecutive_failures": 11,
       "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
@@ -106291,8 +106291,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-03T16:43:12.413144+00:00",
-      "consecutive_failures": 4006,
+      "last_attempt": "2026-12-03T16:48:33.226735+00:00",
+      "consecutive_failures": 4007,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -106300,8 +106300,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-03T16:43:13.277909+00:00",
-      "consecutive_failures": 10581,
+      "last_attempt": "2026-12-03T16:48:35.061120+00:00",
+      "consecutive_failures": 10582,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -106324,13 +106324,13 @@
       "observed_count": 0
     },
     "kelz0r": {
-      "status": "ok",
-      "last_attempt": "2026-12-03T16:39:19.406600+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-03T16:49:18.186185+00:00",
       "last_success": "2026-12-03T16:39:19.406617+00:00",
       "last_count": 2273,
-      "observed_count": 2273,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-tins-andet-c-187_457.html?currency=DKK&page=10"
     },
     "faraos": {
       "status": "ok",
@@ -119634,7 +119634,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796316268,
+  "_last_full_scan_epoch": 1796316577,
   "proshop_detail_checks": {
     "3417744": 1796313962.167154,
     "3447592": 1796314868.7763414,
