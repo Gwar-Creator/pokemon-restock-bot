@@ -893,7 +893,7 @@
         "in_stock": true,
         "availability_known": true,
         "url": "https://www.boozt.com/dk/da/pokmon-trading-cards/poke-me04-elite-trainer-box-rel-22-5_33175543/233145333",
-        "fetch_via": "direct_category"
+        "fetch_via": "jina_reader_category"
       },
       "boozt:33175542": {
         "name": "Pokémon Trading Cards Poke Box Premium EX Mega Zygarde 1/5 - Pokémon Trading Cards - MULTI COLOURED / multi",
@@ -902,7 +902,7 @@
         "in_stock": true,
         "availability_known": true,
         "url": "https://www.boozt.com/dk/da/pokmon-trading-cards/poke-box-premium-ex-mega-zygarde-1-5_33175542/233145332",
-        "fetch_via": "direct_category"
+        "fetch_via": "jina_reader_category"
       },
       "boozt:33181863": {
         "name": "Pokémon Trading Cards Poke ME05 Elite Trainer Box - Pokémon Trading Cards - BLACK / black",
@@ -920,7 +920,7 @@
         "in_stock": true,
         "availability_known": true,
         "url": "https://www.boozt.com/dk/da/pokmon-trading-cards/poke-tin-ex-30th-assorted_33202392/233321290",
-        "fetch_via": "direct_category"
+        "fetch_via": "jina_reader_category"
       },
       "boozt:33181869": {
         "name": "Pokémon Trading Cards Poke First Partner Collection Box 3 - Pokémon Trading Cards - MULTI COLOURED / multi",
@@ -974,7 +974,7 @@
         "in_stock": true,
         "availability_known": true,
         "url": "https://www.boozt.com/dk/da/pokmon-trading-cards/poke-tin-ex-30th-variant-a_33212668/233388992",
-        "fetch_via": "direct_category"
+        "fetch_via": "jina_reader_category"
       },
       "boozt:33212669": {
         "name": "Pokémon Trading Cards Poke Tin ex 30th - Variant B - Pokémon Trading Cards - MULTI COLOURED / multi",
@@ -983,7 +983,7 @@
         "in_stock": true,
         "availability_known": true,
         "url": "https://www.boozt.com/dk/da/pokmon-trading-cards/poke-tin-ex-30th-variant-b_33212669/233388993",
-        "fetch_via": "direct_category"
+        "fetch_via": "jina_reader_category"
       },
       "boozt:33202394": {
         "name": "Pokémon Trading Cards Poke 2-Pack Blister 30th - Pokémon Trading Cards - GOLD / gold",
@@ -1048,12 +1048,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1796387015.2253203,
-      "generic_failures": 2,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "backoff_level": 1,
+      "next_allowed_at": 1796387199.5907843,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-04T12:18:35.225313+00:00",
-      "last_success_at": "2026-12-04T12:09:16.447021+00:00"
+      "last_success_at": "2026-12-04T12:24:39.590764+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796386803.8600154,
+      "next_allowed_at": 1796387103.79549,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-04T12:16:03.859982+00:00"
+      "last_success_at": "2026-12-04T12:21:03.795431+00:00"
     }
   },
-  "updated_at": "2026-12-04T12:19:40.399419+00:00",
+  "updated_at": "2026-12-04T12:24:55.774117+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-04T12:16:03.015729+00:00"
+          "last_checked": "2026-12-04T12:21:02.627328+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796386562.2732615,
+      "last_discovery_epoch": 1796386861.6836245,
       "last_full_discovery_epoch": 1796369484.857813,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1191,16 +1191,16 @@
     "3530353": 1796385666.9130375,
     "3421827": 1796386239.2655833,
     "3447590": 1796386293.2558537,
-    "3478501": 1796385570.122906,
+    "3478501": 1796387075.4905038,
     "3502023": 1796386348.6158216,
     "3519996": 1796385830.8767595,
     "3530348": 1796385830.8767595,
     "3530349": 1796386046.3937979,
     "3519993": 1796385719.8470485,
     "3519997": 1796385774.9481404,
-    "3519992": 1796385570.122906
+    "3519992": 1796387075.4905038
   },
-  "proshop_broad_attempt_at": 1796386237.773886,
+  "proshop_broad_attempt_at": 1796387065.0542905,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1215,14 +1215,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
-    "broad_count": 0,
-    "checked_at": "2026-12-04T12:18:35.225273+00:00"
+    "transport_status": "available",
+    "primary_count": 4,
+    "broad_count": 1,
+    "checked_at": "2026-12-04T12:24:35.490221+00:00",
+    "details_or_listings_count": 4
   },
   "proshop_last_usable_count": 4,
-  "proshop_last_usable_at": "2026-12-04T12:14:17.947330+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_at": "2026-12-04T12:24:39.590810+00:00",
+  "proshop_broad_next_index": 2
 }
