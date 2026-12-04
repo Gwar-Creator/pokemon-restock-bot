@@ -953,7 +953,7 @@
         "name": "Pokémon Trading Cards Poke Poster Coll 30th - Pokémon Trading Cards - GOLD / gold",
         "game": "POKÉMON",
         "price": 439.0,
-        "in_stock": false,
+        "in_stock": true,
         "availability_known": true,
         "url": "https://www.boozt.com/dk/da/pokmon-trading-cards/poke-poster-coll-30th_33202393/233321291",
         "fetch_via": "jina_reader_category"
@@ -1048,12 +1048,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-04T05:48:28.531569+00:00",
-      "last_success_at": "2026-12-04T05:59:17.775842+00:00"
+      "backoff_level": 1,
+      "next_allowed_at": 1796364566.904212,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-04T06:07:26.904199+00:00",
+      "last_success_at": "2026-12-04T06:05:37.810832+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796364331.8448448,
+      "next_allowed_at": 1796364597.5657456,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-04T06:01:31.844809+00:00"
+      "last_success_at": "2026-12-04T06:05:57.565711+00:00"
     }
   },
-  "updated_at": "2026-12-04T06:05:06.860869+00:00",
+  "updated_at": "2026-12-04T06:09:30.856377+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-04T06:01:30.546389+00:00"
+          "last_checked": "2026-12-04T06:05:56.790693+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796364089.5126944,
+      "last_discovery_epoch": 1796364355.9560993,
       "last_full_discovery_epoch": 1796347676.8887331,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1200,7 +1200,7 @@
     "3519997": 1796363661.7265568,
     "3519992": 1796364228.4255586
   },
-  "proshop_broad_attempt_at": 1796364064.8457952,
+  "proshop_broad_attempt_at": 1796364391.3020494,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1215,15 +1215,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 4,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-04T06:04:43.978314+00:00",
-    "details_or_listings_count": 4
+    "checked_at": "2026-12-04T06:07:26.904112+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 4,
-  "proshop_last_usable_at": "2026-12-04T06:04:47.812681+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_last_usable_at": "2026-12-04T06:05:37.810848+00:00",
+  "proshop_broad_next_index": 0
 }
