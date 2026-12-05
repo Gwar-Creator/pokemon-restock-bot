@@ -156,7 +156,7 @@
         "price": 329.0,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2024-World-Championships-Deck/3421827",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3417744": {
         "name": "Pokemon TCG Mega Charizard X ex Ultra-Premium Collection",
@@ -1048,12 +1048,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-05T06:30:53.431016+00:00",
-      "last_success_at": "2026-12-05T06:34:37.505032+00:00"
+      "backoff_level": 1,
+      "next_allowed_at": 1796452827.941935,
+      "generic_failures": 1,
+      "last_error": "Proshop Reader temporarily blocked: 503 Server Error: Service Unavailable for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "last_failure_at": "2026-12-05T06:38:27.941922+00:00",
+      "last_success_at": "2026-12-05T06:37:29.348561+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796452514.6268818,
+      "next_allowed_at": 1796452801.776434,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-05T06:31:14.626851+00:00"
+      "last_success_at": "2026-12-05T06:36:01.776403+00:00"
     }
   },
-  "updated_at": "2026-12-05T06:34:59.302251+00:00",
+  "updated_at": "2026-12-05T06:39:34.449352+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-05T06:31:13.332127+00:00"
+          "last_checked": "2026-12-05T06:36:00.511754+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796452272.0496058,
+      "last_discovery_epoch": 1796452559.2711425,
       "last_full_discovery_epoch": 1796434664.6426816,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1180,14 +1180,14 @@
   },
   "proshop_detail_checks": {
     "3417744": 1796452421.3017316,
-    "3447592": 1796451642.5385249,
+    "3447592": 1796452592.4808064,
     "3478496": 1796451862.0728502,
     "3478497": 1796451985.3544276,
-    "3478498": 1796451642.5385249,
+    "3478498": 1796452592.4808064,
     "3519999": 1796451862.0728502,
     "3530350": 1796452421.3017316,
     "3530351": 1796452039.978807,
-    "3530352": 1796451394.9947534,
+    "3530352": 1796452537.4351144,
     "3530353": 1796450807.7041938,
     "3421827": 1796452474.0736663,
     "3447590": 1796452096.81385,
@@ -1216,15 +1216,14 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 5,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-05T06:34:34.073583+00:00",
-    "details_or_listings_count": 6
+    "checked_at": "2026-12-05T06:38:27.941887+00:00"
   },
-  "proshop_last_usable_count": 6,
-  "proshop_last_usable_at": "2026-12-05T06:34:37.505059+00:00",
+  "proshop_last_usable_count": 5,
+  "proshop_last_usable_at": "2026-12-05T06:37:29.348577+00:00",
   "proshop_broad_next_index": 2
 }
