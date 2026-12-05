@@ -123,33 +123,33 @@
       }
     },
     "proshop": {
-      "3530353": {
-        "name": "Pokemon Mega Evolution Delta Reign Booster box with 36 booster packs",
-        "price": 1749.0,
-        "stock": "PÅ LAGER",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-Reign-Booster-box-with-36-booster-packs/3530353",
-        "fetch_via": "jina_reader"
-      },
       "3530348": {
         "name": "Pokemon ex Box Sylveon 30th Celebration",
         "price": null,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-ex-Box-Sylveon-30th-Celebration/3530348",
-        "fetch_via": "jina_reader"
-      },
-      "3530350": {
-        "name": "Pokemon Mega Evolution Delta reign Elite Trainer Box",
-        "price": null,
-        "stock": "BESTILLINGSVARE",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-reign-Elite-Trainer-Box/3530350",
-        "fetch_via": "jina_reader"
+        "fetch_via": "jina_broad_reader"
       },
       "3519993": {
         "name": "Pokemon TCG Figure Collection 30th Celebration assorted",
         "price": null,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Figure-Collection-30th-Celebration-assorted/3519993",
-        "fetch_via": "jina_reader"
+        "fetch_via": "jina_broad_reader"
+      },
+      "3530353": {
+        "name": "Pokemon Mega Evolution Delta Reign Booster box with 36 booster packs",
+        "price": 1749.0,
+        "stock": "PÅ LAGER",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-Reign-Booster-box-with-36-booster-packs/3530353",
+        "fetch_via": "preserved_previous_scan"
+      },
+      "3530350": {
+        "name": "Pokemon Mega Evolution Delta reign Elite Trainer Box",
+        "price": null,
+        "stock": "BESTILLINGSVARE",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-reign-Elite-Trainer-Box/3530350",
+        "fetch_via": "preserved_previous_scan"
       },
       "3478497": {
         "name": "Pokemon TCG 2-pack Booster",
@@ -1048,12 +1048,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 3,
-      "next_allowed_at": 1796480801.8735986,
-      "generic_failures": 4,
-      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "backoff_level": 2,
+      "next_allowed_at": 1796481168.1055307,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-05T14:11:41.873570+00:00",
-      "last_success_at": "2026-12-05T14:01:07.111644+00:00"
+      "last_success_at": "2026-12-05T14:27:48.105515+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796480702.566593,
+      "next_allowed_at": 1796480995.323215,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-05T14:21:02.566562+00:00"
+      "last_success_at": "2026-12-05T14:25:55.323184+00:00"
     }
   },
-  "updated_at": "2026-12-05T14:24:37.600712+00:00",
+  "updated_at": "2026-12-05T14:29:32.784627+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-05T14:21:01.646286+00:00"
+          "last_checked": "2026-12-05T14:25:53.954573+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796480460.7832272,
+      "last_discovery_epoch": 1796480753.1386333,
       "last_full_discovery_epoch": 1796478064.3061094,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1180,12 +1180,12 @@
   },
   "proshop_detail_checks": {
     "3417744": 1796479532.26911,
-    "3447592": 1796478452.208177,
+    "3447592": 1796480862.3798606,
     "3478496": 1796478694.2077227,
     "3478497": 1796479055.4035933,
     "3478498": 1796478452.208177,
     "3519999": 1796479258.0324905,
-    "3530350": 1796477954.9087691,
+    "3530350": 1796480862.3798606,
     "3530351": 1796479315.5326002,
     "3530352": 1796479895.2976902,
     "3530353": 1796478639.691109,
@@ -1200,7 +1200,7 @@
     "3519997": 1796479371.7809772,
     "3519992": 1796479055.4035933
   },
-  "proshop_broad_attempt_at": 1796479892.2672367,
+  "proshop_broad_attempt_at": 1796480846.6642303,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1220,11 +1220,11 @@
     "coverage_status": "unverified",
     "transport_status": "unavailable",
     "primary_count": 0,
-    "broad_count": 0,
-    "checked_at": "2026-12-05T14:11:35.297488+00:00",
-    "details_or_listings_count": 0
+    "broad_count": 2,
+    "checked_at": "2026-12-05T14:27:42.379660+00:00",
+    "details_or_listings_count": 2
   },
-  "proshop_last_usable_count": 5,
-  "proshop_last_usable_at": "2026-12-05T14:01:07.111678+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_last_usable_count": 2,
+  "proshop_last_usable_at": "2026-12-05T14:27:48.105551+00:00",
+  "proshop_broad_next_index": 0
 }
