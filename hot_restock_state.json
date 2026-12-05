@@ -156,7 +156,7 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-SylveonGreninja-ex-Box-30th-Celebration-assorted/3502023",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3478497": {
         "name": "Pokemon TCG 2-pack Booster",
@@ -1048,12 +1048,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-05T10:48:31.986646+00:00",
-      "last_success_at": "2026-12-05T10:59:18.241311+00:00"
+      "backoff_level": 1,
+      "next_allowed_at": 1796469021.911585,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-05T11:08:21.911570+00:00",
+      "last_success_at": "2026-12-05T11:06:40.123429+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796468781.797545,
+      "next_allowed_at": 1796469057.5532134,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-05T11:02:21.797513+00:00"
+      "last_success_at": "2026-12-05T11:06:57.553174+00:00"
     }
   },
-  "updated_at": "2026-12-05T11:05:06.684528+00:00",
+  "updated_at": "2026-12-05T11:09:31.348533+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-05T11:02:20.663600+00:00"
+          "last_checked": "2026-12-05T11:06:56.601084+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796468539.7589245,
+      "last_discovery_epoch": 1796468815.6943357,
       "last_full_discovery_epoch": 1796456458.083581,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1186,7 +1186,7 @@
     "3478498": 1796468465.997841,
     "3519999": 1796468628.3380382,
     "3530350": 1796468295.8651593,
-    "3530351": 1796467456.7548356,
+    "3530351": 1796468742.9771824,
     "3530352": 1796468353.4937162,
     "3530353": 1796468573.5441933,
     "3421827": 1796468295.8651593,
@@ -1194,13 +1194,13 @@
     "3478501": 1796468517.910837,
     "3502023": 1796468683.3162997,
     "3519996": 1796468353.4937162,
-    "3530348": 1796467456.7548356,
+    "3530348": 1796468742.9771824,
     "3530349": 1796468240.0117362,
     "3519993": 1796468075.6705406,
     "3519997": 1796468075.6705406,
     "3519992": 1796468573.5441933
   },
-  "proshop_broad_attempt_at": 1796468464.1224313,
+  "proshop_broad_attempt_at": 1796468797.374337,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1216,15 +1216,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 5,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-05T11:04:43.316213+00:00",
-    "details_or_listings_count": 6
+    "checked_at": "2026-12-05T11:08:21.911466+00:00",
+    "details_or_listings_count": 0
   },
-  "proshop_last_usable_count": 6,
-  "proshop_last_usable_at": "2026-12-05T11:04:47.521788+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_count": 5,
+  "proshop_last_usable_at": "2026-12-05T11:06:40.123448+00:00",
+  "proshop_broad_next_index": 2
 }
