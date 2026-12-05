@@ -545,7 +545,7 @@
       "online_stock": false,
       "is_exposed": true,
       "store_count": 32,
-      "kolding_stock": 378,
+      "kolding_stock": 374,
       "esbjerg_stock": 155,
       "quantity_limit": 6,
       "sku": "11399552-EA",
@@ -658,7 +658,7 @@
     "200385298": {
       "name": "Pokemon Tin Fall ex",
       "price": 279.0,
-      "online_count": 101,
+      "online_count": 100,
       "online_stock": true,
       "is_exposed": true,
       "store_count": 0,
@@ -959,7 +959,7 @@
     "200385298": {
       "name": "Pokemon Tin Fall ex",
       "price": 279.0,
-      "online_count": 101,
+      "online_count": 100,
       "online_stock": true,
       "is_exposed": true,
       "store_count": 0,
@@ -1403,7 +1403,7 @@
     "200385298": {
       "name": "Pokemon Tin Fall ex",
       "price": 279.0,
-      "online_count": 101,
+      "online_count": 100,
       "online_stock": true,
       "is_exposed": true,
       "store_count": 0,
@@ -35230,7 +35230,7 @@
         "name": "10 Booster Pakker fra SV08.5 Prismatic Evolutions",
         "game": "POKÉMON",
         "price": 1250.0,
-        "in_stock": true,
+        "in_stock": false,
         "preorder": false,
         "url": "https://pokecards.dk/vare/10-booster-pakker-fra-sv08-5-prismatic-evolutions/"
       },
@@ -41512,7 +41512,7 @@
         "name": "10 Booster Pakker fra SV08.5 Prismatic Evolutions",
         "game": "POKÉMON",
         "price": 1250.0,
-        "in_stock": true,
+        "in_stock": false,
         "preorder": false,
         "url": "https://www.pokemons.dk/product/10-booster-pakker-fra-sv08-5-prismatic-evolutions/"
       },
@@ -90870,7 +90870,7 @@
         "last_seen": "2026-12-04T19:33:53.181359+01:00"
       }
     },
-    "updated_at": "2026-12-05T10:43:36.542279+01:00"
+    "updated_at": "2026-12-05T10:48:55.131962+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -105603,19 +105603,19 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-05T09:41:06.589533+00:00",
+      "last_attempt": "2026-12-05T09:46:08.964322+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 2807,
+      "consecutive_failures": 2808,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "ok",
-      "last_attempt": "2026-12-05T09:41:13.747969+00:00",
-      "consecutive_failures": 0,
-      "last_error": "",
-      "observed_count": 6,
+      "status": "failed",
+      "last_attempt": "2026-12-05T09:46:11.555180+00:00",
+      "consecutive_failures": 1,
+      "last_error": "Proshop utilgængelig (Jina Reader: Jina Reader returned too little raw Proshop data (0 product links); pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
+      "observed_count": null,
       "last_success": "2026-12-05T09:41:13.747989+00:00",
       "last_count": 6,
       "transport_status": "available",
@@ -105721,11 +105721,11 @@
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-05T09:42:31.112015+00:00",
+      "last_attempt": "2026-12-05T09:47:33.407592+00:00",
       "last_success": "2026-12-05T09:32:22.580716+00:00",
       "last_count": 217,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
@@ -105917,8 +105917,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-05T09:43:00.705134+00:00",
-      "consecutive_failures": 4494,
+      "last_attempt": "2026-12-05T09:48:05.172974+00:00",
+      "consecutive_failures": 4495,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -105926,8 +105926,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-05T09:43:02.508792+00:00",
-      "consecutive_failures": 11069,
+      "last_attempt": "2026-12-05T09:48:06.079078+00:00",
+      "consecutive_failures": 11070,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -105951,12 +105951,12 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-12-05T09:43:20.447715+00:00",
+      "last_attempt": "2026-12-05T09:48:38.563416+00:00",
       "last_success": "2026-12-05T08:48:37.279812+00:00",
       "last_count": 2273,
       "observed_count": null,
-      "consecutive_failures": 10,
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=10"
+      "consecutive_failures": 11,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK"
     },
     "faraos": {
       "status": "ok",
@@ -119301,7 +119301,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796463816,
+  "_last_full_scan_epoch": 1796464135,
   "proshop_detail_checks": {
     "3417744": 1796463671.112717,
     "3447592": 1796460955.0590405,
