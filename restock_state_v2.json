@@ -90879,7 +90879,7 @@
         "last_seen": "2026-12-04T19:33:53.181359+01:00"
       }
     },
-    "updated_at": "2026-12-05T12:08:40.414074+01:00"
+    "updated_at": "2026-12-05T12:13:16.008132+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -95694,12 +95694,13 @@
       },
       "POKÉMON|BOOSTER BUNDLE|EN|shrouded fable": {
         "name": "Shrouded Fable",
-        "current_best": 389.0,
+        "current_best": 399.0,
         "current_shops": [
-          "ANDCARDS"
+          "MTGWEBSHOP",
+          "NOSTALGIC"
         ],
-        "current_shop": "ANDCARDS",
-        "current_url": "https://www.andcards.dk/vare/shrouded-fable-booster-bundle/",
+        "current_shop": "MTGWEBSHOP",
+        "current_url": "https://mtgwebshop.dk/products/shrouded-fable-booster-bundle",
         "historical_low": 359.0,
         "historical_low_shops": [
           "MTGWEBSHOP"
@@ -95707,13 +95708,13 @@
         "historical_low_date": "2026-11-23",
         "historical_low_url": "https://mtgwebshop.dk/products/shrouded-fable-booster-bundle",
         "first_seen": "2026-08-16T15:27:14.261074+02:00",
-        "last_seen": "2026-12-05T12:08:40.522177+01:00",
+        "last_seen": "2026-12-05T12:13:16.122780+01:00",
         "baseline_price": 399.0,
-        "price_changes": 315,
+        "price_changes": 316,
         "observation_days": 113,
         "last_observation_date": "2026-12-05",
-        "previous_best": 399.0,
-        "last_change_pct": -2.506265664160401,
+        "previous_best": 389.0,
+        "last_change_pct": 2.570694087403602,
         "last_change_date": "2026-12-05"
       },
       "POKÉMON|BOOSTER BOX|EN|base set": {
@@ -103608,11 +103609,10 @@
         "name": "Hyperia City Pack",
         "current_best": 70.0,
         "current_shops": [
-          "ANDCARDS",
           "EPIC PANDA"
         ],
-        "current_shop": "ANDCARDS",
-        "current_url": "https://www.andcards.dk/vare/disney-lorcana-hyperia-city-sleeved-booster-pack/",
+        "current_shop": "EPIC PANDA",
+        "current_url": "https://epicpanda.dk/shop/hyperia-city-sleeved-booster-pack-disney-lorcana-38387p.html",
         "historical_low": 70.0,
         "historical_low_shops": [
           "ANDCARDS"
@@ -103620,7 +103620,7 @@
         "historical_low_date": "2026-10-17",
         "historical_low_url": "https://www.andcards.dk/vare/disney-lorcana-hyperia-city-sleeved-booster-pack/",
         "first_seen": "2026-10-09T10:58:02.318979+02:00",
-        "last_seen": "2026-12-05T12:08:40.522177+01:00",
+        "last_seen": "2026-12-05T12:13:16.122780+01:00",
         "baseline_price": 75.0,
         "observation_days": 47,
         "last_observation_date": "2026-12-05",
@@ -105615,20 +105615,20 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-05T11:06:16.855689+00:00",
+      "last_attempt": "2026-12-05T11:11:03.812334+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 2824,
+      "consecutive_failures": 2825,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "failed",
-      "last_attempt": "2026-12-05T11:06:16.973653+00:00",
-      "consecutive_failures": 1,
-      "last_error": "Proshop utilgængelig (Jina Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort; pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
-      "observed_count": null,
-      "last_success": "2026-12-05T11:01:48.852051+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-05T11:11:09.567816+00:00",
+      "consecutive_failures": 0,
+      "last_error": "",
+      "observed_count": 5,
+      "last_success": "2026-12-05T11:11:09.567833+00:00",
       "last_count": 5,
       "transport_status": "available",
       "coverage_status": "unverified",
@@ -105732,13 +105732,13 @@
       "last_error": ""
     },
     "andcards": {
-      "status": "ok",
-      "last_attempt": "2026-12-05T11:07:07.572214+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-05T11:12:15.929175+00:00",
       "last_success": "2026-12-05T11:07:07.572235+00:00",
       "last_count": 218,
-      "observed_count": 218,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
       "status": "ok",
@@ -105929,8 +105929,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-05T11:07:41.529007+00:00",
-      "consecutive_failures": 4511,
+      "last_attempt": "2026-12-05T11:12:44.851680+00:00",
+      "consecutive_failures": 4512,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -105938,8 +105938,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-05T11:07:42.422505+00:00",
-      "consecutive_failures": 11086,
+      "last_attempt": "2026-12-05T11:12:45.624232+00:00",
+      "consecutive_failures": 11087,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -105963,12 +105963,12 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-12-05T11:08:21.015305+00:00",
+      "last_attempt": "2026-12-05T11:12:59.641114+00:00",
       "last_success": "2026-12-05T10:18:45.206933+00:00",
       "last_count": 2273,
       "observed_count": null,
-      "consecutive_failures": 10,
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=22"
+      "consecutive_failures": 11,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=9"
     },
     "faraos": {
       "status": "ok",
@@ -119316,11 +119316,11 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796468920,
+  "_last_full_scan_epoch": 1796469196,
   "proshop_detail_checks": {
     "3417744": 1796466364.7745152,
     "3447592": 1796467867.7416756,
-    "3478496": 1796466071.2171738,
+    "3478496": 1796469065.3533337,
     "3478497": 1796466964.141141,
     "3478498": 1796467867.7416756,
     "3519999": 1796468504.0198307,
@@ -119330,7 +119330,7 @@
     "3421827": 1794599166.5642803,
     "3447590": 1796466964.141141,
     "3478501": 1796212901.231989,
-    "3530350": 1796466071.2171738,
+    "3530350": 1796469065.3533337,
     "3519993": 1796468504.0198307,
     "3519997": 1795119075.9466813,
     "3519996": 1795781770.3146296,
