@@ -545,7 +545,7 @@
       "200385299": {
         "name": "Pokémon Tin Fall ex",
         "price": 279.0,
-        "online_count": 106,
+        "online_count": 105,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -566,7 +566,7 @@
       "200385298": {
         "name": "Pokemon Tin Fall ex",
         "price": 279.0,
-        "online_count": 92,
+        "online_count": 91,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -1050,10 +1050,10 @@
     "proshop": {
       "backoff_level": 0,
       "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-05T19:46:43.913183+00:00",
-      "last_success_at": "2026-12-05T20:14:20.166939+00:00"
+      "generic_failures": 1,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-05T20:24:19.810637+00:00",
+      "last_success_at": "2026-12-05T20:23:25.125288+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796502006.73254,
+      "next_allowed_at": 1796502308.278468,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-05T20:16:06.732511+00:00"
+      "last_success_at": "2026-12-05T20:21:08.278432+00:00"
     }
   },
-  "updated_at": "2026-12-05T20:19:38.390713+00:00",
+  "updated_at": "2026-12-05T20:24:34.119346+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-05T20:16:05.764078+00:00"
+          "last_checked": "2026-12-05T20:21:07.211863+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796501764.5397625,
+      "last_discovery_epoch": 1796502066.2072952,
       "last_full_discovery_epoch": 1796499960.8062098,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1183,9 +1183,9 @@
     "3447592": 1796501904.976311,
     "3478496": 1796501435.6671355,
     "3478497": 1796501491.1256363,
-    "3478498": 1796501247.7661855,
+    "3478498": 1796502148.8827398,
     "3519999": 1796501655.7929623,
-    "3530350": 1796501247.7661855,
+    "3530350": 1796502148.8827398,
     "3530351": 1796501655.7929623,
     "3530352": 1796501904.976311,
     "3530353": 1796501601.8224618,
@@ -1200,7 +1200,7 @@
     "3519997": 1796501742.4143798,
     "3519992": 1796501601.8224618
   },
-  "proshop_broad_attempt_at": 1796501850.2767174,
+  "proshop_broad_attempt_at": 1796502203.7174659,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1216,15 +1216,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 5,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-05T20:19:19.874050+00:00",
-    "details_or_listings_count": 5
+    "checked_at": "2026-12-05T20:24:19.810528+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 5,
-  "proshop_last_usable_at": "2026-12-05T20:19:19.874811+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_last_usable_at": "2026-12-05T20:23:25.125304+00:00",
+  "proshop_broad_next_index": 1
 }
