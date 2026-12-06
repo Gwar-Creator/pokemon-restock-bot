@@ -1107,12 +1107,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 3,
-      "next_allowed_at": 1796597661.1174443,
-      "generic_failures": 3,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "backoff_level": 2,
+      "next_allowed_at": 1796598036.129442,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-06T22:39:21.117436+00:00",
-      "last_success_at": "2026-12-06T22:29:19.575619+00:00"
+      "last_success_at": "2026-12-06T22:55:36.129424+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1148,14 +1148,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796597692.0162098,
+      "next_allowed_at": 1796597995.2335534,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-06T22:50:52.016177+00:00"
+      "last_success_at": "2026-12-06T22:55:55.233521+00:00"
     }
   },
-  "updated_at": "2026-12-06T22:54:29.651107+00:00",
+  "updated_at": "2026-12-06T22:59:21.860726+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1180,7 +1180,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-06T22:50:51.240365+00:00"
+          "last_checked": "2026-12-06T22:55:54.430231+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1190,7 +1190,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796597450.4701087,
+      "last_discovery_epoch": 1796597753.5104692,
       "last_full_discovery_epoch": 1796587550.4724944,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1245,7 +1245,7 @@
     "3447592": 1796596155.6440394,
     "3478496": 1796595991.084212,
     "3478497": 1796596044.382706,
-    "3478498": 1796594956.2390413,
+    "3478498": 1796597731.87686,
     "3519999": 1796595857.6140995,
     "3530350": 1796596099.4269457,
     "3530351": 1796596044.382706,
@@ -1253,7 +1253,7 @@
     "3530353": 1796595206.7627666,
     "3421827": 1796595151.1549208,
     "3447590": 1796596155.6440394,
-    "3478501": 1796594956.2390413,
+    "3478501": 1796597731.87686,
     "3502023": 1796595206.7627666,
     "3519996": 1796595097.2200274,
     "3530348": 1796595991.084212,
@@ -1262,7 +1262,7 @@
     "3519997": 1796595277.169503,
     "3519992": 1796595151.1549208
   },
-  "proshop_broad_attempt_at": 1796595856.0949678,
+  "proshop_broad_attempt_at": 1796597728.8389409,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1278,14 +1278,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
+    "transport_status": "available",
+    "primary_count": 5,
     "broad_count": 0,
-    "checked_at": "2026-12-06T22:39:21.117407+00:00"
+    "checked_at": "2026-12-06T22:55:31.876653+00:00",
+    "details_or_listings_count": 5
   },
   "proshop_last_usable_count": 5,
-  "proshop_last_usable_at": "2026-12-06T22:29:19.575643+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_at": "2026-12-06T22:55:36.129458+00:00",
+  "proshop_broad_next_index": 2
 }
