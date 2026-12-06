@@ -90967,7 +90967,7 @@
         "last_seen": "2026-12-04T19:33:53.181359+01:00"
       }
     },
-    "updated_at": "2026-12-06T04:48:52.575068+01:00"
+    "updated_at": "2026-12-06T04:53:42.515314+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -105703,19 +105703,19 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-06T03:46:09.597016+00:00",
+      "last_attempt": "2026-12-06T03:51:08.939395+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 3023,
+      "consecutive_failures": 3024,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "ok",
-      "last_attempt": "2026-12-06T03:46:14.807193+00:00",
-      "consecutive_failures": 0,
-      "last_error": "",
-      "observed_count": 5,
+      "status": "failed",
+      "last_attempt": "2026-12-06T03:51:11.556966+00:00",
+      "consecutive_failures": 1,
+      "last_error": "Proshop utilgængelig (Jina Reader: Jina Reader returned too little raw Proshop data (0 product links); pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
+      "observed_count": null,
       "last_success": "2026-12-06T03:46:14.807209+00:00",
       "last_count": 5,
       "transport_status": "available",
@@ -105821,11 +105821,11 @@
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-06T03:47:09.080113+00:00",
+      "last_attempt": "2026-12-06T03:52:18.862332+00:00",
       "last_success": "2026-12-06T03:41:46.804723+00:00",
       "last_count": 214,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
@@ -106017,8 +106017,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-06T03:47:38.172600+00:00",
-      "consecutive_failures": 4710,
+      "last_attempt": "2026-12-06T03:52:49.958609+00:00",
+      "consecutive_failures": 4711,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -106026,8 +106026,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-06T03:47:38.980024+00:00",
-      "consecutive_failures": 11285,
+      "last_attempt": "2026-12-06T03:52:50.870204+00:00",
+      "consecutive_failures": 11286,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -106050,13 +106050,13 @@
       "observed_count": 0
     },
     "kelz0r": {
-      "status": "ok",
-      "last_attempt": "2026-12-06T03:28:30.047416+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-06T03:53:27.097216+00:00",
       "last_success": "2026-12-06T03:28:30.047434+00:00",
       "last_count": 2273,
-      "observed_count": 2273,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=9"
     },
     "faraos": {
       "status": "ok",
@@ -119422,7 +119422,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796528932,
+  "_last_full_scan_epoch": 1796529222,
   "proshop_detail_checks": {
     "3417744": 1796527275.9759398,
     "3447592": 1796528164.3632267,
