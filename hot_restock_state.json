@@ -156,7 +156,7 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-SylveonGreninja-ex-Box-30th-Celebration-assorted/3502023",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3417744": {
         "name": "Pokemon TCG Mega Charizard X ex Ultra-Premium Collection",
@@ -1048,12 +1048,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 1,
-      "next_allowed_at": 1796576197.3965428,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-06T16:48:30.217952+00:00",
-      "last_success_at": "2026-12-06T16:54:37.396524+00:00"
+      "backoff_level": 0,
+      "next_allowed_at": 0.0,
+      "generic_failures": 1,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-06T16:59:17.167044+00:00",
+      "last_success_at": "2026-12-06T16:58:22.494879+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796576113.3128526,
+      "next_allowed_at": 1796576387.2355459,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-06T16:51:13.312819+00:00"
+      "last_success_at": "2026-12-06T16:55:47.235513+00:00"
     }
   },
-  "updated_at": "2026-12-06T16:54:58.686123+00:00",
+  "updated_at": "2026-12-06T16:59:31.097211+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-06T16:51:12.515411+00:00"
+          "last_checked": "2026-12-06T16:55:46.163089+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796575871.7495096,
+      "last_discovery_epoch": 1796576145.2618973,
       "last_full_discovery_epoch": 1796565680.1620753,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1185,17 +1185,17 @@
     "3478497": 1796574991.6471467,
     "3478498": 1796575100.3177726,
     "3519999": 1796575458.9765337,
-    "3530350": 1796574771.298541,
-    "3530351": 1796574814.3475907,
+    "3530350": 1796576352.1631331,
+    "3530351": 1796576352.1631331,
     "3530352": 1796575045.3131278,
-    "3530353": 1796574554.7145936,
+    "3530353": 1796576242.379997,
     "3421827": 1796575409.2802064,
-    "3447590": 1796574704.3984847,
+    "3447590": 1796576297.2730289,
     "3478501": 1796575160.745306,
     "3502023": 1796576074.0885022,
     "3519996": 1796575045.3131278,
-    "3530348": 1796574704.3984847,
-    "3530349": 1796574771.298541,
+    "3530348": 1796576242.379997,
+    "3530349": 1796576297.2730289,
     "3519993": 1796575239.4368842,
     "3519997": 1796576074.0885022,
     "3519992": 1796575160.745306
@@ -1216,15 +1216,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 5,
-    "broad_count": 2,
-    "checked_at": "2026-12-06T16:54:34.088291+00:00",
-    "details_or_listings_count": 6
+    "transport_status": "unavailable",
+    "primary_count": 0,
+    "broad_count": 0,
+    "checked_at": "2026-12-06T16:59:12.163052+00:00",
+    "details_or_listings_count": 0
   },
-  "proshop_last_usable_count": 6,
-  "proshop_last_usable_at": "2026-12-06T16:54:37.396561+00:00",
+  "proshop_last_usable_count": 5,
+  "proshop_last_usable_at": "2026-12-06T16:58:22.494917+00:00",
   "proshop_broad_next_index": 0
 }
