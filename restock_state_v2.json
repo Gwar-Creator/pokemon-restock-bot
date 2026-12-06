@@ -90927,7 +90927,7 @@
         "last_seen": "2026-12-04T19:33:53.181359+01:00"
       }
     },
-    "updated_at": "2026-12-06T07:53:41.413515+01:00"
+    "updated_at": "2026-12-06T07:59:17.247585+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -90944,12 +90944,12 @@
     "products": {
       "POKÉMON|ETB|EN|pitch black": {
         "name": "Pitch Black",
-        "current_best": 549.0,
+        "current_best": 579.95,
         "current_shops": [
-          "FARAOS"
+          "HALMES HULE"
         ],
-        "current_shop": "FARAOS",
-        "current_url": "https://www.faraos.dk/games/kortspil/pokemon/elitetrainerbox/pitchblack/pitch-black-elite-trainer-box-pokemon--release-d.17-7",
+        "current_shop": "HALMES HULE",
+        "current_url": "https://halmeshule.dk/products/pokemon-tcg-pitch-black-me05-elite-trainer-box",
         "historical_low": 479.95,
         "historical_low_shops": [
           "HALMES HULE"
@@ -90957,13 +90957,13 @@
         "historical_low_date": "2026-11-17",
         "historical_low_url": "https://halmeshule.dk/products/pokemon-tcg-pitch-black-me05-elite-trainer-box",
         "first_seen": "2026-08-16T15:27:14.261074+02:00",
-        "last_seen": "2026-12-06T06:53:08.731229+01:00",
+        "last_seen": "2026-12-06T07:59:17.354432+01:00",
         "baseline_price": 599.0,
-        "price_changes": 68,
+        "price_changes": 69,
         "observation_days": 114,
         "last_observation_date": "2026-12-06",
-        "previous_best": 579.95,
-        "last_change_pct": -5.336666954047775,
+        "previous_best": 549.0,
+        "last_change_pct": 5.637522768670311,
         "last_change_date": "2026-12-06",
         "last_daily_signal_date": "2026-08-27"
       },
@@ -105684,19 +105684,19 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-06T06:51:05.258699+00:00",
+      "last_attempt": "2026-12-06T06:55:58.508447+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 3060,
+      "consecutive_failures": 3061,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "ok",
-      "last_attempt": "2026-12-06T06:51:12.245473+00:00",
-      "consecutive_failures": 0,
-      "last_error": "",
-      "observed_count": 5,
+      "status": "failed",
+      "last_attempt": "2026-12-06T06:55:58.630565+00:00",
+      "consecutive_failures": 1,
+      "last_error": "Proshop utilgængelig (Jina Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort; pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
+      "observed_count": null,
       "last_success": "2026-12-06T06:51:12.245494+00:00",
       "last_count": 5,
       "transport_status": "available",
@@ -105998,8 +105998,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-06T06:52:24.463482+00:00",
-      "consecutive_failures": 4747,
+      "last_attempt": "2026-12-06T06:57:22.896861+00:00",
+      "consecutive_failures": 4748,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -106007,8 +106007,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-06T06:52:25.276064+00:00",
-      "consecutive_failures": 11322,
+      "last_attempt": "2026-12-06T06:57:23.744507+00:00",
+      "consecutive_failures": 11323,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -106032,21 +106032,21 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-12-06T06:53:19.459754+00:00",
+      "last_attempt": "2026-12-06T06:58:05.648268+00:00",
       "last_success": "2026-12-06T06:43:47.857778+00:00",
       "last_count": 2272,
       "observed_count": null,
-      "consecutive_failures": 1,
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-tins-andet-c-187_457.html?currency=DKK&page=24"
+      "consecutive_failures": 2,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-tins-andet-c-187_457.html?currency=DKK&page=14"
     },
     "faraos": {
-      "status": "ok",
-      "last_attempt": "2026-12-06T05:52:57.071540+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-06T06:59:07.704042+00:00",
       "last_success": "2026-12-06T05:52:57.071557+00:00",
       "last_count": 21,
-      "observed_count": 21,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "HTTPSConnectionPool(host='www.faraos.dk', port=443): Read timed out. (read timeout=30)"
     },
     "goblingames": {
       "status": "ok",
@@ -119405,7 +119405,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796540021,
+  "_last_full_scan_epoch": 1796540357,
   "proshop_detail_checks": {
     "3417744": 1796538685.6757164,
     "3447592": 1796539271.6571732,
