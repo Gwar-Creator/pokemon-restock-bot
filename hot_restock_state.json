@@ -156,7 +156,7 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-SylveonGreninja-ex-Box-30th-Celebration-assorted/3502023",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3530349": {
         "name": "Pokemon Ex Box - Greninja 30th Celebration",
@@ -292,7 +292,7 @@
         "is_exposed": true,
         "store_count": 28,
         "kolding_stock": 32,
-        "esbjerg_stock": 41,
+        "esbjerg_stock": 39,
         "quantity_limit": 6,
         "sku": "11398799-EA",
         "url": "https://www.br.dk/produkter/pokemon-mega-evolution-delta-reign-samlekort-booster-pakke/200397054/"
@@ -1048,12 +1048,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 3,
-      "next_allowed_at": 1796568143.921543,
-      "generic_failures": 1,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "backoff_level": 2,
+      "next_allowed_at": 1796568452.7356224,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-06T14:27:23.921534+00:00",
-      "last_success_at": "2026-12-06T14:21:38.169646+00:00"
+      "last_success_at": "2026-12-06T14:42:32.735605+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1089,14 +1089,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796567985.1434264,
+      "next_allowed_at": 1796568292.398658,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-10-22T00:55:45.659222+00:00",
-      "last_success_at": "2026-12-06T14:35:45.143398+00:00"
+      "last_success_at": "2026-12-06T14:40:52.398628+00:00"
     }
   },
-  "updated_at": "2026-12-06T14:39:23.084851+00:00",
+  "updated_at": "2026-12-06T14:44:28.910385+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1121,7 +1121,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-06T14:35:44.413865+00:00"
+          "last_checked": "2026-12-06T14:40:51.636860+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1131,7 +1131,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796567743.4512544,
+      "last_discovery_epoch": 1796568050.8824902,
       "last_full_discovery_epoch": 1796565680.1620753,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1190,17 +1190,17 @@
     "3530352": 1796564069.161236,
     "3530353": 1796563904.50865,
     "3421827": 1796566894.4244123,
-    "3447590": 1796563848.4307978,
+    "3447590": 1796568148.1184926,
     "3478501": 1796564298.561368,
     "3502023": 1796566894.4244123,
     "3519996": 1796564014.9616742,
-    "3530348": 1796563752.5733707,
+    "3530348": 1796568148.1184926,
     "3530349": 1796563958.63581,
     "3519993": 1796564371.0304868,
     "3519997": 1796563904.50865,
     "3519992": 1796564371.0304868
   },
-  "proshop_broad_attempt_at": 1796566892.6473403,
+  "proshop_broad_attempt_at": 1796568145.831132,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1216,14 +1216,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
+    "transport_status": "available",
+    "primary_count": 5,
     "broad_count": 0,
-    "checked_at": "2026-12-06T14:27:23.921484+00:00"
+    "checked_at": "2026-12-06T14:42:28.118285+00:00",
+    "details_or_listings_count": 5
   },
-  "proshop_last_usable_count": 6,
-  "proshop_last_usable_at": "2026-12-06T14:21:38.169679+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_count": 5,
+  "proshop_last_usable_at": "2026-12-06T14:42:32.735639+00:00",
+  "proshop_broad_next_index": 2
 }
