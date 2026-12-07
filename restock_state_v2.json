@@ -4050,6 +4050,14 @@
         "preorder": false,
         "url": "https://rogerz.dk/products/pokemon-tcg-boltund-v-box"
       },
+      "10607713812811": {
+        "name": "Pokémon TCG: Base Set Booster Pack - 1st Edition",
+        "game": "POKÉMON",
+        "price": 48500.0,
+        "in_stock": true,
+        "preorder": false,
+        "url": "https://rogerz.dk/products/pokemon-tcg-base-set-booster-pack-1st-edition"
+      },
       "10605575504203": {
         "name": "Pokémon TCG: Black Bolt Elite Trainer Box (SV10.5)",
         "game": "POKÉMON",
@@ -6177,14 +6185,6 @@
         "in_stock": false,
         "preorder": false,
         "url": "https://rogerz.dk/products/pokemon-tcg-slashing-legends-collectors-tin"
-      },
-      "10607713812811": {
-        "name": "Pokémon TCG: Base Set Booster Pack - 1st Edition",
-        "game": "POKÉMON",
-        "price": 48500.0,
-        "in_stock": true,
-        "preorder": false,
-        "url": "https://rogerz.dk/products/pokemon-tcg-base-set-booster-pack-1st-edition"
       },
       "10605482148171": {
         "name": "Pokémon TCG: Destined Rivals Elite Trainer Box Case",
@@ -91032,7 +91032,7 @@
         "last_seen": "2026-12-04T19:33:53.181359+01:00"
       }
     },
-    "updated_at": "2026-12-07T13:04:13.400866+01:00"
+    "updated_at": "2026-12-07T13:08:55.661126+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -105833,19 +105833,19 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-07T12:01:32.565591+00:00",
+      "last_attempt": "2026-12-07T12:06:04.197849+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 3409,
+      "consecutive_failures": 3410,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "ok",
-      "last_attempt": "2026-12-07T11:56:17.626403+00:00",
-      "consecutive_failures": 0,
-      "last_error": "",
-      "observed_count": 4,
+      "status": "failed",
+      "last_attempt": "2026-12-07T12:06:06.946728+00:00",
+      "consecutive_failures": 1,
+      "last_error": "Proshop utilgængelig (Jina Reader: Jina Reader returned too little raw Proshop data (0 product links); pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
+      "observed_count": null,
       "last_success": "2026-12-07T11:56:17.626419+00:00",
       "last_count": 4,
       "transport_status": "available",
@@ -105951,11 +105951,11 @@
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-07T12:02:47.304295+00:00",
+      "last_attempt": "2026-12-07T12:07:17.616154+00:00",
       "last_success": "2026-12-07T11:17:07.641550+00:00",
       "last_count": 211,
       "observed_count": null,
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
@@ -106147,8 +106147,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-07T12:03:18.939801+00:00",
-      "consecutive_failures": 5096,
+      "last_attempt": "2026-12-07T12:07:52.484806+00:00",
+      "consecutive_failures": 5097,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -106156,8 +106156,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-07T12:03:19.840031+00:00",
-      "consecutive_failures": 11671,
+      "last_attempt": "2026-12-07T12:07:54.376682+00:00",
+      "consecutive_failures": 11672,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -106181,12 +106181,12 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-12-07T12:03:56.433300+00:00",
+      "last_attempt": "2026-12-07T12:08:39.038545+00:00",
       "last_success": "2026-12-07T11:53:53.254582+00:00",
       "last_count": 2272,
       "observed_count": null,
-      "consecutive_failures": 1,
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=21"
+      "consecutive_failures": 2,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-tins-andet-c-187_457.html?currency=DKK&page=16"
     },
     "faraos": {
       "status": "ok",
@@ -119574,7 +119574,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796645053,
+  "_last_full_scan_epoch": 1796645335,
   "proshop_detail_checks": {
     "3417744": 1796644270.2429824,
     "3447592": 1796644894.0327656,
