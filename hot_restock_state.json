@@ -144,6 +144,13 @@
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Figure-Collection-30th-Celebration-assorted/3519993",
         "fetch_via": "jina_reader"
       },
+      "3530348": {
+        "name": "Pokemon ex Box Sylveon 30th Celebration",
+        "price": null,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-ex-Box-Sylveon-30th-Celebration/3530348",
+        "fetch_via": "preserved_previous_scan"
+      },
       "3421827": {
         "name": "Pokemon TCG 2024 World Championships Deck",
         "price": 329.0,
@@ -184,13 +191,6 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Ditto-Premium-Collection-30th-Celebration/3519997",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3530348": {
-        "name": "Pokemon ex Box Sylveon 30th Celebration",
-        "price": null,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-ex-Box-Sylveon-30th-Celebration/3530348",
         "fetch_via": "preserved_previous_scan"
       },
       "3502023": {
@@ -1159,19 +1159,19 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1796650593.6658652,
-      "generic_failures": 1108,
+      "next_allowed_at": 1796651542.1232169,
+      "generic_failures": 1109,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-07T13:21:33.665844+00:00",
+      "last_failure_at": "2026-12-07T13:37:22.123193+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
       "backoff_level": 0,
       "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-07T13:29:22.222084+00:00",
-      "last_success_at": "2026-12-07T13:34:37.392145+00:00"
+      "generic_failures": 1,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-07T13:39:15.713066+00:00",
+      "last_success_at": "2026-12-07T13:38:20.338531+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1207,14 +1207,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796650518.4670744,
+      "next_allowed_at": 1796650789.6528745,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-07T13:31:18.467044+00:00"
+      "last_success_at": "2026-12-07T13:35:49.652843+00:00"
     }
   },
-  "updated_at": "2026-12-07T13:34:54.965403+00:00",
+  "updated_at": "2026-12-07T13:39:29.037202+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1239,7 +1239,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-07T13:31:17.059721+00:00"
+          "last_checked": "2026-12-07T13:35:48.495985+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1249,7 +1249,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796650275.6515975,
+      "last_discovery_epoch": 1796650547.7128723,
       "last_full_discovery_epoch": 1796631068.3830774,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1311,17 +1311,17 @@
     "3530352": 1796650253.5291307,
     "3530353": 1796650044.6684012,
     "3421827": 1796650421.1496663,
-    "3447590": 1796649641.0175362,
+    "3447590": 1796650643.79514,
     "3478501": 1796650156.0547943,
     "3502023": 1796650472.9949665,
     "3519996": 1796650310.5468464,
-    "3530348": 1796649641.0175362,
+    "3530348": 1796650588.6887913,
     "3530349": 1796650156.0547943,
     "3519993": 1796650421.1496663,
     "3519997": 1796649989.0008004,
     "3519992": 1796650363.9474027
   },
-  "proshop_broad_attempt_at": 1796650418.26002,
+  "proshop_broad_attempt_at": 1796650754.1328816,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1337,15 +1337,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 4,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-07T13:34:32.994890+00:00",
-    "details_or_listings_count": 4
+    "checked_at": "2026-12-07T13:39:15.712971+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 4,
-  "proshop_last_usable_at": "2026-12-07T13:34:37.392170+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_at": "2026-12-07T13:38:20.338547+00:00",
+  "proshop_broad_next_index": 2
 }
