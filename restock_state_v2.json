@@ -463,7 +463,7 @@
     "200279925": {
       "name": "Pokémon Battle Academy 2024",
       "price": 299.0,
-      "online_count": 51,
+      "online_count": 50,
       "online_stock": true,
       "is_exposed": true,
       "store_count": 32,
@@ -854,7 +854,7 @@
     "200279925": {
       "name": "Pokémon Battle Academy 2024",
       "price": 299.0,
-      "online_count": 51,
+      "online_count": 50,
       "online_stock": true,
       "is_exposed": true,
       "store_count": 19,
@@ -1074,7 +1074,7 @@
     "200279925": {
       "name": "Pokémon Battle Academy 2024",
       "price": 299.0,
-      "online_count": 51,
+      "online_count": 50,
       "online_stock": true,
       "is_exposed": true,
       "store_count": 1,
@@ -69964,7 +69964,7 @@
         "name": "30th Celebration Ditto Premium Collection",
         "game": "POKÉMON",
         "price": 799.0,
-        "in_stock": false,
+        "in_stock": true,
         "preorder": false,
         "url": "https://www.faraos.dk/games/kortspil/pokemon/premiumcollection/ditto/30th-celebration%C2%A0ditto-premium-collection-pokemon"
       },
@@ -86475,9 +86475,9 @@
         "set": "30th Anniversary",
         "type": "COLLECTION",
         "price": 799.0,
-        "in_stock": false,
+        "in_stock": true,
         "url": "https://www.faraos.dk/games/kortspil/pokemon/premiumcollection/ditto/30th-celebration%C2%A0ditto-premium-collection-pokemon",
-        "last_seen": "2026-11-28T00:29:29.162477+01:00"
+        "last_seen": "2026-12-07T09:12:57.089025+01:00"
       },
       "e4550a9e996e42edf4c4a9bae846f84f": {
         "source": "faraos",
@@ -91004,7 +91004,7 @@
         "last_seen": "2026-12-04T19:33:53.181359+01:00"
       }
     },
-    "updated_at": "2026-12-07T09:08:29.334805+01:00"
+    "updated_at": "2026-12-07T09:12:57.089025+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -105806,19 +105806,19 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-07T08:05:59.763988+00:00",
+      "last_attempt": "2026-12-07T08:11:04.789640+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 3362,
+      "consecutive_failures": 3363,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "ok",
-      "last_attempt": "2026-12-07T08:01:31.293588+00:00",
-      "consecutive_failures": 0,
-      "last_error": "",
-      "observed_count": 6,
+      "status": "failed",
+      "last_attempt": "2026-12-07T08:11:04.984147+00:00",
+      "consecutive_failures": 1,
+      "last_error": "Proshop utilgængelig (Jina Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort; pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
+      "observed_count": null,
       "last_success": "2026-12-07T08:01:31.293604+00:00",
       "last_count": 6,
       "transport_status": "available",
@@ -106120,8 +106120,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-07T08:07:40.308316+00:00",
-      "consecutive_failures": 5049,
+      "last_attempt": "2026-12-07T08:12:17.397548+00:00",
+      "consecutive_failures": 5050,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -106129,8 +106129,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-07T08:07:41.386048+00:00",
-      "consecutive_failures": 11624,
+      "last_attempt": "2026-12-07T08:12:18.321476+00:00",
+      "consecutive_failures": 11625,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -106154,12 +106154,12 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-12-07T08:08:09.612458+00:00",
+      "last_attempt": "2026-12-07T08:12:39.528539+00:00",
       "last_success": "2026-12-07T07:54:05.762797+00:00",
       "last_count": 2272,
       "observed_count": null,
-      "consecutive_failures": 3,
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=3"
+      "consecutive_failures": 4,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=13"
     },
     "faraos": {
       "status": "ok",
@@ -119543,7 +119543,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796630909,
+  "_last_full_scan_epoch": 1796631177,
   "proshop_detail_checks": {
     "3417744": 1796629580.4225893,
     "3447592": 1796630164.3343358,
