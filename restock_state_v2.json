@@ -366,11 +366,11 @@
       "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Lucario-ex-League-Battle-Deck/3447590",
       "fetch_via": "jina_reader"
     },
-    "3417744": {
-      "name": "Pokemon TCG Mega Charizard X ex Ultra-Premium Collection",
+    "3478497": {
+      "name": "Pokemon TCG 2-pack Booster",
       "price": null,
       "stock": "UDSOLGT",
-      "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Charizard-X-ex-Ultra-Premium-Collection/3417744",
+      "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2-pack-Booster/3478497",
       "fetch_via": "jina_verified_detail"
     }
   },
@@ -456,7 +456,7 @@
     "200279925": {
       "name": "Pokémon Battle Academy 2024",
       "price": 299.0,
-      "online_count": 49,
+      "online_count": 48,
       "online_stock": true,
       "is_exposed": true,
       "store_count": 32,
@@ -839,7 +839,7 @@
     "200279925": {
       "name": "Pokémon Battle Academy 2024",
       "price": 299.0,
-      "online_count": 49,
+      "online_count": 48,
       "online_stock": true,
       "is_exposed": true,
       "store_count": 19,
@@ -1101,7 +1101,7 @@
     "200279925": {
       "name": "Pokémon Battle Academy 2024",
       "price": 299.0,
-      "online_count": 49,
+      "online_count": 48,
       "online_stock": true,
       "is_exposed": true,
       "store_count": 1,
@@ -21821,6 +21821,14 @@
         "preorder": false,
         "url": "https://baltzergames.dk/products/pokemon-tin-pikachu-tin-lunchbox"
       },
+      "15259835793734": {
+        "name": "Surging Sparks: Pachirisu Checklane Blister",
+        "game": "POKÉMON",
+        "price": 80.0,
+        "in_stock": false,
+        "preorder": false,
+        "url": "https://baltzergames.dk/products/surging-sparks-pachirisu-checklane-blister"
+      },
       "15245472596294": {
         "name": "Scarlet & Violet: Macchamp Checklane Blister - Pokemon: Trading Card Game",
         "game": "POKÉMON",
@@ -21836,14 +21844,6 @@
         "in_stock": true,
         "preorder": false,
         "url": "https://baltzergames.dk/products/scarlet-violet-surging-spark-booster-1"
-      },
-      "15259835793734": {
-        "name": "Surging Sparks: Pachirisu Checklane Blister",
-        "game": "POKÉMON",
-        "price": 80.0,
-        "in_stock": false,
-        "preorder": false,
-        "url": "https://baltzergames.dk/products/surging-sparks-pachirisu-checklane-blister"
       },
       "15259800371526": {
         "name": "Surging Sparks: Wooper Checklane Blister",
@@ -91071,7 +91071,7 @@
         "last_seen": "2026-12-04T19:33:53.181359+01:00"
       }
     },
-    "updated_at": "2026-12-07T13:29:16.837955+01:00"
+    "updated_at": "2026-12-07T13:35:25.418901+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -105935,20 +105935,20 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-07T12:26:05.512118+00:00",
+      "last_attempt": "2026-12-07T12:31:33.703117+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 3414,
+      "consecutive_failures": 3415,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "failed",
-      "last_attempt": "2026-12-07T12:26:07.944861+00:00",
-      "consecutive_failures": 1,
-      "last_error": "Proshop utilgængelig (Jina Reader: Jina Reader returned too little raw Proshop data (0 product links); pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
-      "observed_count": null,
-      "last_success": "2026-12-07T12:16:15.684412+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-07T12:31:39.876350+00:00",
+      "consecutive_failures": 0,
+      "last_error": "",
+      "observed_count": 5,
+      "last_success": "2026-12-07T12:31:39.876366+00:00",
       "last_count": 5,
       "transport_status": "available",
       "coverage_status": "unverified",
@@ -106053,11 +106053,11 @@
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-07T12:27:19.241411+00:00",
+      "last_attempt": "2026-12-07T12:32:49.260240+00:00",
       "last_success": "2026-12-07T12:22:11.482836+00:00",
       "last_count": 215,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
@@ -106249,8 +106249,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-07T12:27:59.847800+00:00",
-      "consecutive_failures": 5101,
+      "last_attempt": "2026-12-07T12:33:34.508422+00:00",
+      "consecutive_failures": 5102,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -106258,8 +106258,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-07T12:28:00.968744+00:00",
-      "consecutive_failures": 11676,
+      "last_attempt": "2026-12-07T12:33:35.560010+00:00",
+      "consecutive_failures": 11677,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -106282,13 +106282,13 @@
       "observed_count": 0
     },
     "kelz0r": {
-      "status": "ok",
-      "last_attempt": "2026-12-07T12:28:58.911101+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-07T12:34:31.443735+00:00",
       "last_success": "2026-12-07T12:28:58.911118+00:00",
       "last_count": 2272,
-      "observed_count": 2272,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "429 Client Error: Too Many Requests for url: https://www.kelz0r.dk/magic/pokemon-boosters-c-187_191.html?currency=DKK&page=23"
     },
     "faraos": {
       "status": "ok",
@@ -119683,19 +119683,19 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1796646557,
+  "_last_full_scan_epoch": 1796646925,
   "proshop_detail_checks": {
     "3417744": 1796646070.9384732,
     "3447592": 1796644894.0327656,
     "3478496": 1796645772.2098937,
-    "3478497": 1796644270.2429824,
+    "3478497": 1796646695.461992,
     "3478498": 1796644894.0327656,
     "3519999": 1796646070.9384732,
     "3530351": 1796413275.425792,
     "3530352": 1795955764.7855225,
     "3530353": 1796634090.4964027,
     "3421827": 1794599166.5642803,
-    "3447590": 1796644571.9273663,
+    "3447590": 1796646695.461992,
     "3478501": 1796212901.231989,
     "3530350": 1796644571.9273663,
     "3519993": 1796645772.2098937,
