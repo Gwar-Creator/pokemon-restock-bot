@@ -1533,7 +1533,7 @@
           "sold_in_stores": true,
           "sold_online": true,
           "stage": "LIVE_STOCK",
-          "stock_online": 55,
+          "stock_online": 45,
           "stock_stores": 19
         },
         "br": {
@@ -1544,7 +1544,7 @@
           "sold_in_stores": true,
           "sold_online": true,
           "stage": "LIVE_STOCK",
-          "stock_online": 55,
+          "stock_online": 45,
           "stock_stores": 32
         },
         "foetex": {
@@ -1555,7 +1555,7 @@
           "sold_in_stores": true,
           "sold_online": true,
           "stage": "LIVE_STOCK",
-          "stock_online": 55,
+          "stock_online": 45,
           "stock_stores": 1
         }
       }
@@ -5751,11 +5751,11 @@
         "br": {
           "expected_available_from": null,
           "id": "200380909",
-          "is_exposed": true,
+          "is_exposed": false,
           "price": 49.0,
           "sold_in_stores": true,
           "sold_online": false,
-          "stage": "EXPOSED_NO_STOCK",
+          "stage": "DATED_PREP",
           "stock_online": 0,
           "stock_stores": 0
         },
@@ -5796,7 +5796,7 @@
           "sold_online": true,
           "stage": "LIVE_STOCK",
           "stock_online": 0,
-          "stock_stores": 11
+          "stock_stores": 10
         },
         "foetex": {
           "expected_available_from": null,
@@ -5846,7 +5846,7 @@
           "sold_online": true,
           "stage": "LIVE_STOCK",
           "stock_online": 0,
-          "stock_stores": 74
+          "stock_stores": 73
         }
       }
     },
@@ -6057,7 +6057,7 @@
           "sold_in_stores": true,
           "sold_online": true,
           "stage": "LIVE_STOCK",
-          "stock_online": 82,
+          "stock_online": 72,
           "stock_stores": 0
         },
         "br": {
@@ -6068,7 +6068,7 @@
           "sold_in_stores": true,
           "sold_online": true,
           "stage": "LIVE_STOCK",
-          "stock_online": 82,
+          "stock_online": 72,
           "stock_stores": 0
         },
         "foetex": {
@@ -6079,7 +6079,7 @@
           "sold_in_stores": true,
           "sold_online": true,
           "stage": "LIVE_STOCK",
-          "stock_online": 82,
+          "stock_online": 72,
           "stock_stores": 0
         }
       }
@@ -6096,7 +6096,7 @@
           "sold_in_stores": true,
           "sold_online": true,
           "stage": "LIVE_STOCK",
-          "stock_online": 98,
+          "stock_online": 75,
           "stock_stores": 0
         },
         "br": {
@@ -6107,7 +6107,7 @@
           "sold_in_stores": true,
           "sold_online": true,
           "stage": "LIVE_STOCK",
-          "stock_online": 98,
+          "stock_online": 75,
           "stock_stores": 0
         },
         "foetex": {
@@ -6118,7 +6118,7 @@
           "sold_in_stores": true,
           "sold_online": true,
           "stage": "LIVE_STOCK",
-          "stock_online": 98,
+          "stock_online": 75,
           "stock_stores": 0
         }
       }
@@ -6171,10 +6171,10 @@
           "id": "200392203",
           "is_exposed": false,
           "price": 249.0,
-          "sold_in_stores": true,
-          "sold_online": true,
-          "stage": "HIDDEN_STOCK",
-          "stock_online": 1980,
+          "sold_in_stores": false,
+          "sold_online": false,
+          "stage": "PREPARED",
+          "stock_online": 0,
           "stock_stores": 0
         },
         "br": {
@@ -6182,10 +6182,10 @@
           "id": "200392203",
           "is_exposed": false,
           "price": 249.0,
-          "sold_in_stores": true,
-          "sold_online": true,
-          "stage": "HIDDEN_STOCK",
-          "stock_online": 1980,
+          "sold_in_stores": false,
+          "sold_online": false,
+          "stage": "PREPARED",
+          "stock_online": 0,
           "stock_stores": 0
         },
         "foetex": {
@@ -6193,10 +6193,10 @@
           "id": "200392203",
           "is_exposed": false,
           "price": 249.0,
-          "sold_in_stores": true,
-          "sold_online": true,
-          "stage": "HIDDEN_STOCK",
-          "stock_online": 1980,
+          "sold_in_stores": false,
+          "sold_online": false,
+          "stage": "PREPARED",
+          "stock_online": 0,
           "stock_stores": 0
         }
       }
@@ -6403,33 +6403,33 @@
         "bilka": {
           "expected_available_from": null,
           "id": "200392804",
-          "is_exposed": false,
+          "is_exposed": true,
           "price": 249.0,
-          "sold_in_stores": false,
-          "sold_online": false,
-          "stage": "PREPARED",
+          "sold_in_stores": true,
+          "sold_online": true,
+          "stage": "EXPOSED_NO_STOCK",
           "stock_online": 0,
           "stock_stores": 0
         },
         "br": {
           "expected_available_from": null,
           "id": "200392804",
-          "is_exposed": false,
+          "is_exposed": true,
           "price": 249.0,
-          "sold_in_stores": false,
-          "sold_online": false,
-          "stage": "PREPARED",
+          "sold_in_stores": true,
+          "sold_online": true,
+          "stage": "EXPOSED_NO_STOCK",
           "stock_online": 0,
           "stock_stores": 0
         },
         "foetex": {
           "expected_available_from": null,
           "id": "200392804",
-          "is_exposed": false,
+          "is_exposed": true,
           "price": 249.0,
-          "sold_in_stores": false,
-          "sold_online": false,
-          "stage": "PREPARED",
+          "sold_in_stores": true,
+          "sold_online": true,
+          "stage": "EXPOSED_NO_STOCK",
           "stock_online": 0,
           "stock_stores": 0
         }
@@ -6442,33 +6442,33 @@
         "bilka": {
           "expected_available_from": null,
           "id": "200392805",
-          "is_exposed": false,
+          "is_exposed": true,
           "price": 249.0,
-          "sold_in_stores": false,
-          "sold_online": false,
-          "stage": "PREPARED",
+          "sold_in_stores": true,
+          "sold_online": true,
+          "stage": "EXPOSED_NO_STOCK",
           "stock_online": 0,
           "stock_stores": 0
         },
         "br": {
           "expected_available_from": null,
           "id": "200392805",
-          "is_exposed": false,
+          "is_exposed": true,
           "price": 249.0,
-          "sold_in_stores": false,
-          "sold_online": false,
-          "stage": "PREPARED",
+          "sold_in_stores": true,
+          "sold_online": true,
+          "stage": "EXPOSED_NO_STOCK",
           "stock_online": 0,
           "stock_stores": 0
         },
         "foetex": {
           "expected_available_from": null,
           "id": "200392805",
-          "is_exposed": false,
+          "is_exposed": true,
           "price": 249.0,
-          "sold_in_stores": false,
-          "sold_online": false,
-          "stage": "PREPARED",
+          "sold_in_stores": true,
+          "sold_online": true,
+          "stage": "EXPOSED_NO_STOCK",
           "stock_online": 0,
           "stock_stores": 0
         }
@@ -6652,9 +6652,9 @@
           "price": 599.0,
           "sold_in_stores": true,
           "sold_online": true,
-          "stage": "EXPOSED_NO_STOCK",
+          "stage": "LIVE_STOCK",
           "stock_online": 0,
-          "stock_stores": 0
+          "stock_stores": 1
         },
         "foetex": {
           "expected_available_from": null,
@@ -6691,9 +6691,9 @@
           "price": 349.0,
           "sold_in_stores": true,
           "sold_online": true,
-          "stage": "LIVE_STOCK",
+          "stage": "EXPOSED_NO_STOCK",
           "stock_online": 0,
-          "stock_stores": 2
+          "stock_stores": 0
         },
         "foetex": {
           "expected_available_from": null,
@@ -6760,7 +6760,7 @@
           "sold_online": false,
           "stage": "LIVE_STOCK",
           "stock_online": 0,
-          "stock_stores": 15
+          "stock_stores": 14
         },
         "br": {
           "expected_available_from": null,
@@ -6771,7 +6771,7 @@
           "sold_online": false,
           "stage": "LIVE_STOCK",
           "stock_online": 0,
-          "stock_stores": 28
+          "stock_stores": 26
         },
         "foetex": {
           "expected_available_from": null,
@@ -6849,7 +6849,7 @@
           "sold_online": true,
           "stage": "LIVE_STOCK",
           "stock_online": 0,
-          "stock_stores": 11
+          "stock_stores": 10
         },
         "foetex": {
           "expected_available_from": null,
@@ -6877,7 +6877,7 @@
           "sold_online": false,
           "stage": "HIDDEN_STOCK",
           "stock_online": 0,
-          "stock_stores": 19
+          "stock_stores": 18
         },
         "br": {
           "expected_available_from": null,
@@ -6899,7 +6899,7 @@
           "sold_online": false,
           "stage": "HIDDEN_STOCK",
           "stock_online": 0,
-          "stock_stores": 78
+          "stock_stores": 76
         }
       }
     },
@@ -7178,549 +7178,6 @@
     }
   },
   "events": [
-    {
-      "event": "CHANGE",
-      "fields": [
-        "online_to"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekort checklane boosterpakke",
-      "product_id": "200397058",
-      "sku": "11399550-EA",
-      "source": "foetex",
-      "stage_after": "DATED_PREP",
-      "stage_before": "DATED_PREP",
-      "ts": 1793945689.7823808
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "online_to"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekort checklane boosterpakke",
-      "product_id": "200397059",
-      "sku": "11399551-EA",
-      "source": "foetex",
-      "stage_after": "DATED_PREP",
-      "stage_before": "DATED_PREP",
-      "ts": 1793945689.782386
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "stock_count_online"
-      ],
-      "name": "Pokémon Mega Evolution Delta Reign samlekort boosterpakke",
-      "product_id": "200397060",
-      "sku": "11399552-EA",
-      "source": "foetex",
-      "stage_after": "HIDDEN_STOCK",
-      "stage_before": "HIDDEN_STOCK",
-      "ts": 1793945689.7823923
-    },
-    {
-      "event": "CROSS_CHANGE",
-      "fields": [
-        "bilka",
-        "br",
-        "foetex"
-      ],
-      "name": "Pokémon Mega Evolution Delta Reign samlekort boosterpakke",
-      "product_id": "11399552-EA",
-      "sku": "11399552-EA",
-      "source": "cross_salling",
-      "stage_after": null,
-      "stage_before": null,
-      "ts": 1793945693.3115757
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokemon Elite Trainer Box: Mega Evolution Delta Reign samlekort box",
-      "product_id": "200397051",
-      "sku": "11398796-EA",
-      "source": "bilka",
-      "stage_after": "LIVE_STOCK",
-      "stage_before": "HIDDEN_STOCK",
-      "ts": 1793949579.2964628
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign boosterbundle samlekort",
-      "product_id": "200397052",
-      "sku": "11398797-EA",
-      "source": "bilka",
-      "stage_after": "EXPOSED_NO_STOCK",
-      "stage_before": "DATED_PREP",
-      "ts": 1793949579.29647
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekortpakker",
-      "product_id": "200397053",
-      "sku": "11398798-EA",
-      "source": "bilka",
-      "stage_after": "LIVE_STOCK",
-      "stage_before": "HIDDEN_STOCK",
-      "ts": 1793949579.2964752
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekort booster pakke",
-      "product_id": "200397054",
-      "sku": "11398799-EA",
-      "source": "bilka",
-      "stage_after": "LIVE_STOCK",
-      "stage_before": "HIDDEN_STOCK",
-      "ts": 1793949579.2964792
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekort checklane boosterpakke",
-      "product_id": "200397058",
-      "sku": "11399550-EA",
-      "source": "bilka",
-      "stage_after": "LIVE_STOCK",
-      "stage_before": "HIDDEN_STOCK",
-      "ts": 1793949579.296483
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekort checklane boosterpakke",
-      "product_id": "200397059",
-      "sku": "11399551-EA",
-      "source": "bilka",
-      "stage_after": "EXPOSED_NO_STOCK",
-      "stage_before": "DATED_PREP",
-      "ts": 1793949579.2964869
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokémon Mega Evolution Delta Reign samlekort boosterpakke",
-      "product_id": "200397060",
-      "sku": "11399552-EA",
-      "source": "bilka",
-      "stage_after": "LIVE_STOCK",
-      "stage_before": "HIDDEN_STOCK",
-      "ts": 1793949579.2964907
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokemon 30th Celebration Battle Deck",
-      "product_id": "200397757",
-      "sku": "11406753-EA",
-      "source": "bilka",
-      "stage_after": "DATED_PREP",
-      "stage_before": null,
-      "ts": 1793949579.2964993
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokémon 30th Celebration Ditto Premium Collection",
-      "product_id": "200397759",
-      "sku": "11406755-EA",
-      "source": "bilka",
-      "stage_after": "DATED_PREP",
-      "stage_before": null,
-      "ts": 1793949579.2965038
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokémon Mew TCG 30th celebration - flere varianter - assorteret",
-      "product_id": "200397760",
-      "sku": "11406756-EA",
-      "source": "bilka",
-      "stage_after": "DATED_PREP",
-      "stage_before": null,
-      "ts": 1793949579.2965055
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokémon 30th Celebration Ultra-Premium Collection",
-      "product_id": "200397762",
-      "sku": "11406758-EA",
-      "source": "bilka",
-      "stage_after": "DATED_PREP",
-      "stage_before": null,
-      "ts": 1793949579.2965062
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokémon 30th Celebration Ultra-Premium Collection",
-      "product_id": "200397763",
-      "sku": "11406759-EA",
-      "source": "bilka",
-      "stage_after": "DATED_PREP",
-      "stage_before": null,
-      "ts": 1793949579.296507
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokemon Elite Trainer Box: Mega Evolution Delta Reign samlekort box",
-      "product_id": "200397051",
-      "sku": "11398796-EA",
-      "source": "foetex",
-      "stage_after": "EXPOSED_NO_STOCK",
-      "stage_before": "DATED_PREP",
-      "ts": 1793949580.498386
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign boosterbundle samlekort",
-      "product_id": "200397052",
-      "sku": "11398797-EA",
-      "source": "foetex",
-      "stage_after": "EXPOSED_NO_STOCK",
-      "stage_before": "DATED_PREP",
-      "ts": 1793949580.4983916
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekortpakker",
-      "product_id": "200397053",
-      "sku": "11398798-EA",
-      "source": "foetex",
-      "stage_after": "EXPOSED_NO_STOCK",
-      "stage_before": "DATED_PREP",
-      "ts": 1793949580.498396
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekort booster pakke",
-      "product_id": "200397054",
-      "sku": "11398799-EA",
-      "source": "foetex",
-      "stage_after": "LIVE_STOCK",
-      "stage_before": "HIDDEN_STOCK",
-      "ts": 1793949580.4984
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekort checklane boosterpakke",
-      "product_id": "200397058",
-      "sku": "11399550-EA",
-      "source": "foetex",
-      "stage_after": "EXPOSED_NO_STOCK",
-      "stage_before": "DATED_PREP",
-      "ts": 1793949580.498404
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekort checklane boosterpakke",
-      "product_id": "200397059",
-      "sku": "11399551-EA",
-      "source": "foetex",
-      "stage_after": "EXPOSED_NO_STOCK",
-      "stage_before": "DATED_PREP",
-      "ts": 1793949580.4984076
-    },
-    {
-      "event": "CHANGE",
-      "fields": [
-        "is_exposed",
-        "stage"
-      ],
-      "name": "Pokémon Mega Evolution Delta Reign samlekort boosterpakke",
-      "product_id": "200397060",
-      "sku": "11399552-EA",
-      "source": "foetex",
-      "stage_after": "LIVE_STOCK",
-      "stage_before": "HIDDEN_STOCK",
-      "ts": 1793949580.4984114
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokemon 30th Celebration Battle Deck",
-      "product_id": "200397757",
-      "sku": "11406753-EA",
-      "source": "foetex",
-      "stage_after": "DATED_PREP",
-      "stage_before": null,
-      "ts": 1793949580.4984193
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokémon 30th Celebration Ditto Premium Collection",
-      "product_id": "200397759",
-      "sku": "11406755-EA",
-      "source": "foetex",
-      "stage_after": "DATED_PREP",
-      "stage_before": null,
-      "ts": 1793949580.4984214
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokémon 30th Celebration Ultra-Premium Collection",
-      "product_id": "200397762",
-      "sku": "11406758-EA",
-      "source": "foetex",
-      "stage_after": "DATED_PREP",
-      "stage_before": null,
-      "ts": 1793949580.4984229
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokémon 30th Celebration Ultra-Premium Collection",
-      "product_id": "200397763",
-      "sku": "11406759-EA",
-      "source": "foetex",
-      "stage_after": "DATED_PREP",
-      "stage_before": null,
-      "ts": 1793949580.4984236
-    },
-    {
-      "event": "CROSS_CHANGE",
-      "fields": [
-        "bilka",
-        "foetex"
-      ],
-      "name": "Pokemon Elite Trainer Box: Mega Evolution Delta Reign samlekort box",
-      "product_id": "11398796-EA",
-      "sku": "11398796-EA",
-      "source": "cross_salling",
-      "stage_after": null,
-      "stage_before": null,
-      "ts": 1793949585.2823148
-    },
-    {
-      "event": "CROSS_CHANGE",
-      "fields": [
-        "bilka",
-        "foetex"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign boosterbundle samlekort",
-      "product_id": "11398797-EA",
-      "sku": "11398797-EA",
-      "source": "cross_salling",
-      "stage_after": null,
-      "stage_before": null,
-      "ts": 1793949585.2823215
-    },
-    {
-      "event": "CROSS_CHANGE",
-      "fields": [
-        "bilka",
-        "foetex"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekortpakker",
-      "product_id": "11398798-EA",
-      "sku": "11398798-EA",
-      "source": "cross_salling",
-      "stage_after": null,
-      "stage_before": null,
-      "ts": 1793949585.2823248
-    },
-    {
-      "event": "CROSS_CHANGE",
-      "fields": [
-        "bilka",
-        "foetex"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekort booster pakke",
-      "product_id": "11398799-EA",
-      "sku": "11398799-EA",
-      "source": "cross_salling",
-      "stage_after": null,
-      "stage_before": null,
-      "ts": 1793949585.2823274
-    },
-    {
-      "event": "CROSS_CHANGE",
-      "fields": [
-        "bilka",
-        "foetex"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekort checklane boosterpakke",
-      "product_id": "11399550-EA",
-      "sku": "11399550-EA",
-      "source": "cross_salling",
-      "stage_after": null,
-      "stage_before": null,
-      "ts": 1793949585.2823293
-    },
-    {
-      "event": "CROSS_CHANGE",
-      "fields": [
-        "bilka",
-        "foetex"
-      ],
-      "name": "Pokemon Mega Evolution Delta Reign samlekort checklane boosterpakke",
-      "product_id": "11399551-EA",
-      "sku": "11399551-EA",
-      "source": "cross_salling",
-      "stage_after": null,
-      "stage_before": null,
-      "ts": 1793949585.282331
-    },
-    {
-      "event": "CROSS_CHANGE",
-      "fields": [
-        "bilka",
-        "foetex"
-      ],
-      "name": "Pokémon Mega Evolution Delta Reign samlekort boosterpakke",
-      "product_id": "11399552-EA",
-      "sku": "11399552-EA",
-      "source": "cross_salling",
-      "stage_after": null,
-      "stage_before": null,
-      "ts": 1793949585.282333
-    },
-    {
-      "event": "CROSS_NEW",
-      "fields": [
-        "sources"
-      ],
-      "name": "Pokemon 30th Celebration Battle Deck",
-      "product_id": "11406753-EA",
-      "sku": "11406753-EA",
-      "source": "cross_salling",
-      "stage_after": null,
-      "stage_before": null,
-      "ts": 1793949585.282347
-    },
-    {
-      "event": "CROSS_NEW",
-      "fields": [
-        "sources"
-      ],
-      "name": "Pokémon 30th Celebration Ditto Premium Collection",
-      "product_id": "11406755-EA",
-      "sku": "11406755-EA",
-      "source": "cross_salling",
-      "stage_after": null,
-      "stage_before": null,
-      "ts": 1793949585.282348
-    },
-    {
-      "event": "CROSS_NEW",
-      "fields": [
-        "sources"
-      ],
-      "name": "Pokémon 30th Celebration Ultra-Premium Collection",
-      "product_id": "11406758-EA",
-      "sku": "11406758-EA",
-      "source": "cross_salling",
-      "stage_after": null,
-      "stage_before": null,
-      "ts": 1793949585.2823489
-    },
-    {
-      "event": "CROSS_NEW",
-      "fields": [
-        "sources"
-      ],
-      "name": "Pokémon 30th Celebration Ultra-Premium Collection",
-      "product_id": "11406759-EA",
-      "sku": "11406759-EA",
-      "source": "cross_salling",
-      "stage_after": null,
-      "stage_before": null,
-      "ts": 1793949585.2823493
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokemon 30th Celebration Battle Deck",
-      "product_id": "200397757",
-      "sku": "11406753-EA",
-      "source": "br",
-      "stage_after": "EXPOSED_NO_STOCK",
-      "stage_before": null,
-      "ts": 1793949879.2292376
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokémon 30th Celebration Ditto Premium Collection",
-      "product_id": "200397759",
-      "sku": "11406755-EA",
-      "source": "br",
-      "stage_after": "EXPOSED_NO_STOCK",
-      "stage_before": null,
-      "ts": 1793949879.229245
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokémon Mew TCG 30th celebration - flere varianter - assorteret",
-      "product_id": "200397760",
-      "sku": "11406756-EA",
-      "source": "br",
-      "stage_after": "EXPOSED_NO_STOCK",
-      "stage_before": null,
-      "ts": 1793949879.2292485
-    },
-    {
-      "event": "NEW",
-      "fields": [],
-      "name": "Pokémon 30th Celebration Ultra-Premium Collection",
-      "product_id": "200397762",
-      "sku": "11406758-EA",
-      "source": "br",
-      "stage_after": "EXPOSED_NO_STOCK",
-      "stage_before": null,
-      "ts": 1793949879.229251
-    },
     {
       "event": "NEW",
       "fields": [],
@@ -23244,12 +22701,637 @@
       "stage_after": null,
       "stage_before": null,
       "ts": 1796574598.0474014
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "stock_count_online"
+      ],
+      "name": "Pokémon Battle Academy 2024",
+      "product_id": "200279925",
+      "sku": "10791068-EA",
+      "source": "br",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676900.5159109
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "is_exposed",
+        "stage"
+      ],
+      "name": "Pokémon Pitch Black 1-pak – flere varianter – assorteret",
+      "product_id": "200380909",
+      "sku": "11320906-EA",
+      "source": "br",
+      "stage_after": "DATED_PREP",
+      "stage_before": "EXPOSED_NO_STOCK",
+      "ts": 1796676900.5165339
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "in_stock_stores_count"
+      ],
+      "name": "Pokémon ME05 Pitch Black samlekort",
+      "product_id": "200380910",
+      "sku": "11320907-EA",
+      "source": "br",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676900.5165443
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "stock_count_online"
+      ],
+      "name": "Pokemon Tin Fall ex",
+      "product_id": "200385298",
+      "sku": "11350618-EA",
+      "source": "br",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676900.5165882
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "stock_count_online"
+      ],
+      "name": "Pokémon Tin Fall ex",
+      "product_id": "200385299",
+      "sku": "11350619-EA",
+      "source": "br",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676900.5165966
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "f_stock_availability",
+        "online_from",
+        "online_to",
+        "sold_in_stores",
+        "sold_online",
+        "stage",
+        "stock_count_online"
+      ],
+      "name": "Pokémon Tech Sticker Collection 30th",
+      "product_id": "200392203",
+      "sku": "11379491-EA",
+      "source": "br",
+      "stage_after": "PREPARED",
+      "stage_before": "HIDDEN_STOCK",
+      "ts": 1796676900.5166109
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "f_stock_availability",
+        "is_exposed",
+        "online_from",
+        "online_to",
+        "quantity_restriction",
+        "sold_in_stores",
+        "sold_online",
+        "stage"
+      ],
+      "name": "Pokémon 30th Exeggutor sticker",
+      "product_id": "200392804",
+      "sku": "11381812-EA",
+      "source": "br",
+      "stage_after": "EXPOSED_NO_STOCK",
+      "stage_before": "PREPARED",
+      "ts": 1796676900.5166495
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "f_stock_availability",
+        "is_exposed",
+        "online_from",
+        "online_to",
+        "quantity_restriction",
+        "sold_in_stores",
+        "sold_online",
+        "stage"
+      ],
+      "name": "Pokémon 30th Lucario sticker ",
+      "product_id": "200392805",
+      "sku": "11381814-EA",
+      "source": "br",
+      "stage_after": "EXPOSED_NO_STOCK",
+      "stage_before": "PREPARED",
+      "ts": 1796676900.5166574
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "f_stock_availability",
+        "in_stock_stores_count",
+        "stage"
+      ],
+      "name": "Pokemon Elite Trainer Box: Mega Evolution Delta Reign samlekort box",
+      "product_id": "200397051",
+      "sku": "11398796-EA",
+      "source": "br",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "EXPOSED_NO_STOCK",
+      "ts": 1796676900.5166879
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "f_stock_availability",
+        "in_stock_stores_count",
+        "stage"
+      ],
+      "name": "Pokemon Mega Evolution Delta Reign boosterbundle samlekort",
+      "product_id": "200397052",
+      "sku": "11398797-EA",
+      "source": "br",
+      "stage_after": "EXPOSED_NO_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676900.516695
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "in_stock_stores_count"
+      ],
+      "name": "Pokemon Mega Evolution Delta Reign samlekort booster pakke",
+      "product_id": "200397054",
+      "sku": "11398799-EA",
+      "source": "br",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676900.5167086
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "in_stock_stores_count"
+      ],
+      "name": "Pokemon Mega Evolution Delta Reign samlekort checklane boosterpakke",
+      "product_id": "200397059",
+      "sku": "11399551-EA",
+      "source": "br",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676900.5167217
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "stock_count_online"
+      ],
+      "name": "Pokémon Battle Academy 2024",
+      "product_id": "200279925",
+      "sku": "10791068-EA",
+      "source": "bilka",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676901.7798197
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "stock_count_online"
+      ],
+      "name": "Pokemon Tin Fall ex",
+      "product_id": "200385298",
+      "sku": "11350618-EA",
+      "source": "bilka",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676901.7804766
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "stock_count_online"
+      ],
+      "name": "Pokémon Tin Fall ex",
+      "product_id": "200385299",
+      "sku": "11350619-EA",
+      "source": "bilka",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676901.7804847
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "f_stock_availability",
+        "online_from",
+        "online_to",
+        "sold_in_stores",
+        "sold_online",
+        "stage",
+        "stock_count_online"
+      ],
+      "name": "Pokémon Tech Sticker Collection 30th",
+      "product_id": "200392203",
+      "sku": "11379491-EA",
+      "source": "bilka",
+      "stage_after": "PREPARED",
+      "stage_before": "HIDDEN_STOCK",
+      "ts": 1796676901.7804987
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "f_stock_availability",
+        "is_exposed",
+        "online_from",
+        "online_to",
+        "quantity_restriction",
+        "sold_in_stores",
+        "sold_online",
+        "stage"
+      ],
+      "name": "Pokémon 30th Exeggutor sticker",
+      "product_id": "200392804",
+      "sku": "11381812-EA",
+      "source": "bilka",
+      "stage_after": "EXPOSED_NO_STOCK",
+      "stage_before": "PREPARED",
+      "ts": 1796676901.780548
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "f_stock_availability",
+        "is_exposed",
+        "online_from",
+        "online_to",
+        "quantity_restriction",
+        "sold_in_stores",
+        "sold_online",
+        "stage"
+      ],
+      "name": "Pokémon 30th Lucario sticker ",
+      "product_id": "200392805",
+      "sku": "11381814-EA",
+      "source": "bilka",
+      "stage_after": "EXPOSED_NO_STOCK",
+      "stage_before": "PREPARED",
+      "ts": 1796676901.7805562
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "in_stock_stores_count"
+      ],
+      "name": "Pokemon Mega Evolution Delta Reign samlekort booster pakke",
+      "product_id": "200397054",
+      "sku": "11398799-EA",
+      "source": "bilka",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676901.7806072
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "in_stock_stores_count"
+      ],
+      "name": "Pokémon Mega Evolution Delta Reign samlekort boosterpakke",
+      "product_id": "200397060",
+      "sku": "11399552-EA",
+      "source": "bilka",
+      "stage_after": "HIDDEN_STOCK",
+      "stage_before": "HIDDEN_STOCK",
+      "ts": 1796676901.7806253
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "stock_count_online"
+      ],
+      "name": "Pokémon Battle Academy 2024",
+      "product_id": "200279925",
+      "sku": "10791068-EA",
+      "source": "foetex",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676902.9947605
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "in_stock_stores_count"
+      ],
+      "name": "Pokémon Pitch Black Checklane Booster Pack",
+      "product_id": "200380911",
+      "sku": "11320909-EA",
+      "source": "foetex",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676902.9954007
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "stock_count_online"
+      ],
+      "name": "Pokemon Tin Fall ex",
+      "product_id": "200385298",
+      "sku": "11350618-EA",
+      "source": "foetex",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676902.9954386
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "stock_count_online"
+      ],
+      "name": "Pokémon Tin Fall ex",
+      "product_id": "200385299",
+      "sku": "11350619-EA",
+      "source": "foetex",
+      "stage_after": "LIVE_STOCK",
+      "stage_before": "LIVE_STOCK",
+      "ts": 1796676902.9954472
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "f_stock_availability",
+        "online_from",
+        "online_to",
+        "sold_in_stores",
+        "sold_online",
+        "stage",
+        "stock_count_online"
+      ],
+      "name": "Pokémon Tech Sticker Collection 30th",
+      "product_id": "200392203",
+      "sku": "11379491-EA",
+      "source": "foetex",
+      "stage_after": "PREPARED",
+      "stage_before": "HIDDEN_STOCK",
+      "ts": 1796676902.995462
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "f_stock_availability",
+        "is_exposed",
+        "online_from",
+        "online_to",
+        "quantity_restriction",
+        "sold_in_stores",
+        "sold_online",
+        "stage"
+      ],
+      "name": "Pokémon 30th Exeggutor sticker",
+      "product_id": "200392804",
+      "sku": "11381812-EA",
+      "source": "foetex",
+      "stage_after": "EXPOSED_NO_STOCK",
+      "stage_before": "PREPARED",
+      "ts": 1796676902.9955
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "f_stock_availability",
+        "is_exposed",
+        "online_from",
+        "online_to",
+        "quantity_restriction",
+        "sold_in_stores",
+        "sold_online",
+        "stage"
+      ],
+      "name": "Pokémon 30th Lucario sticker ",
+      "product_id": "200392805",
+      "sku": "11381814-EA",
+      "source": "foetex",
+      "stage_after": "EXPOSED_NO_STOCK",
+      "stage_before": "PREPARED",
+      "ts": 1796676902.9955082
+    },
+    {
+      "event": "CHANGE",
+      "fields": [
+        "in_stock_stores_count"
+      ],
+      "name": "Pokémon Mega Evolution Delta Reign samlekort boosterpakke",
+      "product_id": "200397060",
+      "sku": "11399552-EA",
+      "source": "foetex",
+      "stage_after": "HIDDEN_STOCK",
+      "stage_before": "HIDDEN_STOCK",
+      "ts": 1796676902.995596
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "bilka",
+        "br",
+        "foetex"
+      ],
+      "name": "Pokémon Battle Academy 2024",
+      "product_id": "10791068-EA",
+      "sku": "10791068-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.0844285
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "br"
+      ],
+      "name": "Pokémon Pitch Black 1-pak – flere varianter – assorteret",
+      "product_id": "11320906-EA",
+      "sku": "11320906-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.0845678
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "br"
+      ],
+      "name": "Pokémon ME05 Pitch Black samlekort",
+      "product_id": "11320907-EA",
+      "sku": "11320907-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.0845733
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "foetex"
+      ],
+      "name": "Pokémon Pitch Black Checklane Booster Pack",
+      "product_id": "11320909-EA",
+      "sku": "11320909-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.084577
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "bilka",
+        "br",
+        "foetex"
+      ],
+      "name": "Pokemon Tin Fall ex",
+      "product_id": "11350618-EA",
+      "sku": "11350618-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.0845854
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "bilka",
+        "br",
+        "foetex"
+      ],
+      "name": "Pokémon Tin Fall ex",
+      "product_id": "11350619-EA",
+      "sku": "11350619-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.0845888
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "bilka",
+        "br",
+        "foetex"
+      ],
+      "name": "Pokémon Tech Sticker Collection 30th",
+      "product_id": "11379491-EA",
+      "sku": "11379491-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.084593
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "bilka",
+        "br",
+        "foetex"
+      ],
+      "name": "Pokémon 30th Exeggutor sticker",
+      "product_id": "11381812-EA",
+      "sku": "11381812-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.0846024
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "bilka",
+        "br",
+        "foetex"
+      ],
+      "name": "Pokémon 30th Lucario sticker ",
+      "product_id": "11381814-EA",
+      "sku": "11381814-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.0846055
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "br"
+      ],
+      "name": "Pokemon Elite Trainer Box: Mega Evolution Delta Reign samlekort box",
+      "product_id": "11398796-EA",
+      "sku": "11398796-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.0846138
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "br"
+      ],
+      "name": "Pokemon Mega Evolution Delta Reign boosterbundle samlekort",
+      "product_id": "11398797-EA",
+      "sku": "11398797-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.0846171
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "bilka",
+        "br"
+      ],
+      "name": "Pokemon Mega Evolution Delta Reign samlekort booster pakke",
+      "product_id": "11398799-EA",
+      "sku": "11398799-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.0846214
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "br"
+      ],
+      "name": "Pokemon Mega Evolution Delta Reign samlekort checklane boosterpakke",
+      "product_id": "11399551-EA",
+      "sku": "11399551-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.084626
+    },
+    {
+      "event": "CROSS_CHANGE",
+      "fields": [
+        "bilka",
+        "foetex"
+      ],
+      "name": "Pokémon Mega Evolution Delta Reign samlekort boosterpakke",
+      "product_id": "11399552-EA",
+      "sku": "11399552-EA",
+      "source": "cross_salling",
+      "stage_after": null,
+      "stage_before": null,
+      "ts": 1796676908.084629
     }
   ],
   "sources": {
     "bilka": {
       "100559056": {
-        "epoch_updated_at": 1796573861,
+        "epoch_updated_at": 1796676479,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -23391,7 +23473,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tcg-go-tin-assorted/200147881/"
       },
       "200156133": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676479,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -23589,7 +23671,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tcg-my-first-battle-samlekortsaet/200209927/"
       },
       "200209928": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676480,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -23647,7 +23729,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-scarlet-violet-booster-kort/200209963/"
       },
       "200210635": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676480,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -23677,7 +23759,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tcg-origin-forme-palkia-vstar-league-battle-deck/200210635/"
       },
       "200215292": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676480,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -23707,7 +23789,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tcg-scarlet-violet151-mini-tin/200215292/"
       },
       "200215319": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676480,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -23738,7 +23820,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-battle-deck-ex-samlekort/200215319/"
       },
       "200223003": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676480,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -24018,7 +24100,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tcg-scarlet-violetpaldean-fates-tin/200248869/"
       },
       "200255087": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676480,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -24356,7 +24438,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-deluxe-battle-deck/200278314/"
       },
       "200278315": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676480,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -24386,7 +24468,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tcg-samlekort/200278315/"
       },
       "200279925": {
-        "epoch_updated_at": 1796573863,
+        "epoch_updated_at": 1796676480,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -24414,7 +24496,7 @@
         "sold_in_stores": true,
         "sold_online": true,
         "stage": "LIVE_STOCK",
-        "stock_count_online": 55,
+        "stock_count_online": 45,
         "url": "https://www.bilka.dk/produkter/pokemon-battle-academy-2024/200279925/"
       },
       "200285707": {
@@ -24642,7 +24724,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-pokeball-flere-varianter-assorteret/200291389/"
       },
       "200291390": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676480,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -24980,7 +25062,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-prismatic-tech-klistermaerkekollektion-flere-varianter-assorteret/200308045/"
       },
       "200308076": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676481,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -25660,7 +25742,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tcg-poster-coll-sv10-5/200329200/"
       },
       "200329216": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676481,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -25688,7 +25770,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-pokemon-binder-collection-zsv10-5/200329216/"
       },
       "200329217": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676481,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -25716,7 +25798,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-binder-collection-rsv10-5/200329217/"
       },
       "200329218": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676481,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -25746,7 +25828,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-elite-trainer-box-zsv10-5/200329218/"
       },
       "200329219": {
-        "epoch_updated_at": 1796573861,
+        "epoch_updated_at": 1796676481,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -25804,7 +25886,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tsg-scarlet-violet-white-flare-tech-sticker-collection/200329836/"
       },
       "200329837": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676481,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -26288,7 +26370,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mega-charizard-x-ex-ultra-premium-collection-pakke/200340783/"
       },
       "200340784": {
-        "epoch_updated_at": 1796573861,
+        "epoch_updated_at": 1796676481,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -26456,7 +26538,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mini-tin-kanto-powers-assorteret/200341845/"
       },
       "200341846": {
-        "epoch_updated_at": 1796573861,
+        "epoch_updated_at": 1796676481,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -26512,7 +26594,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-booster-bundle-phantasmal-samlekort/200349059/"
       },
       "200352698": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676481,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -26768,7 +26850,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-boosterpakke-me02-5-ascended-heros/200353708/"
       },
       "200356077": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -26796,7 +26878,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mega-evolution-pokemonkort/200356077/"
       },
       "200356078": {
-        "epoch_updated_at": 1796573861,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -26824,7 +26906,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tcg-booster-pack-samlekort/200356078/"
       },
       "200356085": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -26940,7 +27022,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-first-partner-collection-box/200356089/"
       },
       "200366277": {
-        "epoch_updated_at": 1796573863,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -26998,7 +27080,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tcg-chaos-rising-booster-bundle-samlekort/200366278/"
       },
       "200366279": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27028,7 +27110,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-chaos-rising-1-pak/200366279/"
       },
       "200366280": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27114,7 +27196,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-chaos-rising-premium-checklane/200366282/"
       },
       "200366283": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27172,7 +27254,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mega-evolution-ascended-heroes-flere-varianter-assorteret/200366284/"
       },
       "200366285": {
-        "epoch_updated_at": 1796573861,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27202,7 +27284,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tcg-premium-ex-box-mega-zygarde-samlekort/200366285/"
       },
       "200371874": {
-        "epoch_updated_at": 1796573863,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -27230,7 +27312,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mini-tin-med-samlekort-salamence-litleo/200371874/"
       },
       "200371875": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -27258,7 +27340,7 @@
         "url": "https://www.bilka.dk/produkter/pokemin-mini-tin-med-samlekort-meganium-meowstic/200371875/"
       },
       "200371876": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -27286,7 +27368,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mini-tin-med-samlekort-emboar-inkay/200371876/"
       },
       "200371877": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -27314,7 +27396,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mini-tin-med-samlekort-feraligatr-budew/200371877/"
       },
       "200371882": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -27342,7 +27424,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mini-tin-med-samlekort-gallade-goomy/200371882/"
       },
       "200371884": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -27370,7 +27452,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tin-summer-ex-med-samlekort-mega-gengar/200371884/"
       },
       "200371885": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -27398,7 +27480,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tin-summer-ex-med-samlekort-mega-clefable/200371885/"
       },
       "200371886": {
-        "epoch_updated_at": 1796573863,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27429,7 +27511,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-first-partner-collection-box-2-samlekort/200371886/"
       },
       "200380908": {
-        "epoch_updated_at": 1796573864,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27459,7 +27541,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-pitch-black-booster-bundle-samlekort/200380908/"
       },
       "200380909": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27490,7 +27572,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-pitch-black-1-pak-flere-varianter-assorteret/200380909/"
       },
       "200380910": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27521,7 +27603,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-me05-pitch-black-samlekort/200380910/"
       },
       "200380911": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27552,7 +27634,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-pitch-black-checklane-booster-pack/200380911/"
       },
       "200380917": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27582,7 +27664,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-pitch-black-premium-checklane-flere-varianter-assorteret/200380917/"
       },
       "200380918": {
-        "epoch_updated_at": 1796573861,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27613,7 +27695,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tcg-pitch-black-elite-trainer-box/200380918/"
       },
       "200380919": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676482,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27643,7 +27725,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-box-premium-ex-mega-greninja/200380919/"
       },
       "200385295": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -27673,7 +27755,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-first-partner-collection-box-3-samlekort/200385295/"
       },
       "200385297": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -27705,7 +27787,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tin-fall-ex/200385297/"
       },
       "200385298": {
-        "epoch_updated_at": 1796573863,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -27734,11 +27816,11 @@
         "sold_in_stores": true,
         "sold_online": true,
         "stage": "LIVE_STOCK",
-        "stock_count_online": 82,
+        "stock_count_online": 72,
         "url": "https://www.bilka.dk/produkter/pokemon-tin-fall-ex/200385298/"
       },
       "200385299": {
-        "epoch_updated_at": 1796573861,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -27767,7 +27849,7 @@
         "sold_in_stores": true,
         "sold_online": true,
         "stage": "LIVE_STOCK",
-        "stock_count_online": 98,
+        "stock_count_online": 75,
         "url": "https://www.bilka.dk/produkter/pokemon-tin-fall-ex/200385299/"
       },
       "200392202": {
@@ -27801,13 +27883,10 @@
         "url": "https://www.bilka.dk/produkter/pokemon-elite-trainer-box-30th-samlekort/200392202/"
       },
       "200392203": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796634176,
         "expected_available_from": null,
         "f_campaign_name": [],
-        "f_stock_availability": [
-          "Click & Collect",
-          "På lager online"
-        ],
+        "f_stock_availability": [],
         "has_image": true,
         "id": "200392203",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/cffae8c6616c706a3b97e7037db321a8",
@@ -27818,17 +27897,17 @@
         "name": "Pokémon Tech Sticker Collection 30th",
         "not_reservable_from": null,
         "not_reservable_to": null,
-        "online_from": "2026-09-16 00:00:00+00",
-        "online_to": "9999-12-31 00:00:00+00",
+        "online_from": "8888-08-06 22:00:00+00",
+        "online_to": "8888-08-07 22:00:00+00",
         "promotion_end_date": null,
         "promotion_start_date": null,
         "quantity_restriction": 1,
         "sales_price": 249.0,
         "sku": "11379491-EA",
-        "sold_in_stores": true,
-        "sold_online": true,
-        "stage": "HIDDEN_STOCK",
-        "stock_count_online": 1980,
+        "sold_in_stores": false,
+        "sold_online": false,
+        "stage": "PREPARED",
+        "stock_count_online": 0,
         "url": "https://www.bilka.dk/produkter/pokemon-tech-sticker-collection-30th/200392203/"
       },
       "200392204": {
@@ -27984,58 +28063,62 @@
         "url": "https://www.bilka.dk/produkter/pokemon-tin-ex-30th/200392215/"
       },
       "200392804": {
-        "epoch_updated_at": 1790161360,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [],
-        "f_stock_availability": [],
+        "f_stock_availability": [
+          "Click & Collect"
+        ],
         "has_image": true,
         "id": "200392804",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/ab048641d2578accff76246d09bd20a2",
         "in_stock_stores_count": 0,
         "is_click_and_collectible": false,
-        "is_exposed": false,
+        "is_exposed": true,
         "is_reservable": true,
         "name": "Pokémon 30th Exeggutor sticker",
         "not_reservable_from": null,
         "not_reservable_to": null,
-        "online_from": "8888-08-06 22:00:00+00",
-        "online_to": "8888-08-07 22:00:00+00",
+        "online_from": "2026-12-07 00:00:00+00",
+        "online_to": "9999-12-31 00:00:00+00",
         "promotion_end_date": null,
         "promotion_start_date": null,
-        "quantity_restriction": null,
+        "quantity_restriction": 1,
         "sales_price": 249.0,
         "sku": "11381812-EA",
-        "sold_in_stores": false,
-        "sold_online": false,
-        "stage": "PREPARED",
+        "sold_in_stores": true,
+        "sold_online": true,
+        "stage": "EXPOSED_NO_STOCK",
         "stock_count_online": 0,
         "url": "https://www.bilka.dk/produkter/pokemon-30th-exeggutor-sticker/200392804/"
       },
       "200392805": {
-        "epoch_updated_at": 1790161361,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [],
-        "f_stock_availability": [],
+        "f_stock_availability": [
+          "Click & Collect"
+        ],
         "has_image": true,
         "id": "200392805",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/261f759acaea9201c211676976d4d98f",
         "in_stock_stores_count": 0,
         "is_click_and_collectible": false,
-        "is_exposed": false,
+        "is_exposed": true,
         "is_reservable": true,
         "name": "Pokémon 30th Lucario sticker ",
         "not_reservable_from": null,
         "not_reservable_to": null,
-        "online_from": "8888-08-06 22:00:00+00",
-        "online_to": "8888-08-07 22:00:00+00",
+        "online_from": "2026-12-07 00:00:00+00",
+        "online_to": "9999-12-31 00:00:00+00",
         "promotion_end_date": null,
         "promotion_start_date": null,
-        "quantity_restriction": null,
+        "quantity_restriction": 1,
         "sales_price": 249.0,
         "sku": "11381814-EA",
-        "sold_in_stores": false,
-        "sold_online": false,
-        "stage": "PREPARED",
+        "sold_in_stores": true,
+        "sold_online": true,
+        "stage": "EXPOSED_NO_STOCK",
         "stock_count_online": 0,
         "url": "https://www.bilka.dk/produkter/pokemon-30th-lucario-sticker/200392805/"
       },
@@ -28160,7 +28243,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-greninja-ex-tin-samlekort/200392809/"
       },
       "200397051": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -28190,7 +28273,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-elite-trainer-box-mega-evolution-delta-reign-samlekort-box/200397051/"
       },
       "200397052": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -28220,7 +28303,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mega-evolution-delta-reign-boosterbundle-samlekort/200397052/"
       },
       "200397053": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -28252,7 +28335,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mega-evolution-delta-reign-samlekortpakker/200397053/"
       },
       "200397054": {
-        "epoch_updated_at": 1796573861,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -28263,7 +28346,7 @@
         "has_image": true,
         "id": "200397054",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/9fe1f295c281d04d5e0ade17a6d308bc",
-        "in_stock_stores_count": 15,
+        "in_stock_stores_count": 14,
         "is_click_and_collectible": false,
         "is_exposed": true,
         "is_reservable": false,
@@ -28284,7 +28367,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mega-evolution-delta-reign-samlekort-booster-pakke/200397054/"
       },
       "200397058": {
-        "epoch_updated_at": 1796573865,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -28316,7 +28399,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mega-evolution-delta-reign-samlekort-checklane-boosterpakke/200397058/"
       },
       "200397059": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -28346,7 +28429,7 @@
         "url": "https://www.bilka.dk/produkter/pokemon-mega-evolution-delta-reign-samlekort-checklane-boosterpakke/200397059/"
       },
       "200397060": {
-        "epoch_updated_at": 1796573862,
+        "epoch_updated_at": 1796676483,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -28355,7 +28438,7 @@
         "has_image": true,
         "id": "200397060",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/77b6f656ab0d76dbfc9ec9c6d5aca473",
-        "in_stock_stores_count": 19,
+        "in_stock_stores_count": 18,
         "is_click_and_collectible": false,
         "is_exposed": false,
         "is_reservable": false,
@@ -28558,7 +28641,7 @@
     },
     "br": {
       "100559056": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676717,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -28700,7 +28783,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tcg-go-tin-assorted/200147881/"
       },
       "200156133": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -28901,7 +28984,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tcg-my-first-battle-samlekortsaet/200209927/"
       },
       "200209928": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [
           "Fætters Favoritter"
@@ -28961,7 +29044,7 @@
         "url": "https://www.br.dk/produkter/pokemon-scarlet-violet-booster-kort/200209963/"
       },
       "200210635": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -28991,7 +29074,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tcg-origin-forme-palkia-vstar-league-battle-deck/200210635/"
       },
       "200215292": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -29021,7 +29104,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tcg-scarlet-violet151-mini-tin/200215292/"
       },
       "200215319": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [
           "Fætters Favoritter"
@@ -29054,7 +29137,7 @@
         "url": "https://www.br.dk/produkter/pokemon-battle-deck-ex-samlekort/200215319/"
       },
       "200223003": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -29348,7 +29431,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tcg-scarlet-violetpaldean-fates-tin/200248869/"
       },
       "200255087": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [
           "Fætters Favoritter"
@@ -29709,7 +29792,7 @@
         "url": "https://www.br.dk/produkter/pokemon-deluxe-battle-deck/200278314/"
       },
       "200278315": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -29739,7 +29822,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tcg-samlekort/200278315/"
       },
       "200279925": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [
           "Fætters Favoritter"
@@ -29769,7 +29852,7 @@
         "sold_in_stores": true,
         "sold_online": true,
         "stage": "LIVE_STOCK",
-        "stock_count_online": 55,
+        "stock_count_online": 45,
         "url": "https://www.br.dk/produkter/pokemon-battle-academy-2024/200279925/"
       },
       "200285707": {
@@ -30017,7 +30100,7 @@
         "url": "https://www.br.dk/produkter/pokemon-pokeball-flere-varianter-assorteret/200291389/"
       },
       "200291390": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -30358,7 +30441,7 @@
         "url": "https://www.br.dk/produkter/pokemon-prismatic-tech-klistermaerkekollektion-flere-varianter-assorteret/200308045/"
       },
       "200308076": {
-        "epoch_updated_at": 1796574098,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -31038,7 +31121,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tcg-poster-coll-sv10-5/200329200/"
       },
       "200329216": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -31068,7 +31151,7 @@
         "url": "https://www.br.dk/produkter/pokemon-pokemon-binder-collection-zsv10-5/200329216/"
       },
       "200329217": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -31098,7 +31181,7 @@
         "url": "https://www.br.dk/produkter/pokemon-binder-collection-rsv10-5/200329217/"
       },
       "200329218": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -31128,7 +31211,7 @@
         "url": "https://www.br.dk/produkter/pokemon-elite-trainer-box-zsv10-5/200329218/"
       },
       "200329219": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -31186,7 +31269,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tsg-scarlet-violet-white-flare-tech-sticker-collection/200329836/"
       },
       "200329837": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -31674,7 +31757,7 @@
         "url": "https://www.br.dk/produkter/pokemon-mega-charizard-x-ex-ultra-premium-collection-pakke/200340783/"
       },
       "200340784": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -31842,7 +31925,7 @@
         "url": "https://www.br.dk/produkter/pokemon-mini-tin-kanto-powers-assorteret/200341845/"
       },
       "200341846": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -31898,7 +31981,7 @@
         "url": "https://www.br.dk/produkter/pokemon-booster-bundle-phantasmal-samlekort/200349059/"
       },
       "200352698": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -32154,7 +32237,7 @@
         "url": "https://www.br.dk/produkter/pokemon-boosterpakke-me02-5-ascended-heros/200353708/"
       },
       "200356077": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -32182,7 +32265,7 @@
         "url": "https://www.br.dk/produkter/pokemon-mega-evolution-pokemonkort/200356077/"
       },
       "200356078": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -32210,7 +32293,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tcg-booster-pack-samlekort/200356078/"
       },
       "200356085": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676718,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -32326,7 +32409,7 @@
         "url": "https://www.br.dk/produkter/pokemon-first-partner-collection-box/200356089/"
       },
       "200366277": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -32382,7 +32465,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tcg-chaos-rising-booster-bundle-samlekort/200366278/"
       },
       "200366279": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -32413,7 +32496,7 @@
         "url": "https://www.br.dk/produkter/pokemon-chaos-rising-1-pak/200366279/"
       },
       "200366280": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -32499,7 +32582,7 @@
         "url": "https://www.br.dk/produkter/pokemon-chaos-rising-premium-checklane/200366282/"
       },
       "200366283": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -32557,7 +32640,7 @@
         "url": "https://www.br.dk/produkter/pokemon-mega-evolution-ascended-heroes-flere-varianter-assorteret/200366284/"
       },
       "200366285": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -32588,7 +32671,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tcg-premium-ex-box-mega-zygarde-samlekort/200366285/"
       },
       "200371874": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -32616,7 +32699,7 @@
         "url": "https://www.br.dk/produkter/pokemon-mini-tin-med-samlekort-salamence-litleo/200371874/"
       },
       "200371875": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -32644,7 +32727,7 @@
         "url": "https://www.br.dk/produkter/pokemin-mini-tin-med-samlekort-meganium-meowstic/200371875/"
       },
       "200371876": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -32672,7 +32755,7 @@
         "url": "https://www.br.dk/produkter/pokemon-mini-tin-med-samlekort-emboar-inkay/200371876/"
       },
       "200371877": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -32700,7 +32783,7 @@
         "url": "https://www.br.dk/produkter/pokemon-mini-tin-med-samlekort-feraligatr-budew/200371877/"
       },
       "200371882": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -32728,7 +32811,7 @@
         "url": "https://www.br.dk/produkter/pokemon-mini-tin-med-samlekort-gallade-goomy/200371882/"
       },
       "200371884": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -32756,7 +32839,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tin-summer-ex-med-samlekort-mega-gengar/200371884/"
       },
       "200371885": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -32784,7 +32867,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tin-summer-ex-med-samlekort-mega-clefable/200371885/"
       },
       "200371886": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -32814,7 +32897,7 @@
         "url": "https://www.br.dk/produkter/pokemon-first-partner-collection-box-2-samlekort/200371886/"
       },
       "200380908": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -32844,7 +32927,7 @@
         "url": "https://www.br.dk/produkter/pokemon-pitch-black-booster-bundle-samlekort/200380908/"
       },
       "200380909": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -32855,7 +32938,7 @@
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/74797cc188f1650628c347cfd5075624",
         "in_stock_stores_count": 0,
         "is_click_and_collectible": false,
-        "is_exposed": true,
+        "is_exposed": false,
         "is_reservable": true,
         "name": "Pokémon Pitch Black 1-pak – flere varianter – assorteret",
         "not_reservable_from": "2026-07-01 22:00:00+00",
@@ -32869,12 +32952,12 @@
         "sku": "11320906-EA",
         "sold_in_stores": true,
         "sold_online": false,
-        "stage": "EXPOSED_NO_STOCK",
+        "stage": "DATED_PREP",
         "stock_count_online": 0,
         "url": "https://www.br.dk/produkter/pokemon-pitch-black-1-pak-flere-varianter-assorteret/200380909/"
       },
       "200380910": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -32884,7 +32967,7 @@
         "has_image": true,
         "id": "200380910",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/d0d93da1a9d7b21a6ab400e63b5674f9",
-        "in_stock_stores_count": 11,
+        "in_stock_stores_count": 10,
         "is_click_and_collectible": true,
         "is_exposed": true,
         "is_reservable": true,
@@ -32905,7 +32988,7 @@
         "url": "https://www.br.dk/produkter/pokemon-me05-pitch-black-samlekort/200380910/"
       },
       "200380911": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -32936,7 +33019,7 @@
         "url": "https://www.br.dk/produkter/pokemon-pitch-black-checklane-booster-pack/200380911/"
       },
       "200380917": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -32967,7 +33050,7 @@
         "url": "https://www.br.dk/produkter/pokemon-pitch-black-premium-checklane-flere-varianter-assorteret/200380917/"
       },
       "200380918": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -32998,7 +33081,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tcg-pitch-black-elite-trainer-box/200380918/"
       },
       "200380919": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -33028,7 +33111,7 @@
         "url": "https://www.br.dk/produkter/pokemon-box-premium-ex-mega-greninja/200380919/"
       },
       "200385295": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -33059,7 +33142,7 @@
         "url": "https://www.br.dk/produkter/pokemon-first-partner-collection-box-3-samlekort/200385295/"
       },
       "200385297": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -33091,7 +33174,7 @@
         "url": "https://www.br.dk/produkter/pokemon-tin-fall-ex/200385297/"
       },
       "200385298": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -33120,11 +33203,11 @@
         "sold_in_stores": true,
         "sold_online": true,
         "stage": "LIVE_STOCK",
-        "stock_count_online": 82,
+        "stock_count_online": 72,
         "url": "https://www.br.dk/produkter/pokemon-tin-fall-ex/200385298/"
       },
       "200385299": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -33153,7 +33236,7 @@
         "sold_in_stores": true,
         "sold_online": true,
         "stage": "LIVE_STOCK",
-        "stock_count_online": 98,
+        "stock_count_online": 75,
         "url": "https://www.br.dk/produkter/pokemon-tin-fall-ex/200385299/"
       },
       "200392202": {
@@ -33187,13 +33270,10 @@
         "url": "https://www.br.dk/produkter/pokemon-elite-trainer-box-30th-samlekort/200392202/"
       },
       "200392203": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796634425,
         "expected_available_from": null,
         "f_campaign_name": [],
-        "f_stock_availability": [
-          "Click & Collect",
-          "På lager online"
-        ],
+        "f_stock_availability": [],
         "has_image": true,
         "id": "200392203",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/cffae8c6616c706a3b97e7037db321a8",
@@ -33204,17 +33284,17 @@
         "name": "Pokémon Tech Sticker Collection 30th",
         "not_reservable_from": null,
         "not_reservable_to": null,
-        "online_from": "2026-09-16 00:00:00+00",
-        "online_to": "9999-12-31 00:00:00+00",
+        "online_from": "8888-08-06 22:00:00+00",
+        "online_to": "8888-08-07 22:00:00+00",
         "promotion_end_date": null,
         "promotion_start_date": null,
         "quantity_restriction": 1,
         "sales_price": 249.0,
         "sku": "11379491-EA",
-        "sold_in_stores": true,
-        "sold_online": true,
-        "stage": "HIDDEN_STOCK",
-        "stock_count_online": 1980,
+        "sold_in_stores": false,
+        "sold_online": false,
+        "stage": "PREPARED",
+        "stock_count_online": 0,
         "url": "https://www.br.dk/produkter/pokemon-tech-sticker-collection-30th/200392203/"
       },
       "200392204": {
@@ -33370,58 +33450,62 @@
         "url": "https://www.br.dk/produkter/pokemon-tin-ex-30th/200392215/"
       },
       "200392804": {
-        "epoch_updated_at": 1790161596,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
-        "f_stock_availability": [],
+        "f_stock_availability": [
+          "Click & Collect"
+        ],
         "has_image": true,
         "id": "200392804",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/ab048641d2578accff76246d09bd20a2",
         "in_stock_stores_count": 0,
         "is_click_and_collectible": false,
-        "is_exposed": false,
+        "is_exposed": true,
         "is_reservable": true,
         "name": "Pokémon 30th Exeggutor sticker",
         "not_reservable_from": null,
         "not_reservable_to": null,
-        "online_from": "8888-08-06 22:00:00+00",
-        "online_to": "8888-08-07 22:00:00+00",
+        "online_from": "2026-12-07 00:00:00+00",
+        "online_to": "9999-12-31 00:00:00+00",
         "promotion_end_date": null,
         "promotion_start_date": null,
-        "quantity_restriction": null,
+        "quantity_restriction": 1,
         "sales_price": 249.0,
         "sku": "11381812-EA",
-        "sold_in_stores": false,
-        "sold_online": false,
-        "stage": "PREPARED",
+        "sold_in_stores": true,
+        "sold_online": true,
+        "stage": "EXPOSED_NO_STOCK",
         "stock_count_online": 0,
         "url": "https://www.br.dk/produkter/pokemon-30th-exeggutor-sticker/200392804/"
       },
       "200392805": {
-        "epoch_updated_at": 1790161595,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [],
-        "f_stock_availability": [],
+        "f_stock_availability": [
+          "Click & Collect"
+        ],
         "has_image": true,
         "id": "200392805",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/261f759acaea9201c211676976d4d98f",
         "in_stock_stores_count": 0,
         "is_click_and_collectible": false,
-        "is_exposed": false,
+        "is_exposed": true,
         "is_reservable": true,
         "name": "Pokémon 30th Lucario sticker ",
         "not_reservable_from": null,
         "not_reservable_to": null,
-        "online_from": "8888-08-06 22:00:00+00",
-        "online_to": "8888-08-07 22:00:00+00",
+        "online_from": "2026-12-07 00:00:00+00",
+        "online_to": "9999-12-31 00:00:00+00",
         "promotion_end_date": null,
         "promotion_start_date": null,
-        "quantity_restriction": null,
+        "quantity_restriction": 1,
         "sales_price": 249.0,
         "sku": "11381814-EA",
-        "sold_in_stores": false,
-        "sold_online": false,
-        "stage": "PREPARED",
+        "sold_in_stores": true,
+        "sold_online": true,
+        "stage": "EXPOSED_NO_STOCK",
         "stock_count_online": 0,
         "url": "https://www.br.dk/produkter/pokemon-30th-lucario-sticker/200392805/"
       },
@@ -33546,16 +33630,18 @@
         "url": "https://www.br.dk/produkter/pokemon-greninja-ex-tin-samlekort/200392809/"
       },
       "200397051": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
         ],
-        "f_stock_availability": [],
+        "f_stock_availability": [
+          "På lager i et varehus"
+        ],
         "has_image": true,
         "id": "200397051",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/81e84739ba2097c3ecb2136500a4d614",
-        "in_stock_stores_count": 0,
+        "in_stock_stores_count": 1,
         "is_click_and_collectible": false,
         "is_exposed": true,
         "is_reservable": false,
@@ -33571,23 +33657,21 @@
         "sku": "11398796-EA",
         "sold_in_stores": true,
         "sold_online": true,
-        "stage": "EXPOSED_NO_STOCK",
+        "stage": "LIVE_STOCK",
         "stock_count_online": 0,
         "url": "https://www.br.dk/produkter/pokemon-elite-trainer-box-mega-evolution-delta-reign-samlekort-box/200397051/"
       },
       "200397052": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
         ],
-        "f_stock_availability": [
-          "På lager i et varehus"
-        ],
+        "f_stock_availability": [],
         "has_image": true,
         "id": "200397052",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/22acfdd3ba2dc266753e4bb48ccf3b43",
-        "in_stock_stores_count": 2,
+        "in_stock_stores_count": 0,
         "is_click_and_collectible": false,
         "is_exposed": true,
         "is_reservable": false,
@@ -33603,12 +33687,12 @@
         "sku": "11398797-EA",
         "sold_in_stores": true,
         "sold_online": true,
-        "stage": "LIVE_STOCK",
+        "stage": "EXPOSED_NO_STOCK",
         "stock_count_online": 0,
         "url": "https://www.br.dk/produkter/pokemon-mega-evolution-delta-reign-boosterbundle-samlekort/200397052/"
       },
       "200397053": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -33640,7 +33724,7 @@
         "url": "https://www.br.dk/produkter/pokemon-mega-evolution-delta-reign-samlekortpakker/200397053/"
       },
       "200397054": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -33651,7 +33735,7 @@
         "has_image": true,
         "id": "200397054",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/9fe1f295c281d04d5e0ade17a6d308bc",
-        "in_stock_stores_count": 28,
+        "in_stock_stores_count": 26,
         "is_click_and_collectible": false,
         "is_exposed": true,
         "is_reservable": false,
@@ -33672,7 +33756,7 @@
         "url": "https://www.br.dk/produkter/pokemon-mega-evolution-delta-reign-samlekort-booster-pakke/200397054/"
       },
       "200397058": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -33704,7 +33788,7 @@
         "url": "https://www.br.dk/produkter/pokemon-mega-evolution-delta-reign-samlekort-checklane-boosterpakke/200397058/"
       },
       "200397059": {
-        "epoch_updated_at": 1796574100,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -33715,7 +33799,7 @@
         "has_image": true,
         "id": "200397059",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/08f268b69d5eb255f701a68f16cf7da8",
-        "in_stock_stores_count": 11,
+        "in_stock_stores_count": 10,
         "is_click_and_collectible": false,
         "is_exposed": true,
         "is_reservable": false,
@@ -33736,7 +33820,7 @@
         "url": "https://www.br.dk/produkter/pokemon-mega-evolution-delta-reign-samlekort-checklane-boosterpakke/200397059/"
       },
       "200397060": {
-        "epoch_updated_at": 1796574099,
+        "epoch_updated_at": 1796676719,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -33950,7 +34034,7 @@
     },
     "foetex": {
       "100559056": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796676599,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -34092,7 +34176,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tcg-go-tin-assorted/200147881/"
       },
       "200156133": {
-        "epoch_updated_at": 1796573983,
+        "epoch_updated_at": 1796676599,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -34292,7 +34376,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tcg-my-first-battle-samlekortsaet/200209927/"
       },
       "200209928": {
-        "epoch_updated_at": 1796573980,
+        "epoch_updated_at": 1796676600,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -34351,7 +34435,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-scarlet-violet-booster-kort/200209963/"
       },
       "200210635": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796676600,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -34381,7 +34465,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tcg-origin-forme-palkia-vstar-league-battle-deck/200210635/"
       },
       "200215292": {
-        "epoch_updated_at": 1796573980,
+        "epoch_updated_at": 1796676600,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -34411,7 +34495,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tcg-scarlet-violet151-mini-tin/200215292/"
       },
       "200215319": {
-        "epoch_updated_at": 1796573980,
+        "epoch_updated_at": 1796676600,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -34442,7 +34526,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-battle-deck-ex-samlekort/200215319/"
       },
       "200223003": {
-        "epoch_updated_at": 1796573983,
+        "epoch_updated_at": 1796676600,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -34724,7 +34808,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tcg-scarlet-violetpaldean-fates-tin/200248869/"
       },
       "200255087": {
-        "epoch_updated_at": 1796573983,
+        "epoch_updated_at": 1796676600,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -35063,7 +35147,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-deluxe-battle-deck/200278314/"
       },
       "200278315": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796676600,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -35093,7 +35177,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tcg-samlekort/200278315/"
       },
       "200279925": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796676600,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -35121,7 +35205,7 @@
         "sold_in_stores": true,
         "sold_online": true,
         "stage": "LIVE_STOCK",
-        "stock_count_online": 55,
+        "stock_count_online": 45,
         "url": "https://www.foetex.dk/produkter/pokemon-battle-academy-2024/200279925/"
       },
       "200285707": {
@@ -35349,7 +35433,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-pokeball-flere-varianter-assorteret/200291389/"
       },
       "200291390": {
-        "epoch_updated_at": 1796573980,
+        "epoch_updated_at": 1796676600,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -35688,7 +35772,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-prismatic-tech-klistermaerkekollektion-flere-varianter-assorteret/200308045/"
       },
       "200308076": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796676600,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -36368,7 +36452,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tcg-poster-coll-sv10-5/200329200/"
       },
       "200329216": {
-        "epoch_updated_at": 1796573982,
+        "epoch_updated_at": 1796676601,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -36396,7 +36480,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-pokemon-binder-collection-zsv10-5/200329216/"
       },
       "200329217": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796676601,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -36424,7 +36508,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-binder-collection-rsv10-5/200329217/"
       },
       "200329218": {
-        "epoch_updated_at": 1796573982,
+        "epoch_updated_at": 1796676601,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -36454,7 +36538,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-elite-trainer-box-zsv10-5/200329218/"
       },
       "200329219": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796676601,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -36512,7 +36596,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tsg-scarlet-violet-white-flare-tech-sticker-collection/200329836/"
       },
       "200329837": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796676601,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -37001,7 +37085,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mega-charizard-x-ex-ultra-premium-collection-pakke/200340783/"
       },
       "200340784": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676601,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -37171,7 +37255,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mini-tin-kanto-powers-assorteret/200341845/"
       },
       "200341846": {
-        "epoch_updated_at": 1796573982,
+        "epoch_updated_at": 1796676601,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -37229,7 +37313,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-booster-bundle-phantasmal-samlekort/200349059/"
       },
       "200352698": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676601,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -37485,7 +37569,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-boosterpakke-me02-5-ascended-heros/200353708/"
       },
       "200356077": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -37516,7 +37600,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mega-evolution-pokemonkort/200356077/"
       },
       "200356078": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -37544,7 +37628,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tcg-booster-pack-samlekort/200356078/"
       },
       "200356085": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -37660,7 +37744,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-first-partner-collection-box/200356089/"
       },
       "200366277": {
-        "epoch_updated_at": 1796573983,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -37716,7 +37800,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tcg-chaos-rising-booster-bundle-samlekort/200366278/"
       },
       "200366279": {
-        "epoch_updated_at": 1796573982,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -37747,7 +37831,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-chaos-rising-1-pak/200366279/"
       },
       "200366280": {
-        "epoch_updated_at": 1796573982,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -37833,7 +37917,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-chaos-rising-premium-checklane/200366282/"
       },
       "200366283": {
-        "epoch_updated_at": 1796573980,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -37891,7 +37975,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mega-evolution-ascended-heroes-flere-varianter-assorteret/200366284/"
       },
       "200366285": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -37921,7 +38005,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tcg-premium-ex-box-mega-zygarde-samlekort/200366285/"
       },
       "200371874": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -37949,7 +38033,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mini-tin-med-samlekort-salamence-litleo/200371874/"
       },
       "200371875": {
-        "epoch_updated_at": 1796573982,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -37977,7 +38061,7 @@
         "url": "https://www.foetex.dk/produkter/pokemin-mini-tin-med-samlekort-meganium-meowstic/200371875/"
       },
       "200371876": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -38005,7 +38089,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mini-tin-med-samlekort-emboar-inkay/200371876/"
       },
       "200371877": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -38033,7 +38117,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mini-tin-med-samlekort-feraligatr-budew/200371877/"
       },
       "200371882": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -38061,7 +38145,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mini-tin-med-samlekort-gallade-goomy/200371882/"
       },
       "200371884": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -38089,7 +38173,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tin-summer-ex-med-samlekort-mega-gengar/200371884/"
       },
       "200371885": {
-        "epoch_updated_at": 1796573982,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [],
@@ -38117,7 +38201,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tin-summer-ex-med-samlekort-mega-clefable/200371885/"
       },
       "200371886": {
-        "epoch_updated_at": 1796573980,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -38148,7 +38232,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-first-partner-collection-box-2-samlekort/200371886/"
       },
       "200380908": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -38178,7 +38262,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-pitch-black-booster-bundle-samlekort/200380908/"
       },
       "200380909": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -38209,7 +38293,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-pitch-black-1-pak-flere-varianter-assorteret/200380909/"
       },
       "200380910": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -38240,7 +38324,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-me05-pitch-black-samlekort/200380910/"
       },
       "200380911": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -38250,7 +38334,7 @@
         "has_image": true,
         "id": "200380911",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/e83a07732ff17fe91883f19f624b2e9d",
-        "in_stock_stores_count": 74,
+        "in_stock_stores_count": 73,
         "is_click_and_collectible": true,
         "is_exposed": true,
         "is_reservable": true,
@@ -38271,7 +38355,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-pitch-black-checklane-booster-pack/200380911/"
       },
       "200380917": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -38301,7 +38385,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-pitch-black-premium-checklane-flere-varianter-assorteret/200380917/"
       },
       "200380918": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -38331,7 +38415,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tcg-pitch-black-elite-trainer-box/200380918/"
       },
       "200380919": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -38361,7 +38445,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-box-premium-ex-mega-greninja/200380919/"
       },
       "200385295": {
-        "epoch_updated_at": 1796573982,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
         "f_stock_availability": [
@@ -38392,7 +38476,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-first-partner-collection-box-3-samlekort/200385295/"
       },
       "200385297": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -38424,7 +38508,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tin-fall-ex/200385297/"
       },
       "200385298": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -38453,11 +38537,11 @@
         "sold_in_stores": true,
         "sold_online": true,
         "stage": "LIVE_STOCK",
-        "stock_count_online": 82,
+        "stock_count_online": 72,
         "url": "https://www.foetex.dk/produkter/pokemon-tin-fall-ex/200385298/"
       },
       "200385299": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -38486,7 +38570,7 @@
         "sold_in_stores": true,
         "sold_online": true,
         "stage": "LIVE_STOCK",
-        "stock_count_online": 98,
+        "stock_count_online": 75,
         "url": "https://www.foetex.dk/produkter/pokemon-tin-fall-ex/200385299/"
       },
       "200392202": {
@@ -38520,13 +38604,10 @@
         "url": "https://www.foetex.dk/produkter/pokemon-elite-trainer-box-30th-samlekort/200392202/"
       },
       "200392203": {
-        "epoch_updated_at": 1796573984,
+        "epoch_updated_at": 1796634310,
         "expected_available_from": null,
         "f_campaign_name": [],
-        "f_stock_availability": [
-          "Klik & Hent",
-          "På lager online"
-        ],
+        "f_stock_availability": [],
         "has_image": true,
         "id": "200392203",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/cffae8c6616c706a3b97e7037db321a8",
@@ -38537,17 +38618,17 @@
         "name": "Pokémon Tech Sticker Collection 30th",
         "not_reservable_from": null,
         "not_reservable_to": null,
-        "online_from": "2026-09-16 00:00:00+00",
-        "online_to": "9999-12-31 00:00:00+00",
+        "online_from": "8888-08-06 22:00:00+00",
+        "online_to": "8888-08-07 22:00:00+00",
         "promotion_end_date": null,
         "promotion_start_date": null,
         "quantity_restriction": 1,
         "sales_price": 249.0,
         "sku": "11379491-EA",
-        "sold_in_stores": true,
-        "sold_online": true,
-        "stage": "HIDDEN_STOCK",
-        "stock_count_online": 1980,
+        "sold_in_stores": false,
+        "sold_online": false,
+        "stage": "PREPARED",
+        "stock_count_online": 0,
         "url": "https://www.foetex.dk/produkter/pokemon-tech-sticker-collection-30th/200392203/"
       },
       "200392204": {
@@ -38703,58 +38784,62 @@
         "url": "https://www.foetex.dk/produkter/pokemon-tin-ex-30th/200392215/"
       },
       "200392804": {
-        "epoch_updated_at": 1790161479,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
-        "f_stock_availability": [],
+        "f_stock_availability": [
+          "Klik & Hent"
+        ],
         "has_image": true,
         "id": "200392804",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/ab048641d2578accff76246d09bd20a2",
         "in_stock_stores_count": 0,
         "is_click_and_collectible": false,
-        "is_exposed": false,
+        "is_exposed": true,
         "is_reservable": true,
         "name": "Pokémon 30th Exeggutor sticker",
         "not_reservable_from": null,
         "not_reservable_to": null,
-        "online_from": "8888-08-06 22:00:00+00",
-        "online_to": "8888-08-07 22:00:00+00",
+        "online_from": "2026-12-07 00:00:00+00",
+        "online_to": "9999-12-31 00:00:00+00",
         "promotion_end_date": null,
         "promotion_start_date": null,
-        "quantity_restriction": null,
+        "quantity_restriction": 1,
         "sales_price": 249.0,
         "sku": "11381812-EA",
-        "sold_in_stores": false,
-        "sold_online": false,
-        "stage": "PREPARED",
+        "sold_in_stores": true,
+        "sold_online": true,
+        "stage": "EXPOSED_NO_STOCK",
         "stock_count_online": 0,
         "url": "https://www.foetex.dk/produkter/pokemon-30th-exeggutor-sticker/200392804/"
       },
       "200392805": {
-        "epoch_updated_at": 1790161479,
+        "epoch_updated_at": 1796676602,
         "expected_available_from": null,
         "f_campaign_name": [],
-        "f_stock_availability": [],
+        "f_stock_availability": [
+          "Klik & Hent"
+        ],
         "has_image": true,
         "id": "200392805",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/261f759acaea9201c211676976d4d98f",
         "in_stock_stores_count": 0,
         "is_click_and_collectible": false,
-        "is_exposed": false,
+        "is_exposed": true,
         "is_reservable": true,
         "name": "Pokémon 30th Lucario sticker ",
         "not_reservable_from": null,
         "not_reservable_to": null,
-        "online_from": "8888-08-06 22:00:00+00",
-        "online_to": "8888-08-07 22:00:00+00",
+        "online_from": "2026-12-07 00:00:00+00",
+        "online_to": "9999-12-31 00:00:00+00",
         "promotion_end_date": null,
         "promotion_start_date": null,
-        "quantity_restriction": null,
+        "quantity_restriction": 1,
         "sales_price": 249.0,
         "sku": "11381814-EA",
-        "sold_in_stores": false,
-        "sold_online": false,
-        "stage": "PREPARED",
+        "sold_in_stores": true,
+        "sold_online": true,
+        "stage": "EXPOSED_NO_STOCK",
         "stock_count_online": 0,
         "url": "https://www.foetex.dk/produkter/pokemon-30th-lucario-sticker/200392805/"
       },
@@ -38879,7 +38964,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-greninja-ex-tin-samlekort/200392809/"
       },
       "200397051": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676603,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -38911,7 +38996,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-elite-trainer-box-mega-evolution-delta-reign-samlekort-box/200397051/"
       },
       "200397052": {
-        "epoch_updated_at": 1796573983,
+        "epoch_updated_at": 1796676603,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -38941,7 +39026,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mega-evolution-delta-reign-boosterbundle-samlekort/200397052/"
       },
       "200397053": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676603,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -38971,7 +39056,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mega-evolution-delta-reign-samlekortpakker/200397053/"
       },
       "200397054": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676603,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -39003,7 +39088,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mega-evolution-delta-reign-samlekort-booster-pakke/200397054/"
       },
       "200397058": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676603,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -39033,7 +39118,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mega-evolution-delta-reign-samlekort-checklane-boosterpakke/200397058/"
       },
       "200397059": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676603,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -39063,7 +39148,7 @@
         "url": "https://www.foetex.dk/produkter/pokemon-mega-evolution-delta-reign-samlekort-checklane-boosterpakke/200397059/"
       },
       "200397060": {
-        "epoch_updated_at": 1796573981,
+        "epoch_updated_at": 1796676603,
         "expected_available_from": null,
         "f_campaign_name": [
           "Nyhed"
@@ -39072,7 +39157,7 @@
         "has_image": true,
         "id": "200397060",
         "image_primary": "https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/77b6f656ab0d76dbfc9ec9c6d5aca473",
-        "in_stock_stores_count": 78,
+        "in_stock_stores_count": 76,
         "is_click_and_collectible": false,
         "is_exposed": false,
         "is_reservable": false,
@@ -39281,7 +39366,7 @@
         "name": "Pokemon TCG Figure Collection 30th Celebration assorted",
         "new_badge": false,
         "price": null,
-        "raw_status_excerpt": " Bestillingsvare, leveringstiden kan ikke oplyses * [![Image 9: Pokemon - Pokemon Tin Fall ex - assorted - POK10411-101](https://www.proshop.dk/Images/174x116/3478501_a611e267b610.jpg)](https://www.proshop.dk/Pokemon/Pokemon-Tin-Fall-ex-assorted/3478501 \"Pokemon Tin Fall ex - assorted - POK10411-101\") ## ",
+        "raw_status_excerpt": " Bestillingsvare, leveringstiden kan ikke oplyses * [![Image 10: Pokemon - Pokemon TCG Portfolio 9-P Mega Greninja & Mega Pyroar - ULT16726](https://www.proshop.dk/Images/174x116/3479649_c81808c748a6.png)](https://www.proshop.dk/Pokemon/Pokemon-TCG-Portfolio-9-P-Mega-Greninja-Mega-Pyroar/3479649 \"Pokemon TCG Portfolio 9-P Mega Greninja & Mega Pyroar - ULT16726\") ## ",
         "stage": "INBOUND_UNDATED",
         "status": "BESTILLINGSVARE",
         "surface_statuses": {
@@ -39294,6 +39379,6 @@
       }
     }
   },
-  "updated_at": 1796574598.0474606,
+  "updated_at": 1796676908.0847006,
   "version": 1
 }
