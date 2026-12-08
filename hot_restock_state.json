@@ -1140,10 +1140,10 @@
     "proshop": {
       "backoff_level": 0,
       "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-08T21:39:21.830978+00:00",
-      "last_success_at": "2026-12-08T21:44:26.157558+00:00"
+      "generic_failures": 1,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-08T22:19:28.116111+00:00",
+      "last_success_at": "2026-12-08T22:18:46.051735+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1179,14 +1179,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796768100.7161114,
+      "next_allowed_at": 1796768399.7032135,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-08T22:11:00.716078+00:00"
+      "last_success_at": "2026-12-08T22:15:59.703177+00:00"
     }
   },
-  "updated_at": "2026-12-08T22:14:39.274226+00:00",
+  "updated_at": "2026-12-08T22:19:42.040724+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1211,7 +1211,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-08T22:10:59.910865+00:00"
+          "last_checked": "2026-12-08T22:15:58.661833+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1221,7 +1221,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796767859.2212212,
+      "last_discovery_epoch": 1796768157.87577,
       "last_full_discovery_epoch": 1796761562.0736449,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1296,13 +1296,13 @@
     "3478497": 1796767705.2384262,
     "3478498": 1796768058.7479336,
     "3519999": 1796767759.3921525,
-    "3530350": 1796767269.2295406,
+    "3530350": 1796768252.5282173,
     "3530351": 1796767539.3142889,
     "3530352": 1796767759.3921525,
     "3530353": 1796768007.7523108,
     "3421827": 1796767490.1021307,
     "3447590": 1796767948.553749,
-    "3478501": 1796767324.3309143,
+    "3478501": 1796768252.5282173,
     "3502023": 1796767539.3142889,
     "3519996": 1796767894.3237875,
     "3530348": 1796767894.3237875,
@@ -1311,20 +1311,20 @@
     "3519997": 1796767705.2384262,
     "3519992": 1796767490.1021307,
     "3502019": 1796767434.706037,
-    "3502022": 1796765792.4233792,
-    "3502025": 1796767324.3309143,
+    "3502022": 1796768363.8109484,
+    "3502025": 1796768323.2293606,
     "3546679": 1796767100.8693156,
-    "3546698": 1796765679.6475244,
-    "3546717": 1796765792.4233792,
+    "3546698": 1796768198.260789,
+    "3546717": 1796768363.8109484,
     "3546719": 1796765956.931731,
     "3546720": 1796766936.2319958,
     "3546721": 1796766936.2319958,
     "3546722": 1796767100.8693156,
     "3546725": 1796767434.706037,
     "3546726": 1796768007.7523108,
-    "3546728": 1796765679.6475244
+    "3546728": 1796768198.260789
   },
-  "proshop_broad_attempt_at": 1796768005.2852182,
+  "proshop_broad_attempt_at": 1796768307.4119964,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1341,15 +1341,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 17,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-08T22:14:18.747850+00:00",
-    "details_or_listings_count": 17
+    "checked_at": "2026-12-08T22:19:23.810854+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 17,
-  "proshop_last_usable_at": "2026-12-08T22:14:23.823727+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_last_usable_at": "2026-12-08T22:18:46.051770+00:00",
+  "proshop_broad_next_index": 0
 }
