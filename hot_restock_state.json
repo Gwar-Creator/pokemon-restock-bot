@@ -123,11 +123,18 @@
       }
     },
     "proshop": {
-      "3546725": {
-        "name": "Pokémon - JPN Shiny Treasure ex Booster Box (SV4a)",
-        "price": 1639.0,
+      "3502022": {
+        "name": "Pokemon Poster Collection 30th Celebration",
+        "price": 249.0,
         "stock": "PÅ LAGER",
-        "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Shiny-Treasure-ex-Booster-Box-SV4a/3546725",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-Poster-Collection-30th-Celebration/3502022",
+        "fetch_via": "jina_broad_reader"
+      },
+      "3546679": {
+        "name": "Pokémon - JPN Mega Dream ex Booster Box (M2a)",
+        "price": 1266.0,
+        "stock": "PÅ LAGER",
+        "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Mega-Dream-ex-Booster-Box-M2a/3546679",
         "fetch_via": "jina_verified_detail"
       },
       "3530353": {
@@ -144,25 +151,11 @@
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Binder-Collection-30th-Celebration/3502019",
         "fetch_via": "preserved_previous_scan"
       },
-      "3502022": {
-        "name": "Pokemon Poster Collection 30th Celebration",
-        "price": 249.0,
-        "stock": "PÅ LAGER",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-Poster-Collection-30th-Celebration/3502022",
-        "fetch_via": "preserved_previous_scan"
-      },
       "3546721": {
         "name": "Pokmon JPN 151 Booster Box sv2a",
         "price": 4318.0,
         "stock": "PÅ LAGER",
         "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-151-Booster-Box-sv2a/3546721",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3546679": {
-        "name": "Pokmon JPN Mega Dream ex Booster Box M2a",
-        "price": 1266.0,
-        "stock": "PÅ LAGER",
-        "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Mega-Dream-ex-Booster-Box-M2a/3546679",
         "fetch_via": "preserved_previous_scan"
       },
       "3502025": {
@@ -184,6 +177,13 @@
         "price": 1028.0,
         "stock": "PÅ LAGER",
         "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Storm-Emeralda-Booster-Box-M6/3546698",
+        "fetch_via": "preserved_previous_scan"
+      },
+      "3546725": {
+        "name": "Pokmon JPN Shiny Treasure ex Booster Box SV4a",
+        "price": 1639.0,
+        "stock": "PÅ LAGER",
+        "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Shiny-Treasure-ex-Booster-Box-SV4a/3546725",
         "fetch_via": "preserved_previous_scan"
       },
       "3546719": {
@@ -1131,19 +1131,19 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1796735140.105611,
-      "generic_failures": 1197,
+      "next_allowed_at": 1796736083.7360358,
+      "generic_failures": 1198,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-08T12:50:40.105570+00:00",
+      "last_failure_at": "2026-12-08T13:06:23.736006+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
       "backoff_level": 0,
       "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-08T12:25:39.779770+00:00",
-      "last_success_at": "2026-12-08T12:34:40.747261+00:00"
+      "generic_failures": 1,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-08T13:09:20.571036+00:00",
+      "last_success_at": "2026-12-08T13:08:21.461661+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1179,14 +1179,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796735123.8860734,
+      "next_allowed_at": 1796735396.2293944,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-08T13:01:23.886042+00:00"
+      "last_success_at": "2026-12-08T13:05:56.229363+00:00"
     }
   },
-  "updated_at": "2026-12-08T13:05:02.461773+00:00",
+  "updated_at": "2026-12-08T13:09:37.840961+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1211,7 +1211,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-08T13:01:23.020894+00:00"
+          "last_checked": "2026-12-08T13:05:55.432546+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1221,7 +1221,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796734882.0389824,
+      "last_discovery_epoch": 1796735154.6439967,
       "last_full_discovery_epoch": 1796718288.269828,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1285,29 +1285,29 @@
   },
   "proshop_detail_checks": {
     "3417744": 1796734407.1861591,
-    "3447592": 1796734242.335466,
-    "3478496": 1796734242.335466,
+    "3447592": 1796735350.813526,
+    "3478496": 1796735297.473578,
     "3478497": 1796734354.0422394,
     "3478498": 1796734461.6116576,
     "3519999": 1796734862.851388,
     "3530350": 1796734297.0408945,
     "3530351": 1796734862.851388,
     "3530352": 1796734918.9034994,
-    "3530353": 1796733334.988821,
+    "3530353": 1796735241.1909268,
     "3421827": 1796734918.9034994,
-    "3447590": 1796734161.3755887,
+    "3447590": 1796735185.4778795,
     "3478501": 1796734407.1861591,
-    "3502023": 1796734161.3755887,
+    "3502023": 1796735185.4778795,
     "3519996": 1796734461.6116576,
     "3530348": 1796734354.0422394,
     "3530349": 1796734759.122893,
     "3519993": 1796734759.122893,
-    "3519997": 1796734297.0408945,
+    "3519997": 1796735350.813526,
     "3519992": 1796734593.9239385,
-    "3502019": 1796733809.9446442,
-    "3502022": 1796733334.988821,
+    "3502019": 1796735241.1909268,
+    "3502022": 1796735131.1783302,
     "3502025": 1796734593.9239385,
-    "3546679": 1796733809.9446442,
+    "3546679": 1796735297.473578,
     "3546698": 1796734674.4026642,
     "3546717": 1796734674.4026642,
     "3546719": 1796734705.085848,
@@ -1316,9 +1316,9 @@
     "3546722": 1796734978.5638373,
     "3546725": 1796735083.1645696,
     "3546726": 1796735083.1645696,
-    "3546728": 1796731436.1048493
+    "3546728": 1796735131.1783302
   },
-  "proshop_broad_attempt_at": 1796734976.4685848,
+  "proshop_broad_attempt_at": 1796735295.9525776,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1340,10 +1340,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-08T13:04:43.164485+00:00",
-    "details_or_listings_count": 1
+    "checked_at": "2026-12-08T13:09:10.813448+00:00",
+    "details_or_listings_count": 0
   },
-  "proshop_last_usable_count": 1,
-  "proshop_last_usable_at": "2026-12-08T13:04:48.814943+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_count": 2,
+  "proshop_last_usable_at": "2026-12-08T13:08:21.461686+00:00",
+  "proshop_broad_next_index": 2
 }
