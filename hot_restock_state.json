@@ -811,7 +811,7 @@
           },
           "1370": {
             "name": "føtex Kolding Syd",
-            "stock": 0
+            "stock": 24
           },
           "1223": {
             "name": "føtex Esbjerg Broen",
@@ -983,7 +983,7 @@
         "in_stock": true,
         "availability_known": true,
         "url": "https://www.boozt.com/dk/da/pokmon-trading-cards/poke-me04-elite-trainer-box-rel-22-5_33175543/233145333",
-        "fetch_via": "direct_category"
+        "fetch_via": "jina_reader_category"
       },
       "boozt:33175542": {
         "name": "Pokémon Trading Cards Poke Box Premium EX Mega Zygarde 1/5 - Pokémon Trading Cards - MULTI COLOURED / multi",
@@ -992,7 +992,7 @@
         "in_stock": true,
         "availability_known": true,
         "url": "https://www.boozt.com/dk/da/pokmon-trading-cards/poke-box-premium-ex-mega-zygarde-1-5_33175542/233145332",
-        "fetch_via": "direct_category"
+        "fetch_via": "jina_reader_category"
       },
       "boozt:33181863": {
         "name": "Pokémon Trading Cards Poke ME05 Elite Trainer Box - Pokémon Trading Cards - BLACK / black",
@@ -1010,7 +1010,7 @@
         "in_stock": true,
         "availability_known": true,
         "url": "https://www.boozt.com/dk/da/pokmon-trading-cards/poke-tin-ex-30th-assorted_33202392/233321290",
-        "fetch_via": "direct_category"
+        "fetch_via": "jina_reader_category"
       },
       "boozt:33181869": {
         "name": "Pokémon Trading Cards Poke First Partner Collection Box 3 - Pokémon Trading Cards - MULTI COLOURED / multi",
@@ -1064,7 +1064,7 @@
         "in_stock": true,
         "availability_known": true,
         "url": "https://www.boozt.com/dk/da/pokmon-trading-cards/poke-tin-ex-30th-variant-a_33212668/233388992",
-        "fetch_via": "direct_category"
+        "fetch_via": "jina_reader_category"
       },
       "boozt:33212669": {
         "name": "Pokémon Trading Cards Poke Tin ex 30th - Variant B - Pokémon Trading Cards - MULTI COLOURED / multi",
@@ -1073,7 +1073,7 @@
         "in_stock": true,
         "availability_known": true,
         "url": "https://www.boozt.com/dk/da/pokmon-trading-cards/poke-tin-ex-30th-variant-b_33212669/233388993",
-        "fetch_via": "direct_category"
+        "fetch_via": "jina_reader_category"
       },
       "boozt:33202394": {
         "name": "Pokémon Trading Cards Poke 2-Pack Blister 30th - Pokémon Trading Cards - GOLD / gold",
@@ -1138,12 +1138,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1796794406.6623552,
-      "generic_failures": 2,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "backoff_level": 1,
+      "next_allowed_at": 1796794542.1938624,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-09T05:28:26.662345+00:00",
-      "last_success_at": "2026-12-09T05:14:41.801262+00:00"
+      "last_success_at": "2026-12-09T05:33:42.193845+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1170,23 +1170,23 @@
       "last_success_at": "2026-12-06T23:29:20.961577+00:00"
     },
     "boozt": {
-      "backoff_level": 1,
-      "next_allowed_at": 1796794240.797891,
-      "generic_failures": 1,
-      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "backoff_level": 0,
+      "next_allowed_at": 0.0,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-09T05:28:40.797866+00:00",
-      "last_success_at": "2026-12-09T05:27:47.145462+00:00"
+      "last_success_at": "2026-12-09T05:34:44.117758+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796794200.0432096,
+      "next_allowed_at": 1796794507.671448,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-09T05:26:00.043176+00:00"
+      "last_success_at": "2026-12-09T05:31:07.671419+00:00"
     }
   },
-  "updated_at": "2026-12-09T05:29:35.212589+00:00",
+  "updated_at": "2026-12-09T05:34:44.117812+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1211,7 +1211,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-09T05:25:59.145355+00:00"
+          "last_checked": "2026-12-09T05:31:06.527454+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1221,7 +1221,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796793958.1964183,
+      "last_discovery_epoch": 1796794265.3627758,
       "last_full_discovery_epoch": 1796783177.0433283,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1290,12 +1290,12 @@
     "foetex:200392804": 1796735617.5008893
   },
   "proshop_detail_checks": {
-    "3417744": 1796792957.4134824,
+    "3417744": 1796794416.975879,
     "3447592": 1796793207.1488388,
     "3478496": 1796793450.3567436,
     "3478497": 1796793505.2402892,
     "3478498": 1796793207.1488388,
-    "3519999": 1796792957.4134824,
+    "3519999": 1796794416.975879,
     "3530350": 1796793341.0471442,
     "3530351": 1796793450.3567436,
     "3530352": 1796793560.5842354,
@@ -1324,7 +1324,7 @@
     "3546726": 1796791345.738508,
     "3546728": 1796789552.2195375
   },
-  "proshop_broad_attempt_at": 1796793637.3475153,
+  "proshop_broad_attempt_at": 1796794414.4576006,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1341,14 +1341,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
+    "transport_status": "available",
+    "primary_count": 17,
     "broad_count": 0,
-    "checked_at": "2026-12-09T05:28:26.662277+00:00"
+    "checked_at": "2026-12-09T05:33:36.975644+00:00",
+    "details_or_listings_count": 17
   },
   "proshop_last_usable_count": 17,
-  "proshop_last_usable_at": "2026-12-09T05:24:15.901613+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_at": "2026-12-09T05:33:42.193885+00:00",
+  "proshop_broad_next_index": 2
 }
