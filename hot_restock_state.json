@@ -526,7 +526,7 @@
       "200279925": {
         "name": "Pokémon Battle Academy 2024",
         "price": 299.0,
-        "online_count": 2,
+        "online_count": 3,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 19,
@@ -1138,11 +1138,11 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-10T21:26:27.737038+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1796939055.6760771,
+      "generic_failures": 3,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-10T21:39:15.676049+00:00",
       "last_success_at": "2026-12-10T21:29:16.627305+00:00"
     },
     "br": {
@@ -1179,14 +1179,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796938524.4521194,
+      "next_allowed_at": 1796938790.9556751,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-10T21:31:24.452083+00:00"
+      "last_success_at": "2026-12-10T21:35:50.955644+00:00"
     }
   },
-  "updated_at": "2026-12-10T21:34:55.171596+00:00",
+  "updated_at": "2026-12-10T21:39:28.678109+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1211,7 +1211,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-10T21:31:23.502533+00:00"
+          "last_checked": "2026-12-10T21:35:49.996080+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1221,7 +1221,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796938282.3141248,
+      "last_discovery_epoch": 1796938549.1026967,
       "last_full_discovery_epoch": 1796934953.7323678,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1296,8 +1296,8 @@
     "3478497": 1796938153.7030683,
     "3478498": 1796938476.259305,
     "3519999": 1796937805.4740958,
-    "3530350": 1796937513.6458972,
-    "3530351": 1796937453.5157955,
+    "3530350": 1796938750.604393,
+    "3530351": 1796938750.604393,
     "3530352": 1796937805.4740958,
     "3530353": 1796937513.6458972,
     "3421827": 1796938476.259305,
@@ -1305,14 +1305,14 @@
     "3478501": 1796937564.6473842,
     "3502023": 1796937696.3307838,
     "3519996": 1796938366.1883307,
-    "3530348": 1796937398.574752,
+    "3530348": 1796938530.3904998,
     "3530349": 1796937933.8690338,
     "3519993": 1796937640.6590495,
     "3519997": 1796938421.740045,
-    "3519992": 1796937398.574752,
-    "3502019": 1796937453.5157955,
+    "3519992": 1796938586.3025928,
+    "3502019": 1796938586.3025928,
     "3502022": 1796937640.6590495,
-    "3502025": 1796937344.518758,
+    "3502025": 1796938530.3904998,
     "3546679": 1796937753.0545769,
     "3546698": 1796937864.1349685,
     "3546717": 1796937864.1349685,
@@ -1324,7 +1324,7 @@
     "3546726": 1796938312.8506734,
     "3546728": 1796938421.740045
   },
-  "proshop_broad_attempt_at": 1796938258.149052,
+  "proshop_broad_attempt_at": 1796938584.6824799,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1341,15 +1341,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 15,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-10T21:34:36.259222+00:00",
-    "details_or_listings_count": 15
+    "checked_at": "2026-12-10T21:39:10.604327+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 15,
   "proshop_last_usable_at": "2026-12-10T21:34:40.810432+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_broad_next_index": 2
 }
