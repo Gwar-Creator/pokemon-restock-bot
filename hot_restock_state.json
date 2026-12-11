@@ -417,7 +417,7 @@
       "200392804": {
         "name": "Pokémon 30th Exeggutor sticker",
         "price": 249.0,
-        "online_count": 732,
+        "online_count": 731,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -430,7 +430,7 @@
       "200392805": {
         "name": "Pokémon 30th Lucario sticker ",
         "price": 249.0,
-        "online_count": 730,
+        "online_count": 729,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -589,7 +589,7 @@
       "200392805": {
         "name": "Pokémon 30th Lucario sticker ",
         "price": 249.0,
-        "online_count": 730,
+        "online_count": 729,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -610,7 +610,7 @@
       "200392804": {
         "name": "Pokémon 30th Exeggutor sticker",
         "price": 249.0,
-        "online_count": 732,
+        "online_count": 731,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -850,7 +850,7 @@
       "200392805": {
         "name": "Pokémon 30th Lucario sticker ",
         "price": 249.0,
-        "online_count": 730,
+        "online_count": 729,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -875,7 +875,7 @@
       "200392804": {
         "name": "Pokémon 30th Exeggutor sticker",
         "price": 249.0,
-        "online_count": 732,
+        "online_count": 731,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -1131,18 +1131,18 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1796977338.4197414,
-      "generic_failures": 1457,
+      "next_allowed_at": 1796978265.526837,
+      "generic_failures": 1458,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-11T08:07:18.419716+00:00",
+      "last_failure_at": "2026-12-11T08:22:45.526816+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-11T05:38:19.697463+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1796977720.5438113,
+      "generic_failures": 2,
+      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "last_failure_at": "2026-12-11T08:23:40.543806+00:00",
       "last_success_at": "2026-12-11T05:49:25.155306+00:00"
     },
     "br": {
@@ -1170,23 +1170,23 @@
       "last_success_at": "2026-12-06T23:29:20.961577+00:00"
     },
     "boozt": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-11T07:54:29.745314+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1796977735.9496982,
+      "generic_failures": 2,
+      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "last_failure_at": "2026-12-11T08:23:55.949680+00:00",
       "last_success_at": "2026-12-11T08:19:48.262322+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1796977211.2005136,
+      "next_allowed_at": 1796977513.4582384,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-11T08:16:11.200484+00:00"
+      "last_success_at": "2026-12-11T08:21:13.458207+00:00"
     }
   },
-  "updated_at": "2026-12-11T08:19:48.262415+00:00",
+  "updated_at": "2026-12-11T08:24:49.051188+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1211,7 +1211,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-11T08:16:09.906193+00:00"
+          "last_checked": "2026-12-11T08:21:12.554330+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1221,7 +1221,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1796976968.591523,
+      "last_discovery_epoch": 1796977271.6319346,
       "last_full_discovery_epoch": 1796956864.8140407,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1341,13 +1341,12 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 15,
-    "broad_count": 1,
-    "checked_at": "2026-12-11T08:19:28.975481+00:00",
-    "details_or_listings_count": 16
+    "transport_status": "unavailable",
+    "primary_count": 0,
+    "broad_count": 0,
+    "checked_at": "2026-12-11T08:23:40.543780+00:00"
   },
   "proshop_last_usable_count": 16,
   "proshop_last_usable_at": "2026-12-11T08:19:32.072011+00:00",
