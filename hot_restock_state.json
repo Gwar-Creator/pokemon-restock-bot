@@ -430,7 +430,7 @@
       "200385299": {
         "name": "Pokémon Tin Fall ex",
         "price": 279.0,
-        "online_count": 37,
+        "online_count": 36,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -618,7 +618,7 @@
       "200385299": {
         "name": "Pokémon Tin Fall ex",
         "price": 279.0,
-        "online_count": 37,
+        "online_count": 36,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -862,7 +862,7 @@
       "200385299": {
         "name": "Pokémon Tin Fall ex",
         "price": 279.0,
-        "online_count": 37,
+        "online_count": 36,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -1154,11 +1154,11 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-12T17:48:28.001676+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1797098364.7963748,
+      "generic_failures": 3,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-12T17:54:24.796343+00:00",
       "last_success_at": "2026-12-12T17:49:21.294838+00:00"
     },
     "br": {
@@ -1195,14 +1195,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797097806.5327325,
+      "next_allowed_at": 1797098100.591267,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-12T17:46:06.532700+00:00"
+      "last_success_at": "2026-12-12T17:51:00.591231+00:00"
     }
   },
-  "updated_at": "2026-12-12T17:49:37.244542+00:00",
+  "updated_at": "2026-12-12T17:54:39.095712+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1227,7 +1227,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-12T17:45:59.557981+00:00"
+          "last_checked": "2026-12-12T17:50:59.799685+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1237,7 +1237,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797097558.20646,
+      "last_discovery_epoch": 1797097858.3209393,
       "last_full_discovery_epoch": 1797087347.1084695,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1307,40 +1307,40 @@
   },
   "proshop_detail_checks": {
     "3417744": 1797097650.1476932,
-    "3447592": 1797096935.3130088,
+    "3447592": 1797098060.4872012,
     "3478496": 1797097403.1334949,
     "3478497": 1797097702.13775,
     "3478498": 1797097099.4721758,
     "3519999": 1797097309.1086767,
-    "3530350": 1797096868.7051828,
+    "3530350": 1797097893.0814335,
     "3530351": 1797097044.6024675,
-    "3530352": 1797096813.9527159,
+    "3530352": 1797097838.502991,
     "3530353": 1797097592.1724408,
     "3421827": 1797097238.3060968,
     "3447590": 1797097044.6024675,
     "3478501": 1797097099.4721758,
     "3502023": 1797097757.3633726,
-    "3519996": 1797096813.9527159,
+    "3519996": 1797097838.502991,
     "3530348": 1797097702.13775,
     "3530349": 1797097650.1476932,
     "3519993": 1797097309.1086767,
     "3519997": 1797097403.1334949,
     "3519992": 1797097757.3633726,
-    "3502019": 1797096935.3130088,
+    "3502019": 1797098060.4872012,
     "3502022": 1797097155.1891515,
     "3502025": 1797097460.0828004,
     "3546679": 1797096992.2331333,
     "3546698": 1797097238.3060968,
     "3546717": 1797097348.1195498,
     "3546719": 1797097348.1195498,
-    "3546720": 1797096868.7051828,
+    "3546720": 1797097893.0814335,
     "3546721": 1797097155.1891515,
     "3546722": 1797096992.2331333,
     "3546725": 1797097536.5689962,
     "3546726": 1797097536.5689962,
     "3546728": 1797097592.1724408
   },
-  "proshop_broad_attempt_at": 1797097647.9964073,
+  "proshop_broad_attempt_at": 1797098058.0469325,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1362,10 +1362,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-12T17:49:17.363296+00:00",
-    "details_or_listings_count": 1
+    "checked_at": "2026-12-12T17:54:20.487126+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 1,
   "proshop_last_usable_at": "2026-12-12T17:49:21.294870+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_broad_next_index": 2
 }
