@@ -1156,9 +1156,9 @@
     "proshop": {
       "backoff_level": 2,
       "next_allowed_at": 1797110920.9295728,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-12T21:07:33.413828+00:00",
+      "generic_failures": 1,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-12T21:29:20.073974+00:00",
       "last_success_at": "2026-12-12T21:23:40.929555+00:00"
     },
     "br": {
@@ -1195,14 +1195,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797110693.017805,
+      "next_allowed_at": 1797110986.6038177,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-12T21:20:53.017773+00:00"
+      "last_success_at": "2026-12-12T21:25:46.603787+00:00"
     }
   },
-  "updated_at": "2026-12-12T21:24:28.495575+00:00",
+  "updated_at": "2026-12-12T21:29:35.421206+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1227,7 +1227,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-12T21:20:52.257087+00:00"
+          "last_checked": "2026-12-12T21:25:45.744536+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1237,7 +1237,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797110451.3516557,
+      "last_discovery_epoch": 1797110744.8567488,
       "last_full_discovery_epoch": 1797108951.0869606,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1308,7 +1308,7 @@
   "proshop_detail_checks": {
     "3417744": 1797102805.5939434,
     "3447592": 1797108694.5719244,
-    "3478496": 1797102695.142097,
+    "3478496": 1797110953.2547808,
     "3478497": 1797102859.7616143,
     "3478498": 1797108694.5719244,
     "3519999": 1797102695.142097,
@@ -1323,7 +1323,7 @@
     "3519996": 1797104846.4627676,
     "3530348": 1797104846.4627676,
     "3530349": 1797102939.8415728,
-    "3519993": 1797102640.0201948,
+    "3519993": 1797110953.2547808,
     "3519997": 1797102753.737677,
     "3519992": 1797104898.5464664,
     "3502019": 1797106764.996229,
@@ -1340,7 +1340,7 @@
     "3546726": 1797103536.6092272,
     "3546728": 1797104498.1003022
   },
-  "proshop_broad_attempt_at": 1797110600.6738539,
+  "proshop_broad_attempt_at": 1797110951.0163536,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1357,15 +1357,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 15,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-12T21:23:23.716239+00:00",
-    "details_or_listings_count": 15
+    "checked_at": "2026-12-12T21:29:13.254549+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 15,
   "proshop_last_usable_at": "2026-12-12T21:23:40.929593+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_broad_next_index": 0
 }
