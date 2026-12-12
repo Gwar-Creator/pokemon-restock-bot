@@ -773,7 +773,7 @@
           },
           "1370": {
             "name": "føtex Kolding Syd",
-            "stock": 19
+            "stock": 18
           },
           "1223": {
             "name": "føtex Esbjerg Broen",
@@ -1147,18 +1147,18 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1797089903.1427467,
-      "generic_failures": 1578,
+      "next_allowed_at": 1797090850.1527784,
+      "generic_failures": 1579,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-12T15:23:23.142719+00:00",
+      "last_failure_at": "2026-12-12T15:39:10.152751+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 1,
-      "next_allowed_at": 1797089740.183487,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-12T15:12:36.929255+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1797090147.12545,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-12T15:37:27.125420+00:00",
       "last_success_at": "2026-12-12T15:33:40.183468+00:00"
     },
     "br": {
@@ -1195,14 +1195,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797089701.564921,
+      "next_allowed_at": 1797089992.4399807,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-12T15:31:01.564901+00:00"
+      "last_success_at": "2026-12-12T15:35:52.439948+00:00"
     }
   },
-  "updated_at": "2026-12-12T15:34:40.599264+00:00",
+  "updated_at": "2026-12-12T15:39:26.441691+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1227,7 +1227,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-12T15:31:00.779437+00:00"
+          "last_checked": "2026-12-12T15:35:51.474973+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1237,7 +1237,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797089459.90969,
+      "last_discovery_epoch": 1797089750.6762056,
       "last_full_discovery_epoch": 1797087347.1084695,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1307,7 +1307,7 @@
   },
   "proshop_detail_checks": {
     "3417744": 1797087388.7244136,
-    "3447592": 1797084395.7769287,
+    "3447592": 1797089788.7632284,
     "3478496": 1797085467.8206196,
     "3478497": 1797088351.402614,
     "3478498": 1797084499.6348174,
@@ -1326,12 +1326,12 @@
     "3519993": 1797084553.5151997,
     "3519997": 1797084943.5259333,
     "3519992": 1797086439.8744338,
-    "3502019": 1797084499.6348174,
+    "3502019": 1797089842.7645347,
     "3502022": 1797084744.3597782,
     "3502025": 1797085109.7775126,
     "3546679": 1797085109.7775126,
-    "3546698": 1797084444.2544913,
-    "3546717": 1797084444.2544913,
+    "3546698": 1797089788.7632284,
+    "3546717": 1797089842.7645347,
     "3546719": 1797084634.896434,
     "3546720": 1797088351.402614,
     "3546721": 1797085467.8206196,
@@ -1357,13 +1357,13 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 15,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-12T15:33:34.632407+00:00",
-    "details_or_listings_count": 15
+    "checked_at": "2026-12-12T15:37:22.764458+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 15,
   "proshop_last_usable_at": "2026-12-12T15:33:40.183511+00:00",
