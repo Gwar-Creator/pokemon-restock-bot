@@ -773,7 +773,7 @@
           },
           "1370": {
             "name": "føtex Kolding Syd",
-            "stock": 18
+            "stock": 17
           },
           "1223": {
             "name": "føtex Esbjerg Broen",
@@ -812,7 +812,7 @@
       "200392805": {
         "name": "Pokémon 30th Lucario sticker ",
         "price": 249.0,
-        "online_count": 644,
+        "online_count": 643,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -1154,11 +1154,11 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 1,
-      "next_allowed_at": 1797181515.6389701,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-13T16:41:39.394443+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1797181892.4407048,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-13T17:06:32.440676+00:00",
       "last_success_at": "2026-12-13T17:03:15.638951+00:00"
     },
     "br": {
@@ -1195,14 +1195,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797181514.544493,
+      "next_allowed_at": 1797181797.6467676,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-13T17:01:14.544458+00:00"
+      "last_success_at": "2026-12-13T17:05:57.646735+00:00"
     }
   },
-  "updated_at": "2026-12-13T17:04:51.048696+00:00",
+  "updated_at": "2026-12-13T17:09:25.754191+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1227,7 +1227,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-13T17:01:13.295644+00:00"
+          "last_checked": "2026-12-13T17:05:56.845940+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1237,7 +1237,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797181272.3080223,
+      "last_discovery_epoch": 1797181556.1788416,
       "last_full_discovery_epoch": 1797174510.7641273,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1309,10 +1309,10 @@
     "foetex:200279925": 1797138948.0434427
   },
   "proshop_detail_checks": {
-    "3417744": 1797178046.5512488,
+    "3417744": 1797181533.9572914,
     "3447592": 1797178589.7033913,
     "3478496": 1797181048.0057986,
-    "3478497": 1797178100.774179,
+    "3478497": 1797181588.212966,
     "3478498": 1797178699.4469378,
     "3519999": 1797178100.774179,
     "3530350": 1797180094.4442313,
@@ -1326,11 +1326,11 @@
     "3519996": 1797178303.973959,
     "3530348": 1797178534.9357626,
     "3530349": 1797178303.973959,
-    "3519993": 1797178046.5512488,
+    "3519993": 1797181588.212966,
     "3519997": 1797181385.5108654,
     "3519992": 1797178699.4469378,
     "3502019": 1797178456.5996873,
-    "3502022": 1797177988.0934272,
+    "3502022": 1797181533.9572914,
     "3502025": 1797178153.649449,
     "3546679": 1797178237.497204,
     "3546698": 1797178348.3201017,
@@ -1360,13 +1360,13 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 15,
-    "broad_count": 3,
-    "checked_at": "2026-12-13T17:03:05.510363+00:00",
-    "details_or_listings_count": 15
+    "transport_status": "unavailable",
+    "primary_count": 0,
+    "broad_count": 0,
+    "checked_at": "2026-12-13T17:06:28.212897+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 15,
   "proshop_last_usable_at": "2026-12-13T17:03:15.639016+00:00",
