@@ -430,7 +430,7 @@
       "200385299": {
         "name": "Pokémon Tin Fall ex",
         "price": 279.0,
-        "online_count": 25,
+        "online_count": 24,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -618,7 +618,7 @@
       "200385299": {
         "name": "Pokémon Tin Fall ex",
         "price": 279.0,
-        "online_count": 25,
+        "online_count": 24,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -862,7 +862,7 @@
       "200385299": {
         "name": "Pokémon Tin Fall ex",
         "price": 279.0,
-        "online_count": 25,
+        "online_count": 24,
         "online_stock": true,
         "is_exposed": true,
         "store_count": 0,
@@ -1147,18 +1147,18 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1797180251.9079852,
-      "generic_failures": 1675,
+      "next_allowed_at": 1797181155.712945,
+      "generic_failures": 1676,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-13T16:29:11.907961+00:00",
+      "last_failure_at": "2026-12-13T16:44:15.712918+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1797180086.9493299,
-      "generic_failures": 4,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
-      "last_failure_at": "2026-12-13T16:26:26.949321+00:00",
+      "next_allowed_at": 1797180999.3944712,
+      "generic_failures": 5,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-13T16:41:39.394443+00:00",
       "last_success_at": "2026-12-13T16:16:33.647655+00:00"
     },
     "br": {
@@ -1195,14 +1195,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797179983.9860158,
+      "next_allowed_at": 1797180298.7131553,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-13T16:35:43.985982+00:00"
+      "last_success_at": "2026-12-13T16:40:58.713125+00:00"
     }
   },
-  "updated_at": "2026-12-13T16:39:20.271163+00:00",
+  "updated_at": "2026-12-13T16:44:33.787847+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1227,7 +1227,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-13T16:35:42.930752+00:00"
+          "last_checked": "2026-12-13T16:40:57.802045+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1237,7 +1237,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797179741.8051536,
+      "last_discovery_epoch": 1797180057.0325325,
       "last_full_discovery_epoch": 1797174510.7641273,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1315,9 +1315,9 @@
     "3478497": 1797178100.774179,
     "3478498": 1797178699.4469378,
     "3519999": 1797178100.774179,
-    "3530350": 1797177783.5988204,
+    "3530350": 1797180094.4442313,
     "3530351": 1797178589.7033913,
-    "3530352": 1797177783.5988204,
+    "3530352": 1797180094.4442313,
     "3530353": 1797178840.5632455,
     "3421827": 1797178840.5632455,
     "3447590": 1797177443.4639692,
@@ -1343,7 +1343,7 @@
     "3546726": 1797178348.3201017,
     "3546728": 1797178407.2201755
   },
-  "proshop_broad_attempt_at": 1797178838.3296041,
+  "proshop_broad_attempt_at": 1797180092.7600625,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1365,9 +1365,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-13T16:26:26.949281+00:00"
+    "checked_at": "2026-12-13T16:41:34.443999+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 16,
   "proshop_last_usable_at": "2026-12-13T16:16:33.647685+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_broad_next_index": 1
 }
