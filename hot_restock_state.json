@@ -1215,12 +1215,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1797271110.497995,
-      "generic_failures": 2,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "backoff_level": 1,
+      "next_allowed_at": 1797271283.8927245,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-14T17:53:30.497989+00:00",
-      "last_success_at": "2026-12-14T17:34:47.199809+00:00"
+      "last_success_at": "2026-12-14T17:59:23.892707+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1247,23 +1247,23 @@
       "last_success_at": "2026-12-14T14:59:20.154416+00:00"
     },
     "boozt": {
-      "backoff_level": 2,
-      "next_allowed_at": 1797271124.6324534,
-      "generic_failures": 2,
-      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "backoff_level": 1,
+      "next_allowed_at": 1797271301.6548548,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-14T17:53:44.632431+00:00",
-      "last_success_at": "2026-12-14T16:49:50.038906+00:00"
+      "last_success_at": "2026-12-14T17:59:41.654838+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797270904.5054283,
+      "next_allowed_at": 1797271193.8470242,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-14T17:51:04.505396+00:00"
+      "last_success_at": "2026-12-14T17:55:53.846991+00:00"
     }
   },
-  "updated_at": "2026-12-14T17:54:39.622917+00:00",
+  "updated_at": "2026-12-14T17:59:41.654909+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1288,7 +1288,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-14T17:51:03.075195+00:00"
+          "last_checked": "2026-12-14T17:55:52.921639+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1298,7 +1298,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797270661.95585,
+      "last_discovery_epoch": 1797270951.9066594,
       "last_full_discovery_epoch": 1797261365.1800168,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1378,11 +1378,11 @@
     "3519999": 1797269958.8944342,
     "3530350": 1797269740.9047382,
     "3530351": 1797269793.9444432,
-    "3530352": 1797269624.5404081,
+    "3530352": 1797271159.850258,
     "3530353": 1797269355.3189352,
     "3421827": 1797269849.1757054,
     "3447590": 1797270516.7035353,
-    "3478501": 1797269624.5404081,
+    "3478501": 1797271159.850258,
     "3502023": 1797270569.1777456,
     "3519996": 1797269683.8044817,
     "3530348": 1797269740.9047382,
@@ -1404,7 +1404,7 @@
     "3546726": 1797270151.4024975,
     "3546728": 1797270459.1435194
   },
-  "proshop_broad_attempt_at": 1797270349.3660188,
+  "proshop_broad_attempt_at": 1797271158.308199,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1422,14 +1422,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
-    "broad_count": 0,
-    "checked_at": "2026-12-14T17:53:30.497958+00:00"
+    "transport_status": "available",
+    "primary_count": 17,
+    "broad_count": 1,
+    "checked_at": "2026-12-14T17:59:19.850020+00:00",
+    "details_or_listings_count": 17
   },
   "proshop_last_usable_count": 17,
-  "proshop_last_usable_at": "2026-12-14T17:49:33.947497+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_last_usable_at": "2026-12-14T17:59:23.892748+00:00",
+  "proshop_broad_next_index": 1
 }
