@@ -1208,18 +1208,18 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1797303089.4837518,
-      "generic_failures": 1807,
+      "next_allowed_at": 1797303999.9980493,
+      "generic_failures": 1808,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-15T02:36:29.483709+00:00",
+      "last_failure_at": "2026-12-15T02:51:39.998024+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1797302977.8859239,
-      "generic_failures": 6,
-      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
-      "last_failure_at": "2026-12-15T02:34:37.885894+00:00",
+      "next_allowed_at": 1797303944.9714568,
+      "generic_failures": 7,
+      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "last_failure_at": "2026-12-15T02:50:44.971449+00:00",
       "last_success_at": "2026-12-15T01:29:33.499477+00:00"
     },
     "br": {
@@ -1247,23 +1247,23 @@
       "last_success_at": "2026-12-14T14:59:20.154416+00:00"
     },
     "boozt": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-15T01:04:08.812336+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1797303525.1828504,
+      "generic_failures": 2,
+      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "last_failure_at": "2026-12-15T02:53:45.182823+00:00",
       "last_success_at": "2026-12-15T01:29:52.191080+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797302999.9418764,
+      "next_allowed_at": 1797303305.1457102,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-15T02:45:59.941841+00:00"
+      "last_success_at": "2026-12-15T02:51:05.145677+00:00"
     }
   },
-  "updated_at": "2026-12-15T02:49:37.803932+00:00",
+  "updated_at": "2026-12-15T02:54:39.559284+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1288,7 +1288,7 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-15T02:45:58.826142+00:00"
+          "last_checked": "2026-12-15T02:51:04.227284+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1298,7 +1298,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797302757.9793968,
+      "last_discovery_epoch": 1797303063.07545,
       "last_full_discovery_epoch": 1797282965.8386393,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1427,8 +1427,7 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-15T02:34:07.119684+00:00",
-    "details_or_listings_count": 0
+    "checked_at": "2026-12-15T02:50:44.971414+00:00"
   },
   "proshop_last_usable_count": 2,
   "proshop_last_usable_at": "2026-12-15T01:49:25.719224+00:00",
