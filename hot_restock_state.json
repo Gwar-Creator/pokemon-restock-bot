@@ -1215,11 +1215,11 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-15T23:46:39.993507+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1797379456.2046676,
+      "generic_failures": 3,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-15T23:59:16.204638+00:00",
       "last_success_at": "2026-12-15T23:49:21.381486+00:00"
     },
     "br": {
@@ -1256,14 +1256,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797378896.690785,
+      "next_allowed_at": 1797379189.0927877,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-15T23:50:56.690749+00:00"
+      "last_success_at": "2026-12-15T23:55:49.092752+00:00"
     }
   },
-  "updated_at": "2026-12-15T23:54:38.819797+00:00",
+  "updated_at": "2026-12-15T23:59:30.778352+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1290,7 +1290,7 @@
           "candidates": [
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-15T23:50:55.395740+00:00"
+          "last_checked": "2026-12-15T23:55:47.963939+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1300,7 +1300,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797378654.41178,
+      "last_discovery_epoch": 1797378947.2529392,
       "last_full_discovery_epoch": 1797369876.3960238,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1382,31 +1382,31 @@
     "3530351": 1797378329.0460098,
     "3530352": 1797378390.838116,
     "3530353": 1797378500.2744331,
-    "3421827": 1797377894.7424302,
+    "3421827": 1797378925.8720238,
     "3447590": 1797378688.1000874,
-    "3478501": 1797378030.9882507,
+    "3478501": 1797379149.475365,
     "3502023": 1797378852.815916,
-    "3519996": 1797378030.9882507,
+    "3519996": 1797379149.475365,
     "3530348": 1797378086.0727992,
     "3530349": 1797378252.2151017,
     "3519993": 1797378460.4138932,
     "3519997": 1797378636.6087759,
-    "3519992": 1797377894.7424302,
+    "3519992": 1797378925.8720238,
     "3502019": 1797378329.0460098,
     "3502022": 1797378086.0727992,
     "3502025": 1797378390.838116,
     "3546679": 1797378500.2744331,
     "3546698": 1797378555.4517546,
-    "3546717": 1797377950.3737073,
+    "3546717": 1797378980.750532,
     "3546719": 1797378146.2652464,
     "3546720": 1797378744.3971756,
     "3546721": 1797378146.2652464,
-    "3546722": 1797377950.3737073,
+    "3546722": 1797378980.750532,
     "3546725": 1797378195.4734504,
     "3546726": 1797378195.4734504,
     "3546728": 1797378555.4517546
   },
-  "proshop_broad_attempt_at": 1797378799.123787,
+  "proshop_broad_attempt_at": 1797379145.9680092,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1424,15 +1424,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 16,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-15T23:54:12.815808+00:00",
-    "details_or_listings_count": 17
+    "checked_at": "2026-12-15T23:59:09.475291+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 17,
   "proshop_last_usable_at": "2026-12-15T23:54:17.354256+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_broad_next_index": 2
 }
