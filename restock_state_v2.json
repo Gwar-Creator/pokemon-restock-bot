@@ -91850,7 +91850,7 @@
         "last_seen": "2026-12-14T15:30:00.081957+01:00"
       }
     },
-    "updated_at": "2026-12-15T21:43:25.109982+01:00"
+    "updated_at": "2026-12-15T21:48:23.676127+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -107289,19 +107289,19 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-15T20:41:15.758332+00:00",
+      "last_attempt": "2026-12-15T20:46:00.802001+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 5808,
+      "consecutive_failures": 5809,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "ok",
-      "last_attempt": "2026-12-15T20:41:22.176170+00:00",
-      "consecutive_failures": 0,
-      "last_error": "",
-      "observed_count": 17,
+      "status": "failed",
+      "last_attempt": "2026-12-15T20:46:00.938986+00:00",
+      "consecutive_failures": 1,
+      "last_error": "Proshop utilgængelig (Jina Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort; pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
+      "observed_count": null,
       "last_success": "2026-12-15T20:41:22.176190+00:00",
       "last_count": 17,
       "transport_status": "available",
@@ -107398,29 +107398,29 @@
     },
     "nostalgic": {
       "status": "failed",
-      "last_attempt": "2026-12-15T20:42:04.010824+00:00",
+      "last_attempt": "2026-12-15T20:46:42.988150+00:00",
       "last_success": "2026-12-15T20:02:04.969332+00:00",
       "last_count": 45,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://nostalgiccollectibles.dk/wp-json/wc/store/v1/products?category=15&per_page=100&page=1&orderby=id&order=desc"
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-15T20:42:42.000664+00:00",
+      "last_attempt": "2026-12-15T20:47:41.739334+00:00",
       "last_success": "2026-12-15T20:27:23.552091+00:00",
       "last_count": 241,
       "observed_count": null,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
       "status": "failed",
-      "last_attempt": "2026-12-15T20:42:42.741999+00:00",
+      "last_attempt": "2026-12-15T20:47:42.289768+00:00",
       "last_success": "2026-12-15T20:03:02.836776+00:00",
       "last_count": 1001,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://pokecards.dk/wp-json/wc/store/v1/products?category=16&per_page=100&page=1&orderby=id&order=desc"
     },
     "epicpanda": {
@@ -107443,11 +107443,11 @@
     },
     "nextlevel": {
       "status": "failed",
-      "last_attempt": "2026-12-15T20:43:24.380360+00:00",
+      "last_attempt": "2026-12-15T20:48:22.856244+00:00",
       "last_success": "2026-12-15T20:04:32.860387+00:00",
       "last_count": 29,
       "observed_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "mistænkeligt lavt produktantal: 0 < 5"
     },
     "symbizon": {
@@ -107515,11 +107515,11 @@
     },
     "pokemonsdk": {
       "status": "failed",
-      "last_attempt": "2026-12-15T20:42:43.888730+00:00",
+      "last_attempt": "2026-12-15T20:47:43.072838+00:00",
       "last_success": "2026-12-15T20:03:10.422854+00:00",
       "last_count": 822,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://www.pokemons.dk/wp-json/wc/store/v1/products?search=booster&per_page=100&page=1&orderby=id&order=desc"
     },
     "pocketmonster": {
@@ -107603,8 +107603,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-15T20:43:02.503708+00:00",
-      "consecutive_failures": 7495,
+      "last_attempt": "2026-12-15T20:48:03.470555+00:00",
+      "consecutive_failures": 7496,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -107612,8 +107612,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-15T20:43:03.718284+00:00",
-      "consecutive_failures": 14070,
+      "last_attempt": "2026-12-15T20:48:05.324773+00:00",
+      "consecutive_failures": 14071,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -107637,11 +107637,11 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-12-15T20:43:07.391234+00:00",
+      "last_attempt": "2026-12-15T20:48:07.978376+00:00",
       "last_success": "2026-12-15T20:39:12.986890+00:00",
       "last_count": 2272,
       "observed_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "mistænkeligt lavt produktantal: 0 < 20"
     },
     "faraos": {
@@ -121328,7 +121328,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1797367405,
+  "_last_full_scan_epoch": 1797367703,
   "proshop_detail_checks": {
     "3417744": 1797365762.7158725,
     "3447592": 1797366964.613638,
