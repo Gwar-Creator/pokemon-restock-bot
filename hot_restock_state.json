@@ -233,7 +233,7 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Charizard-X-ex-Ultra-Premium-Collection/3417744",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3502019": {
         "name": "Pokemon TCG Binder Collection 30th Celebration",
@@ -1024,12 +1024,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 3,
-      "next_allowed_at": 1797527143.9692457,
-      "generic_failures": 4,
-      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "backoff_level": 2,
+      "next_allowed_at": 1797527494.233139,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-17T16:50:43.969213+00:00",
-      "last_success_at": "2026-12-17T16:34:57.948477+00:00"
+      "last_success_at": "2026-12-17T17:06:34.233119+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1065,14 +1065,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797527110.943147,
+      "next_allowed_at": 1797527386.7314703,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-17T17:01:10.943110+00:00"
+      "last_success_at": "2026-12-17T17:05:46.731435+00:00"
     }
   },
-  "updated_at": "2026-12-17T17:04:48.217453+00:00",
+  "updated_at": "2026-12-17T17:09:22.116284+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1102,7 +1102,7 @@
             "https://www.magasin.dk/poke-me06-elite-trainer-b/BTYS09-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-17T17:01:09.258634+00:00"
+          "last_checked": "2026-12-17T17:05:45.138888+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1112,7 +1112,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797526868.3200798,
+      "last_discovery_epoch": 1797527144.0240345,
       "last_full_discovery_epoch": 1797521800.4932249,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1185,7 +1185,7 @@
   },
   "proshop_detail_checks": {
     "3417744": 1797525577.796242,
-    "3447592": 1797524948.1852617,
+    "3447592": 1797527188.3726485,
     "3478496": 1797525466.6169324,
     "3478497": 1797525185.0966659,
     "3478498": 1797525078.6479077,
@@ -1195,7 +1195,7 @@
     "3530352": 1797525466.6169324,
     "3530353": 1797525647.860734,
     "3421827": 1797525238.6821003,
-    "3447590": 1797524839.1940024,
+    "3447590": 1797527188.3726485,
     "3478501": 1797525521.4011273,
     "3502023": 1797525293.6164305,
     "3519996": 1797525414.5890512,
@@ -1218,7 +1218,7 @@
     "3546726": 1797524893.113399,
     "3546728": 1797525132.5256402
   },
-  "proshop_broad_attempt_at": 1797526232.3184686,
+  "proshop_broad_attempt_at": 1797527183.2579575,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1236,15 +1236,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
+    "transport_status": "available",
+    "primary_count": 16,
     "broad_count": 0,
-    "checked_at": "2026-12-17T16:50:36.807415+00:00",
-    "details_or_listings_count": 0
+    "checked_at": "2026-12-17T17:06:28.372422+00:00",
+    "details_or_listings_count": 16
   },
-  "proshop_last_usable_count": 17,
-  "proshop_last_usable_at": "2026-12-17T16:39:42.514169+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_last_usable_count": 16,
+  "proshop_last_usable_at": "2026-12-17T17:06:34.233161+00:00",
+  "proshop_broad_next_index": 1
 }
