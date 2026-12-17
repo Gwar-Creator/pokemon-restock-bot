@@ -472,7 +472,7 @@
       "online_stock": false,
       "is_exposed": true,
       "store_count": 20,
-      "kolding_stock": 60,
+      "kolding_stock": 54,
       "esbjerg_stock": 0,
       "quantity_limit": 6,
       "sku": "11398799-EA",
@@ -589,7 +589,7 @@
       "online_stock": false,
       "is_exposed": true,
       "store_count": 4,
-      "kolding_stock": 5,
+      "kolding_stock": 4,
       "esbjerg_stock": 0,
       "quantity_limit": 1,
       "sku": "11320995-EA",
@@ -24939,6 +24939,14 @@
         "preorder": false,
         "url": "https://pbcards.dk/products/pokemon-tcg-mega-evolution-pitch-black-me5-booster-bundle-english"
       },
+      "10739700007251": {
+        "name": "Pokemon TCG - Scarlet & Violet - Destined Rivals (SV10) - Booster Pack (Engelsk)",
+        "game": "POKÉMON",
+        "price": 84.95,
+        "in_stock": true,
+        "preorder": false,
+        "url": "https://pbcards.dk/products/pokemon-tcg-scarlet-violet-destined-rivals-sv10-booster-pack-english"
+      },
       "10736151986515": {
         "name": "Pokemon TCG - Scarlet & Violet - Stellar Crystal (CSV9C) - Booster Pack (Forenklet Kinesisk)",
         "game": "POKÉMON",
@@ -25575,7 +25583,7 @@
         "name": "Pokemon TCG - Scarlet & Violet - Shiny Treasure ex (SV4a) - Booster Pack (Japansk)",
         "game": "POKÉMON",
         "price": 134.95,
-        "in_stock": false,
+        "in_stock": true,
         "preorder": false,
         "url": "https://pbcards.dk/products/pokemon-tcg-scarlet-violet-shiny-treasure-ex-sv4a-booster-pack-japanese"
       },
@@ -26266,14 +26274,6 @@
         "in_stock": false,
         "preorder": false,
         "url": "https://pbcards.dk/products/pokemon-tcg-first-partner-illustration-collection-series-2-english"
-      },
-      "10739700007251": {
-        "name": "Pokemon TCG - Scarlet & Violet - Destined Rivals (SV10) - Booster Pack (Engelsk)",
-        "game": "POKÉMON",
-        "price": 84.95,
-        "in_stock": false,
-        "preorder": false,
-        "url": "https://pbcards.dk/products/pokemon-tcg-scarlet-violet-destined-rivals-sv10-booster-pack-english"
       },
       "10739657179475": {
         "name": "Pokemon TCG - Scarlet & Violet - Destined Rivals (SV10) - Booster Box (Engelsk)",
@@ -91651,7 +91651,7 @@
         "last_seen": "2026-12-16T10:52:00.665893+01:00"
       }
     },
-    "updated_at": "2026-12-17T18:07:57.057033+01:00"
+    "updated_at": "2026-12-17T18:14:02.435491+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -107121,20 +107121,20 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-17T17:06:10.638814+00:00",
+      "last_attempt": "2026-12-17T17:11:21.706355+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 6339,
+      "consecutive_failures": 6340,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "failed",
-      "last_attempt": "2026-12-17T17:06:10.763112+00:00",
-      "consecutive_failures": 2,
-      "last_error": "Proshop utilgængelig (Jina Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort; pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
-      "observed_count": null,
-      "last_success": "2026-12-17T16:56:03.754192+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-17T17:11:26.702381+00:00",
+      "consecutive_failures": 0,
+      "last_error": "",
+      "observed_count": 16,
+      "last_success": "2026-12-17T17:11:26.702395+00:00",
       "last_count": 16,
       "transport_status": "available",
       "coverage_status": "unverified",
@@ -107230,29 +107230,29 @@
     },
     "nostalgic": {
       "status": "failed",
-      "last_attempt": "2026-12-17T17:06:51.439879+00:00",
+      "last_attempt": "2026-12-17T17:12:05.471721+00:00",
       "last_success": "2026-12-17T17:02:33.004160+00:00",
       "last_count": 46,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://nostalgiccollectibles.dk/wp-json/wc/store/v1/products?category=15&per_page=100&page=1&orderby=id&order=desc"
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-17T17:07:23.692805+00:00",
+      "last_attempt": "2026-12-17T17:12:38.015220+00:00",
       "last_success": "2026-12-17T16:07:37.176020+00:00",
       "last_count": 240,
       "observed_count": null,
-      "consecutive_failures": 12,
+      "consecutive_failures": 13,
       "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
       "status": "failed",
-      "last_attempt": "2026-12-17T17:07:24.151773+00:00",
+      "last_attempt": "2026-12-17T17:12:38.826639+00:00",
       "last_success": "2026-12-17T17:03:25.682667+00:00",
       "last_count": 1001,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://pokecards.dk/wp-json/wc/store/v1/products?category=16&per_page=100&page=1&orderby=id&order=desc"
     },
     "epicpanda": {
@@ -107275,11 +107275,11 @@
     },
     "nextlevel": {
       "status": "failed",
-      "last_attempt": "2026-12-17T17:07:56.239562+00:00",
+      "last_attempt": "2026-12-17T17:14:01.620729+00:00",
       "last_success": "2026-12-17T17:05:06.063085+00:00",
       "last_count": 29,
       "observed_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "mistænkeligt lavt produktantal: 0 < 5"
     },
     "symbizon": {
@@ -107347,11 +107347,11 @@
     },
     "pokemonsdk": {
       "status": "failed",
-      "last_attempt": "2026-12-17T17:07:24.863183+00:00",
+      "last_attempt": "2026-12-17T17:12:40.090135+00:00",
       "last_success": "2026-12-17T17:03:34.113352+00:00",
       "last_count": 822,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://www.pokemons.dk/wp-json/wc/store/v1/products?search=booster&per_page=100&page=1&orderby=id&order=desc"
     },
     "pocketmonster": {
@@ -107435,8 +107435,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-17T17:07:40.339083+00:00",
-      "consecutive_failures": 8026,
+      "last_attempt": "2026-12-17T17:13:11.061851+00:00",
+      "consecutive_failures": 8027,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -107444,8 +107444,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-17T17:07:41.173929+00:00",
-      "consecutive_failures": 14601,
+      "last_attempt": "2026-12-17T17:13:11.987773+00:00",
+      "consecutive_failures": 14602,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -107469,12 +107469,12 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-12-17T17:07:43.904399+00:00",
+      "last_attempt": "2026-12-17T17:13:45.185383+00:00",
       "last_success": "2026-12-17T17:04:47.911648+00:00",
       "last_count": 2272,
-      "observed_count": 0,
-      "consecutive_failures": 1,
-      "last_error": "mistænkeligt lavt produktantal: 0 < 20"
+      "observed_count": null,
+      "consecutive_failures": 2,
+      "last_error": "HTTPSConnectionPool(host='www.kelz0r.dk', port=443): Max retries exceeded with url: /magic/pokemon-boosters-c-187_191.html?currency=DKK (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kelz0r.dk', port=443) at 0x769b5a31df90>, 'Connection to www.kelz0r.dk timed out. (connect timeout=30)'))"
     },
     "faraos": {
       "status": "ok",
@@ -121192,11 +121192,11 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1797527277,
+  "_last_full_scan_epoch": 1797527642,
   "proshop_detail_checks": {
     "3417744": 1797525381.4946125,
     "3447592": 1797526560.5548205,
-    "3478496": 1797525074.7947574,
+    "3478496": 1797527483.5753655,
     "3478497": 1797525657.2715638,
     "3478498": 1797525657.2715638,
     "3519999": 1797526560.5548205,
@@ -121206,7 +121206,7 @@
     "3421827": 1794599166.5642803,
     "3447590": 1797525962.824162,
     "3478501": 1796212901.231989,
-    "3530350": 1797524770.5317495,
+    "3530350": 1797527483.5753655,
     "3519993": 1797525381.4946125,
     "3519997": 1795119075.9466813,
     "3519996": 1795781770.3146296,
