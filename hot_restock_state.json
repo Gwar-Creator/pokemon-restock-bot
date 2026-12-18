@@ -240,7 +240,7 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-ex-Box-Sylveon-30th-Celebration/3530348",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3502019": {
         "name": "Pokemon TCG Binder Collection 30th Celebration",
@@ -1033,19 +1033,19 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1797611740.8927948,
-      "generic_failures": 2138,
+      "next_allowed_at": 1797612690.7571223,
+      "generic_failures": 2139,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-18T16:20:40.892766+00:00",
+      "last_failure_at": "2026-12-18T16:36:30.757096+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1797611930.4353027,
-      "generic_failures": 2,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "backoff_level": 1,
+      "next_allowed_at": 1797612087.9932778,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-18T16:33:50.435297+00:00",
-      "last_success_at": "2026-12-18T16:09:22.204411+00:00"
+      "last_success_at": "2026-12-18T16:39:27.993259+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1072,23 +1072,23 @@
       "last_success_at": "2026-12-14T14:59:20.154416+00:00"
     },
     "boozt": {
-      "backoff_level": 2,
-      "next_allowed_at": 1797611944.0964966,
-      "generic_failures": 2,
-      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "backoff_level": 1,
+      "next_allowed_at": 1797612102.8603992,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-18T16:34:04.096476+00:00",
-      "last_success_at": "2026-12-18T15:29:46.638507+00:00"
+      "last_success_at": "2026-12-18T16:39:42.860381+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797611725.5781422,
+      "next_allowed_at": 1797611990.2929552,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-18T16:31:25.578108+00:00"
+      "last_success_at": "2026-12-18T16:35:50.292914+00:00"
     }
   },
-  "updated_at": "2026-12-18T16:34:58.793397+00:00",
+  "updated_at": "2026-12-18T16:39:42.860442+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1118,7 +1118,7 @@
             "https://www.magasin.dk/poke-me06-elite-trainer-b/BTYS09-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-18T16:31:24.019960+00:00"
+          "last_checked": "2026-12-18T16:35:48.871605+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1128,7 +1128,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797611483.0430832,
+      "last_discovery_epoch": 1797611748.0310214,
       "last_full_discovery_epoch": 1797608798.0943065,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1208,8 +1208,8 @@
     "3478498": 1797611063.0496955,
     "3519999": 1797611314.7851017,
     "3530350": 1797611369.4507172,
-    "3530351": 1797610586.4926639,
-    "3530352": 1797610586.4926639,
+    "3530351": 1797611959.9541638,
+    "3530352": 1797611959.9541638,
     "3530353": 1797610102.7424946,
     "3421827": 1797610696.3645976,
     "3447590": 1797611258.495134,
@@ -1236,7 +1236,7 @@
     "3546728": 1797610102.7424946,
     "3502018": 1797609992.7423015
   },
-  "proshop_broad_attempt_at": 1797611148.2850718,
+  "proshop_broad_attempt_at": 1797611957.4953494,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1254,14 +1254,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
+    "transport_status": "available",
+    "primary_count": 17,
     "broad_count": 0,
-    "checked_at": "2026-12-18T16:33:50.435260+00:00"
+    "checked_at": "2026-12-18T16:39:19.953932+00:00",
+    "details_or_listings_count": 17
   },
-  "proshop_last_usable_count": 18,
-  "proshop_last_usable_at": "2026-12-18T16:29:34.229704+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_last_usable_count": 17,
+  "proshop_last_usable_at": "2026-12-18T16:39:27.993308+00:00",
+  "proshop_broad_next_index": 0
 }
