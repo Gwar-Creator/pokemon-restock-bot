@@ -1033,18 +1033,18 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1797689186.248935,
-      "generic_failures": 2221,
+      "next_allowed_at": 1797690088.6804602,
+      "generic_failures": 2222,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-19T13:51:26.248910+00:00",
+      "last_failure_at": "2026-12-19T14:06:28.680434+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-19T14:02:40.772771+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1797689670.6738374,
+      "generic_failures": 3,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-19T14:09:30.673804+00:00",
       "last_success_at": "2026-12-19T14:04:32.068071+00:00"
     },
     "br": {
@@ -1081,14 +1081,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797689114.097342,
+      "next_allowed_at": 1797689417.3492668,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-19T14:01:14.097309+00:00"
+      "last_success_at": "2026-12-19T14:06:17.349228+00:00"
     }
   },
-  "updated_at": "2026-12-19T14:04:49.225251+00:00",
+  "updated_at": "2026-12-19T14:09:47.907036+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1117,7 +1117,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-19T14:01:12.200024+00:00"
+          "last_checked": "2026-12-19T14:06:15.304433+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1127,7 +1127,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797688870.8515232,
+      "last_discovery_epoch": 1797689173.8866768,
       "last_full_discovery_epoch": 1797674467.7270532,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1200,9 +1200,9 @@
     "proshop:3502018": 1797681200.1548586
   },
   "proshop_detail_checks": {
-    "3417744": 1797688061.2451112,
+    "3417744": 1797689360.3150904,
     "3447592": 1797688547.5313256,
-    "3478496": 1797688002.0043957,
+    "3478496": 1797689192.7573984,
     "3478497": 1797688900.4438493,
     "3478498": 1797688727.3052406,
     "3519999": 1797688167.5263338,
@@ -1216,7 +1216,7 @@
     "3502023": 1797689067.3126516,
     "3519996": 1797688167.5263338,
     "3530348": 1797688401.0505428,
-    "3530349": 1797688002.0043957,
+    "3530349": 1797689360.3150904,
     "3519993": 1797688111.938995,
     "3519997": 1797688401.0505428,
     "3519992": 1797688061.2451112,
@@ -1228,12 +1228,12 @@
     "3546717": 1797688955.5090744,
     "3546719": 1797689010.8202786,
     "3546720": 1797688955.5090744,
-    "3546721": 1797687688.7933755,
-    "3546722": 1797687798.358539,
+    "3546721": 1797689140.8040369,
+    "3546722": 1797689192.7573984,
     "3546725": 1797688767.1257727,
     "3546726": 1797688845.7458224,
     "3546728": 1797688453.0405781,
-    "3502018": 1797687798.358539
+    "3502018": 1797689140.8040369
   },
   "proshop_broad_attempt_at": 1797689064.9687407,
   "proshop_radar_alerts": {
@@ -1253,13 +1253,13 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 16,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-19T14:04:27.312529+00:00",
-    "details_or_listings_count": 16
+    "checked_at": "2026-12-19T14:09:20.314989+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 16,
   "proshop_last_usable_at": "2026-12-19T14:04:32.068106+00:00",
