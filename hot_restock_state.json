@@ -1041,10 +1041,10 @@
     },
     "proshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1797690646.5854018,
-      "generic_failures": 4,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
-      "last_failure_at": "2026-12-19T14:15:46.585391+00:00",
+      "next_allowed_at": 1797691618.3489797,
+      "generic_failures": 5,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-19T14:31:58.348953+00:00",
       "last_success_at": "2026-12-19T14:04:32.068071+00:00"
     },
     "br": {
@@ -1081,14 +1081,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797690586.672431,
+      "next_allowed_at": 1797690906.8510876,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-19T14:25:46.672390+00:00"
+      "last_success_at": "2026-12-19T14:31:06.851053+00:00"
     }
   },
-  "updated_at": "2026-12-19T14:29:25.857390+00:00",
+  "updated_at": "2026-12-19T14:34:37.879015+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1117,7 +1117,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-19T14:25:44.829106+00:00"
+          "last_checked": "2026-12-19T14:31:05.294925+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1127,7 +1127,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797690343.8079402,
+      "last_discovery_epoch": 1797690664.4295893,
       "last_full_discovery_epoch": 1797674467.7270532,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1219,8 +1219,8 @@
     "3530349": 1797689360.3150904,
     "3519993": 1797688111.938995,
     "3519997": 1797688401.0505428,
-    "3519992": 1797688061.2451112,
-    "3502019": 1797688111.938995,
+    "3519992": 1797690699.6563802,
+    "3502019": 1797690699.6563802,
     "3502022": 1797688900.4438493,
     "3502025": 1797689067.3126516,
     "3546679": 1797688767.1257727,
@@ -1235,7 +1235,7 @@
     "3546728": 1797688453.0405781,
     "3502018": 1797689140.8040369
   },
-  "proshop_broad_attempt_at": 1797689064.9687407,
+  "proshop_broad_attempt_at": 1797690697.4691942,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1258,9 +1258,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-19T14:15:46.585334+00:00"
+    "checked_at": "2026-12-19T14:31:39.656122+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 16,
   "proshop_last_usable_at": "2026-12-19T14:04:32.068106+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_broad_next_index": 2
 }
