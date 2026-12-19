@@ -233,7 +233,7 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2-pack-Booster/3478497",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3421827": {
         "name": "Pokemon TCG 2024 World Championships Deck",
@@ -1040,12 +1040,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1797667412.2076993,
-      "generic_failures": 2,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "backoff_level": 1,
+      "next_allowed_at": 1797667554.9651623,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-19T07:58:32.207694+00:00",
-      "last_success_at": "2026-12-19T07:54:24.483334+00:00"
+      "last_success_at": "2026-12-19T08:03:54.965151+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1072,23 +1072,23 @@
       "last_success_at": "2026-12-14T14:59:20.154416+00:00"
     },
     "boozt": {
-      "backoff_level": 2,
-      "next_allowed_at": 1797667425.8897393,
-      "generic_failures": 2,
-      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "backoff_level": 1,
+      "next_allowed_at": 1797667569.9841256,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-19T07:58:45.889718+00:00",
-      "last_success_at": "2026-12-19T05:49:30.510301+00:00"
+      "last_success_at": "2026-12-19T08:04:09.984112+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797667368.7626576,
+      "next_allowed_at": 1797667692.8412235,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-19T07:58:48.762619+00:00"
+      "last_success_at": "2026-12-19T08:04:12.841157+00:00"
     }
   },
-  "updated_at": "2026-12-19T07:59:40.589852+00:00",
+  "updated_at": "2026-12-19T08:04:37.238682+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1117,7 +1117,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-19T07:58:46.784074+00:00"
+          "last_checked": "2026-12-19T08:04:10.684468+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1127,7 +1127,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797667125.8907468,
+      "last_discovery_epoch": 1797667449.984217,
       "last_full_discovery_epoch": 1797652556.0150862,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1206,14 +1206,14 @@
     "3478497": 1797666861.268017,
     "3478498": 1797666642.7485256,
     "3519999": 1797666861.268017,
-    "3530350": 1797665843.8000824,
+    "3530350": 1797667430.8848805,
     "3530351": 1797666698.4067006,
     "3530352": 1797666053.61617,
     "3530353": 1797666096.7566347,
     "3421827": 1797666753.6610842,
     "3447590": 1797666499.589373,
     "3478501": 1797666149.2655296,
-    "3502023": 1797665843.8000824,
+    "3502023": 1797667430.8848805,
     "3519996": 1797666334.794894,
     "3530348": 1797666444.0509381,
     "3530349": 1797666642.7485256,
@@ -1235,7 +1235,7 @@
     "3546728": 1797666391.8721988,
     "3502018": 1797666589.4380763
   },
-  "proshop_broad_attempt_at": 1797666696.772574,
+  "proshop_broad_attempt_at": 1797667414.9263268,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1253,14 +1253,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
-    "broad_count": 0,
-    "checked_at": "2026-12-19T07:58:32.207661+00:00"
+    "transport_status": "available",
+    "primary_count": 16,
+    "broad_count": 5,
+    "checked_at": "2026-12-19T08:03:50.884604+00:00",
+    "details_or_listings_count": 16
   },
-  "proshop_last_usable_count": 17,
-  "proshop_last_usable_at": "2026-12-19T07:54:24.483366+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_last_usable_count": 16,
+  "proshop_last_usable_at": "2026-12-19T08:03:54.965217+00:00",
+  "proshop_broad_next_index": 0
 }
