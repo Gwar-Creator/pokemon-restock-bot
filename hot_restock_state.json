@@ -1040,11 +1040,11 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1797808406.1950853,
-      "generic_failures": 2,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
-      "last_failure_at": "2026-12-20T23:08:26.195079+00:00",
+      "backoff_level": 3,
+      "next_allowed_at": 1797809372.6693592,
+      "generic_failures": 3,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-20T23:14:32.669333+00:00",
       "last_success_at": "2026-12-20T23:04:37.070410+00:00"
     },
     "br": {
@@ -1072,23 +1072,23 @@
       "last_success_at": "2026-12-14T14:59:20.154416+00:00"
     },
     "boozt": {
-      "backoff_level": 2,
-      "next_allowed_at": 1797808420.8108373,
-      "generic_failures": 2,
-      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "backoff_level": 1,
+      "next_allowed_at": 1797808607.2070365,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-20T23:08:40.810816+00:00",
-      "last_success_at": "2026-12-20T21:24:27.382857+00:00"
+      "last_success_at": "2026-12-20T23:14:47.207019+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797808200.1164525,
+      "next_allowed_at": 1797808729.371817,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-20T23:06:00.116419+00:00"
+      "last_success_at": "2026-12-20T23:14:49.371785+00:00"
     }
   },
-  "updated_at": "2026-12-20T23:09:35.434691+00:00",
+  "updated_at": "2026-12-20T23:14:49.371827+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1117,7 +1117,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-20T23:05:58.377920+00:00"
+          "last_checked": "2026-12-20T23:14:47.773619+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1127,7 +1127,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797807957.1609752,
+      "last_discovery_epoch": 1797808487.2070856,
       "last_full_discovery_epoch": 1797794757.777175,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1206,8 +1206,8 @@
     "3478497": 1797806961.598527,
     "3478498": 1797807201.1001925,
     "3519999": 1797807817.8983421,
-    "3530350": 1797806907.5321708,
-    "3530351": 1797806907.5321708,
+    "3530350": 1797808464.0332654,
+    "3530351": 1797808464.0332654,
     "3530352": 1797807551.2595072,
     "3530353": 1797807146.6155376,
     "3421827": 1797807817.8983421,
@@ -1235,7 +1235,7 @@
     "3546728": 1797806961.598527,
     "3502018": 1797807655.980491
   },
-  "proshop_broad_attempt_at": 1797807654.6239781,
+  "proshop_broad_attempt_at": 1797808457.4700472,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1258,9 +1258,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-20T23:08:26.195038+00:00"
+    "checked_at": "2026-12-20T23:14:24.033045+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 16,
   "proshop_last_usable_at": "2026-12-20T23:04:37.070442+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_broad_next_index": 2
 }
