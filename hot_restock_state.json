@@ -233,7 +233,7 @@
         "price": 199.0,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-Reign-Blister-3-pack/3530352",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3519996": {
         "name": "Pokemon TCG Ultra Premium Collection 30th Celebration - assorted",
@@ -428,7 +428,7 @@
         "online_stock": false,
         "is_exposed": true,
         "store_count": 23,
-        "kolding_stock": 202,
+        "kolding_stock": 200,
         "esbjerg_stock": 6,
         "quantity_limit": 6,
         "sku": "11399552-EA",
@@ -1097,19 +1097,19 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1797871418.6789849,
-      "generic_failures": 2374,
+      "next_allowed_at": 1797872322.524357,
+      "generic_failures": 2375,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-21T16:28:38.678960+00:00",
+      "last_failure_at": "2026-12-21T16:43:42.524330+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 3,
-      "next_allowed_at": 1797871383.8012013,
-      "generic_failures": 4,
-      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "backoff_level": 2,
+      "next_allowed_at": 1797871740.0821047,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-21T16:28:03.801171+00:00",
-      "last_success_at": "2026-12-21T16:17:32.421118+00:00"
+      "last_success_at": "2026-12-21T16:44:00.082091+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1145,14 +1145,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797871198.2914128,
+      "next_allowed_at": 1797871521.4773014,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-07T01:01:37.013219+00:00",
-      "last_success_at": "2026-12-21T16:35:58.291373+00:00"
+      "last_success_at": "2026-12-21T16:41:21.477273+00:00"
     }
   },
-  "updated_at": "2026-12-21T16:39:29.703039+00:00",
+  "updated_at": "2026-12-21T16:44:58.547011+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1181,7 +1181,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-21T16:35:55.797420+00:00"
+          "last_checked": "2026-12-21T16:41:19.841137+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1191,7 +1191,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797870954.885518,
+      "last_discovery_epoch": 1797871278.690531,
       "last_full_discovery_epoch": 1797860170.3334491,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1271,7 +1271,7 @@
     "3478498": 1797869548.8869908,
     "3519999": 1797869241.1029606,
     "3530350": 1797869438.5029662,
-    "3530351": 1797869130.9387488,
+    "3530351": 1797871429.6479335,
     "3530352": 1797869844.5881534,
     "3530353": 1797869902.2200363,
     "3421827": 1797870474.7861152,
@@ -1283,7 +1283,7 @@
     "3530349": 1797869301.1164842,
     "3519993": 1797869185.736897,
     "3519997": 1797869738.1097546,
-    "3519992": 1797869130.9387488,
+    "3519992": 1797871429.6479335,
     "3502019": 1797869548.8869908,
     "3502022": 1797869790.568552,
     "3502025": 1797870474.7861152,
@@ -1299,7 +1299,7 @@
     "3546728": 1797869241.1029606,
     "3502018": 1797870150.8927424
   },
-  "proshop_broad_attempt_at": 1797870468.904979,
+  "proshop_broad_attempt_at": 1797871424.1998384,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1317,15 +1317,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
+    "transport_status": "available",
+    "primary_count": 16,
     "broad_count": 0,
-    "checked_at": "2026-12-21T16:27:54.785907+00:00",
-    "details_or_listings_count": 0
+    "checked_at": "2026-12-21T16:43:49.647711+00:00",
+    "details_or_listings_count": 16
   },
-  "proshop_last_usable_count": 17,
-  "proshop_last_usable_at": "2026-12-21T16:17:32.421153+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_last_usable_count": 16,
+  "proshop_last_usable_at": "2026-12-21T16:44:00.082126+00:00",
+  "proshop_broad_next_index": 0
 }
