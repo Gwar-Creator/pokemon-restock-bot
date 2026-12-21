@@ -12,11 +12,12 @@
   "local_sources": {
     "legekaeden_vejen": {
       "health": {
-        "consecutive_failures": 0,
-        "last_error": "",
+        "consecutive_failures": 1,
+        "last_error": "kunne ikke finde LegeKædens Storefront API credentials: HTTPSConnectionPool(host='www.legekaeden.dk', port=443): Max retries exceeded with url: /products/bogbind-selvklaebende-50cmx3m-531054 (Caused by NameResolutionError(\"HTTPSConnection(host='www.legekaeden.dk', port=443): Failed to resolve 'www.legekaeden.dk' ([Errno -3] Temporary failure in name resolution)\"))",
+        "last_failure": "2026-12-21T23:12:32.597158+00:00",
         "last_success": "2026-12-21T20:08:58.859617+00:00",
         "observed_count": 82,
-        "status": "ok"
+        "status": "failed"
       },
       "label": "LEGEKÆDEN VEJEN",
       "mode": "live",
@@ -2036,9 +2037,9 @@
   "sources": {
     "bogide": {
       "health": {
-        "consecutive_failures": 7208,
-        "last_error": "mistænkeligt lille varekatalog",
-        "last_failure": "2026-12-21T23:06:21.729676+00:00",
+        "consecutive_failures": 7209,
+        "last_error": "HTTPSConnectionPool(host='www.bog-ide.dk', port=443): Max retries exceeded with url: /collections/pokemon-tcg/products.json?limit=250&page=1 (Caused by NameResolutionError(\"HTTPSConnection(host='www.bog-ide.dk', port=443): Failed to resolve 'www.bog-ide.dk' ([Errno -3] Temporary failure in name resolution)\"))",
+        "last_failure": "2026-12-21T23:12:32.597158+00:00",
         "last_success": "2026-11-25T13:04:46.388720+00:00",
         "observed_count": 1,
         "status": "failed"
@@ -2067,9 +2068,9 @@
     },
     "legekaeden": {
       "health": {
-        "consecutive_failures": 7208,
-        "last_error": "mistænkeligt lille varekatalog",
-        "last_failure": "2026-12-21T23:06:21.729676+00:00",
+        "consecutive_failures": 7209,
+        "last_error": "HTTPSConnectionPool(host='www.legekaeden.dk', port=443): Max retries exceeded with url: /collections/pokemon-tcg/products.json?limit=250&page=1 (Caused by NameResolutionError(\"HTTPSConnection(host='www.legekaeden.dk', port=443): Failed to resolve 'www.legekaeden.dk' ([Errno -3] Temporary failure in name resolution)\"))",
+        "last_failure": "2026-12-21T23:12:32.597158+00:00",
         "last_success": "2026-11-25T13:04:46.388720+00:00",
         "observed_count": 1,
         "status": "failed"
@@ -2097,6 +2098,6 @@
       }
     }
   },
-  "updated_at": "2026-12-21T23:06:21.729676+00:00",
+  "updated_at": "2026-12-21T23:12:32.597158+00:00",
   "version": 5
 }
