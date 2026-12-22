@@ -123,25 +123,32 @@
       }
     },
     "proshop": {
-      "3546722": {
-        "name": "Pokémon - JPN Terastal Festival ex Booster Box (SV8a)",
-        "price": 1614.0,
-        "stock": "PÅ LAGER",
-        "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Terastal-Festival-ex-Booster-Box-SV8a/3546722",
-        "fetch_via": "jina_verified_detail"
-      },
       "3530353": {
         "name": "Pokemon TCG Mega Evolution Delta Reign Booster box with 36 booster packs",
         "price": 1749.0,
         "stock": "PÅ LAGER",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Evolution-Delta-Reign-Booster-box-with-36-booster-packs/3530353",
-        "fetch_via": "preserved_previous_scan"
+        "fetch_via": "jina_broad_reader"
       },
       "3502022": {
         "name": "Pokemon Poster Collection 30th Celebration",
         "price": null,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Poster-Collection-30th-Celebration/3502022",
+        "fetch_via": "jina_broad_reader"
+      },
+      "3530351": {
+        "name": "Pokemon Mega Evolution Delta Reign Booster Bundle",
+        "price": 329.0,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-Reign-Booster-Bundle/3530351",
+        "fetch_via": "jina_verified_detail"
+      },
+      "3546722": {
+        "name": "Pokémon - JPN Terastal Festival ex Booster Box (SV8a)",
+        "price": 1614.0,
+        "stock": "PÅ LAGER",
+        "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Terastal-Festival-ex-Booster-Box-SV8a/3546722",
         "fetch_via": "preserved_previous_scan"
       },
       "3502019": {
@@ -282,13 +289,6 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2-pack-Booster/3478497",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3530351": {
-        "name": "Pokemon Mega Evolution Delta Reign Booster Bundle",
-        "price": 329.0,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-Reign-Booster-Bundle/3530351",
         "fetch_via": "preserved_previous_scan"
       },
       "3502018": {
@@ -1058,19 +1058,19 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1797979450.7978206,
-      "generic_failures": 2490,
+      "next_allowed_at": 1797980355.2365189,
+      "generic_failures": 2491,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-22T22:29:10.797788+00:00",
+      "last_failure_at": "2026-12-22T22:44:15.236489+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 3,
-      "next_allowed_at": 1797979190.1540554,
-      "generic_failures": 8,
-      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "backoff_level": 2,
+      "next_allowed_at": 1797979545.0445237,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-22T22:24:50.154025+00:00",
-      "last_success_at": "2026-12-22T20:42:39.955084+00:00"
+      "last_success_at": "2026-12-22T22:40:45.044506+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1106,14 +1106,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797979197.3237412,
+      "next_allowed_at": 1797979506.139852,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-22T22:35:57.323700+00:00"
+      "last_success_at": "2026-12-22T22:41:06.139815+00:00"
     }
   },
-  "updated_at": "2026-12-22T22:39:31.511496+00:00",
+  "updated_at": "2026-12-22T22:44:31.670985+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1142,7 +1142,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-22T22:35:55.442028+00:00"
+          "last_checked": "2026-12-22T22:41:04.181757+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1152,7 +1152,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797978954.435009,
+      "last_discovery_epoch": 1797979263.2021859,
       "last_full_discovery_epoch": 1797969069.2988043,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1168,7 +1168,7 @@
     "proshop:3530348": 1797013055.3831966,
     "proshop:3530349": 1794302162.219576,
     "proshop:3530351": 1796408450.7322154,
-    "proshop:3530353": 1797887972.9602695,
+    "proshop:3530353": 1797979245.768356,
     "proshop:3530352": 1795950285.8483903,
     "proshop:3421827": 1794536729.6471508,
     "proshop:3530350": 1795701097.8533404,
@@ -1226,13 +1226,13 @@
   },
   "proshop_detail_checks": {
     "3417744": 1797972557.307995,
-    "3447592": 1797969446.8611202,
+    "3447592": 1797979241.6256077,
     "3478496": 1797970242.4011111,
     "3478497": 1797969657.7281961,
     "3478498": 1797969554.2237113,
     "3519999": 1797974449.5761664,
     "3530350": 1797978281.3845863,
-    "3530351": 1797969501.7734766,
+    "3530351": 1797979241.6256077,
     "3530352": 1797969501.7734766,
     "3530353": 1797969714.612891,
     "3421827": 1797975394.531667,
@@ -1260,7 +1260,7 @@
     "3546728": 1797975394.531667,
     "3502018": 1797972506.9322689
   },
-  "proshop_broad_attempt_at": 1797978277.0578036,
+  "proshop_broad_attempt_at": 1797979239.7155244,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1284,11 +1284,11 @@
     "coverage_status": "unverified",
     "transport_status": "unavailable",
     "primary_count": 0,
-    "broad_count": 0,
-    "checked_at": "2026-12-22T22:24:41.384346+00:00",
-    "details_or_listings_count": 0
+    "broad_count": 2,
+    "checked_at": "2026-12-22T22:40:41.625370+00:00",
+    "details_or_listings_count": 3
   },
-  "proshop_last_usable_count": 1,
-  "proshop_last_usable_at": "2026-12-22T20:42:39.955121+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_last_usable_count": 3,
+  "proshop_last_usable_at": "2026-12-22T22:40:45.044557+00:00",
+  "proshop_broad_next_index": 1
 }
