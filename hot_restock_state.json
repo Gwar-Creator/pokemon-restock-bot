@@ -1065,35 +1065,35 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 1,
-      "next_allowed_at": 1798068515.9174426,
-      "generic_failures": 1,
+      "backoff_level": 2,
+      "next_allowed_at": 1798068952.3974712,
+      "generic_failures": 2,
       "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
-      "last_failure_at": "2026-12-23T23:29:22.022864+00:00",
+      "last_failure_at": "2026-12-23T23:30:52.397439+00:00",
       "last_success_at": "2026-12-23T23:26:35.917423+00:00"
     },
     "br": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-23T14:04:26.710960+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798069158.216943,
+      "generic_failures": 3,
+      "last_error": "404 Client Error: Not Found for url: https://www.br.dk/",
+      "last_failure_at": "2026-12-23T23:34:18.216920+00:00",
       "last_success_at": "2026-12-23T14:14:19.002397+00:00"
     },
     "bilka": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-23T14:04:26.782945+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798069158.2438335,
+      "generic_failures": 3,
+      "last_error": "404 Client Error: Not Found for url: https://www.bilka.dk/",
+      "last_failure_at": "2026-12-23T23:34:18.243811+00:00",
       "last_success_at": "2026-12-23T14:14:22.285590+00:00"
     },
     "foetex": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-23T14:04:26.814582+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798069158.2704067,
+      "generic_failures": 3,
+      "last_error": "404 Client Error: Not Found for url: https://www.foetex.dk/",
+      "last_failure_at": "2026-12-23T23:34:18.270384+00:00",
       "last_success_at": "2026-12-23T14:14:28.211640+00:00"
     },
     "boozt": {
@@ -1106,14 +1106,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798068589.2576382,
+      "next_allowed_at": 1798068901.0808194,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-23T23:25:49.257602+00:00"
+      "last_success_at": "2026-12-23T23:31:01.080781+00:00"
     }
   },
-  "updated_at": "2026-12-23T23:29:40.345350+00:00",
+  "updated_at": "2026-12-23T23:34:22.983567+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1142,7 +1142,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-23T23:25:47.585689+00:00"
+          "last_checked": "2026-12-23T23:30:59.217143+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1152,7 +1152,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798068346.6488483,
+      "last_discovery_epoch": 1798068658.0066698,
       "last_full_discovery_epoch": 1798055745.8163683,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1225,7 +1225,7 @@
     "proshop:3502018": 1797945588.9197109
   },
   "proshop_detail_checks": {
-    "3417744": 1798065938.9283938,
+    "3417744": 1798068642.9827678,
     "3447592": 1798065991.4663048,
     "3478496": 1798068044.96668,
     "3478497": 1798068552.5033474,
@@ -1245,7 +1245,7 @@
     "3519993": 1798068389.4863217,
     "3519997": 1798066452.907339,
     "3519992": 1798067081.608128,
-    "3502019": 1798065938.9283938,
+    "3502019": 1798068642.9827678,
     "3502022": 1798066344.0957537,
     "3502025": 1798066545.1970062,
     "3546679": 1798066400.2909267,
@@ -1285,7 +1285,7 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-23T23:29:12.503271+00:00",
+    "checked_at": "2026-12-23T23:30:42.982571+00:00",
     "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 15,
