@@ -123,13 +123,6 @@
       }
     },
     "proshop": {
-      "3546720": {
-        "name": "Pokmon JPN 30th Celebration Booster Box M6a",
-        "price": 1612.0,
-        "stock": "PÅ LAGER",
-        "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-30th-Celebration-Booster-Box-M6a/3546720",
-        "fetch_via": "jina_broad_reader"
-      },
       "3502022": {
         "name": "Pokemon Poster Collection 30th Celebration",
         "price": null,
@@ -137,19 +130,26 @@
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Poster-Collection-30th-Celebration/3502022",
         "fetch_via": "jina_broad_reader"
       },
+      "3546720": {
+        "name": "Pokmon JPN 30th Celebration Booster Box M6a",
+        "price": 1612.0,
+        "stock": "PÅ LAGER",
+        "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-30th-Celebration-Booster-Box-M6a/3546720",
+        "fetch_via": "preserved_previous_scan"
+      },
       "3502018": {
         "name": "Pokemon Tech Sticker Collection 30th Celebration assorted",
         "price": null,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Tech-Sticker-Collection-30th-Celebration-assorted/3502018",
-        "fetch_via": "jina_broad_reader"
+        "fetch_via": "preserved_previous_scan"
       },
       "3519993": {
         "name": "Pokemon TCG Figure Collection 30th Celebration assorted",
         "price": null,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Figure-Collection-30th-Celebration-assorted/3519993",
-        "fetch_via": "jina_broad_reader"
+        "fetch_via": "preserved_previous_scan"
       },
       "3502019": {
         "name": "Pokemon TCG Binder Collection 30th Celebration",
@@ -1065,12 +1065,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 3,
-      "next_allowed_at": 1798050711.3042455,
-      "generic_failures": 3,
-      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "backoff_level": 2,
+      "next_allowed_at": 1798051065.3344805,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-23T18:16:51.304219+00:00",
-      "last_success_at": "2026-12-23T18:06:53.209590+00:00"
+      "last_success_at": "2026-12-23T18:32:45.334466+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1106,14 +1106,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798050594.583142,
+      "next_allowed_at": 1798050900.3321974,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-23T18:25:54.583109+00:00"
+      "last_success_at": "2026-12-23T18:31:00.332166+00:00"
     }
   },
-  "updated_at": "2026-12-23T18:29:29.379617+00:00",
+  "updated_at": "2026-12-23T18:34:37.607052+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1142,7 +1142,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-23T18:25:52.438411+00:00"
+          "last_checked": "2026-12-23T18:30:58.993055+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1152,7 +1152,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798050351.4639351,
+      "last_discovery_epoch": 1798050658.154735,
       "last_full_discovery_epoch": 1798034145.7801137,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1246,10 +1246,10 @@
     "3519997": 1798045044.6992016,
     "3519992": 1798045156.6819522,
     "3502019": 1798048857.0069106,
-    "3502022": 1798044993.7503178,
+    "3502022": 1798050756.4301293,
     "3502025": 1798045044.6992016,
     "3546679": 1798045418.3943105,
-    "3546698": 1798044993.7503178,
+    "3546698": 1798050756.4301293,
     "3546717": 1798047863.4932904,
     "3546719": 1798049443.8346937,
     "3546720": 1798045252.5129385,
@@ -1260,7 +1260,7 @@
     "3546728": 1798045951.0800884,
     "3502018": 1798049802.6723797
   },
-  "proshop_broad_attempt_at": 1798049798.2728696,
+  "proshop_broad_attempt_at": 1798050754.4875262,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1284,11 +1284,11 @@
     "coverage_status": "unverified",
     "transport_status": "unavailable",
     "primary_count": 0,
-    "broad_count": 0,
-    "checked_at": "2026-12-23T18:16:42.672152+00:00",
-    "details_or_listings_count": 0
+    "broad_count": 1,
+    "checked_at": "2026-12-23T18:32:36.429995+00:00",
+    "details_or_listings_count": 1
   },
-  "proshop_last_usable_count": 4,
-  "proshop_last_usable_at": "2026-12-23T18:06:53.209632+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_count": 1,
+  "proshop_last_usable_at": "2026-12-23T18:32:45.334496+00:00",
+  "proshop_broad_next_index": 2
 }
