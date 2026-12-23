@@ -986,7 +986,7 @@
         "name": "Pokémon Trading Cards Poke First Partner Collection Box 2 - Pokémon Trading Cards - MULTI COLOURED / multi",
         "game": "POKÉMON",
         "price": 279.0,
-        "in_stock": true,
+        "in_stock": false,
         "availability_known": true,
         "url": "https://www.boozt.com/dk/da/pokmon-trading-cards/poke-first-partner-collection-box-2_33181867/233181712",
         "fetch_via": "jina_reader_category"
@@ -1065,12 +1065,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-23T00:01:58.113352+00:00",
-      "last_success_at": "2026-12-23T00:04:37.333247+00:00"
+      "backoff_level": 1,
+      "next_allowed_at": 1797984987.0802078,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-23T00:14:27.080178+00:00",
+      "last_success_at": "2026-12-23T00:12:31.213534+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1106,14 +1106,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1797984625.671238,
+      "next_allowed_at": 1797984923.2722652,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-23T00:06:25.671201+00:00"
+      "last_success_at": "2026-12-23T00:11:23.272231+00:00"
     }
   },
-  "updated_at": "2026-12-23T00:09:41.336961+00:00",
+  "updated_at": "2026-12-23T00:14:46.509730+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1142,7 +1142,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-23T00:06:23.445268+00:00"
+          "last_checked": "2026-12-23T00:11:21.836450+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1152,7 +1152,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1797984381.965244,
+      "last_discovery_epoch": 1797984680.8536732,
       "last_full_discovery_epoch": 1797969069.2988043,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1226,13 +1226,13 @@
   },
   "proshop_detail_checks": {
     "3417744": 1797984049.991219,
-    "3447592": 1797983655.8204298,
+    "3447592": 1797984857.719403,
     "3478496": 1797983901.1664824,
     "3478497": 1797983791.2652962,
     "3478498": 1797983736.2073088,
     "3519999": 1797984347.5511608,
-    "3530350": 1797983606.6355958,
-    "3530351": 1797983655.8204298,
+    "3530350": 1797984745.0459938,
+    "3530351": 1797984857.719403,
     "3530352": 1797983736.2073088,
     "3530353": 1797984274.0899105,
     "3421827": 1797984445.857944,
@@ -1240,7 +1240,7 @@
     "3478501": 1797983791.2652962,
     "3502023": 1797984049.991219,
     "3519996": 1797984347.5511608,
-    "3530348": 1797983606.6355958,
+    "3530348": 1797984745.0459938,
     "3530349": 1797984554.908045,
     "3519993": 1797984104.6738567,
     "3519997": 1797984554.908045,
@@ -1248,19 +1248,19 @@
     "3502019": 1797984501.81548,
     "3502022": 1797983845.7088873,
     "3502025": 1797983972.0401893,
-    "3546679": 1797983303.5874052,
+    "3546679": 1797984640.2025144,
     "3546698": 1797983901.1664824,
-    "3546717": 1797983437.2046764,
+    "3546717": 1797984803.2055845,
     "3546719": 1797984274.0899105,
-    "3546720": 1797983358.9818966,
-    "3546721": 1797983303.5874052,
-    "3546722": 1797983358.9818966,
-    "3546725": 1797983437.2046764,
+    "3546720": 1797984692.5588984,
+    "3546721": 1797984640.2025144,
+    "3546722": 1797984692.5588984,
+    "3546725": 1797984803.2055845,
     "3546726": 1797984501.81548,
     "3546728": 1797984445.857944,
     "3502018": 1797983972.0401893
   },
-  "proshop_broad_attempt_at": 1797984269.6905253,
+  "proshop_broad_attempt_at": 1797984637.8773336,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1280,15 +1280,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 16,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-23T00:09:14.907935+00:00",
-    "details_or_listings_count": 16
+    "checked_at": "2026-12-23T00:14:17.719327+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 16,
-  "proshop_last_usable_at": "2026-12-23T00:09:22.733874+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_at": "2026-12-23T00:12:31.213558+00:00",
+  "proshop_broad_next_index": 2
 }
