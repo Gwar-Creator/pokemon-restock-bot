@@ -367,11 +367,11 @@
       "fetch_via": "jina_reader"
     },
     "3546728": {
-      "name": "Pokmon JPN Mega Brave Booster Box M1L",
+      "name": "Pokémon - JPN Mega Brave Booster Box (M1L)",
       "price": 742.0,
-      "stock": "BESTILLINGSVARE",
+      "stock": "UDSOLGT",
       "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Mega-Brave-Booster-Box-M1L/3546728",
-      "fetch_via": "jina_reader"
+      "fetch_via": "jina_verified_detail"
     },
     "3546722": {
       "name": "Pokmon JPN Terastal Festival ex Booster Box SV8a",
@@ -91897,7 +91897,7 @@
         "last_seen": "2026-12-22T02:03:41.010806+01:00"
       }
     },
-    "updated_at": "2026-12-23T20:05:29.590327+01:00"
+    "updated_at": "2026-12-23T20:08:57.045848+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -91987,8 +91987,7 @@
         "name": "Chaos Rising",
         "current_best": 599.0,
         "current_shops": [
-          "CARDSDIRECT",
-          "NOSTALGIC"
+          "CARDSDIRECT"
         ],
         "current_shop": "CARDSDIRECT",
         "current_url": "https://cardsdirect.dk/products/mega-evolution-chaos-rising-elite-trainer-box",
@@ -91999,7 +91998,7 @@
         "historical_low_date": "2026-09-01",
         "historical_low_url": "https://halmeshule.dk/products/pokemon-tcg-chaos-rising-elite-trainer-box",
         "first_seen": "2026-08-16T15:27:14.261074+02:00",
-        "last_seen": "2026-12-23T19:34:29.184546+01:00",
+        "last_seen": "2026-12-23T20:08:57.118525+01:00",
         "baseline_price": 599.0,
         "price_changes": 172,
         "observation_days": 131,
@@ -96712,8 +96711,7 @@
         "name": "Shrouded Fable",
         "current_best": 399.0,
         "current_shops": [
-          "MTGWEBSHOP",
-          "NOSTALGIC"
+          "MTGWEBSHOP"
         ],
         "current_shop": "MTGWEBSHOP",
         "current_url": "https://mtgwebshop.dk/products/shrouded-fable-booster-bundle",
@@ -96724,7 +96722,7 @@
         "historical_low_date": "2026-11-23",
         "historical_low_url": "https://mtgwebshop.dk/products/shrouded-fable-booster-bundle",
         "first_seen": "2026-08-16T15:27:14.261074+02:00",
-        "last_seen": "2026-12-23T19:34:29.184546+01:00",
+        "last_seen": "2026-12-23T20:08:57.118525+01:00",
         "baseline_price": 399.0,
         "price_changes": 1330,
         "observation_days": 131,
@@ -107499,20 +107497,20 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-23T19:01:45.560212+00:00",
+      "last_attempt": "2026-12-23T19:06:58.987127+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 7946,
+      "consecutive_failures": 7947,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "failed",
-      "last_attempt": "2026-12-23T19:01:50.315712+00:00",
-      "consecutive_failures": 1,
-      "last_error": "Proshop utilgængelig (Jina Reader: Jina Reader returned too little raw Proshop data (0 product links); pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
-      "observed_count": null,
-      "last_success": "2026-12-23T18:52:01.243093+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-23T19:07:04.379144+00:00",
+      "consecutive_failures": 0,
+      "last_error": "",
+      "observed_count": 15,
+      "last_success": "2026-12-23T19:07:04.379165+00:00",
       "last_count": 15,
       "transport_status": "available",
       "coverage_status": "unverified",
@@ -107607,31 +107605,31 @@
       "last_error": ""
     },
     "nostalgic": {
-      "status": "ok",
-      "last_attempt": "2026-12-23T18:32:13.961303+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-23T19:07:39.215662+00:00",
       "last_success": "2026-12-23T18:32:13.961317+00:00",
       "last_count": 45,
-      "observed_count": 45,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "403 Client Error: Forbidden for url: https://nostalgiccollectibles.dk/wp-json/wc/store/v1/products?category=15&per_page=100&page=1&orderby=id&order=desc"
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-23T19:03:41.402692+00:00",
+      "last_attempt": "2026-12-23T19:08:16.183615+00:00",
       "last_success": "2026-12-23T18:37:25.367680+00:00",
       "last_count": 232,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
-      "status": "ok",
-      "last_attempt": "2026-12-23T18:32:54.454288+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-23T19:08:16.964813+00:00",
       "last_success": "2026-12-23T18:32:54.454303+00:00",
       "last_count": 1001,
-      "observed_count": 1001,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "403 Client Error: Forbidden for url: https://pokecards.dk/wp-json/wc/store/v1/products?category=16&per_page=100&page=1&orderby=id&order=desc"
     },
     "epicpanda": {
       "status": "ok",
@@ -107652,13 +107650,13 @@
       "last_error": ""
     },
     "nextlevel": {
-      "status": "ok",
-      "last_attempt": "2026-12-23T18:34:26.226735+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-23T19:08:56.225111+00:00",
       "last_success": "2026-12-23T18:34:26.226748+00:00",
       "last_count": 27,
-      "observed_count": 27,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "mistænkeligt lavt produktantal: 0 < 5"
     },
     "symbizon": {
       "status": "ok",
@@ -107724,13 +107722,13 @@
       "last_error": ""
     },
     "pokemonsdk": {
-      "status": "ok",
-      "last_attempt": "2026-12-23T18:33:01.252659+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-23T19:08:18.199872+00:00",
       "last_success": "2026-12-23T18:33:01.252675+00:00",
       "last_count": 822,
-      "observed_count": 822,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "403 Client Error: Forbidden for url: https://www.pokemons.dk/wp-json/wc/store/v1/products?search=booster&per_page=100&page=1&orderby=id&order=desc"
     },
     "pocketmonster": {
       "status": "ok",
@@ -107813,8 +107811,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-23T19:04:11.129748+00:00",
-      "consecutive_failures": 9633,
+      "last_attempt": "2026-12-23T19:08:27.067120+00:00",
+      "consecutive_failures": 9634,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -107822,8 +107820,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-23T19:04:12.308906+00:00",
-      "consecutive_failures": 16208,
+      "last_attempt": "2026-12-23T19:08:27.924775+00:00",
+      "consecutive_failures": 16209,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -107846,13 +107844,13 @@
       "observed_count": 0
     },
     "kelz0r": {
-      "status": "ok",
-      "last_attempt": "2026-12-23T18:34:11.350333+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-23T19:08:32.292646+00:00",
       "last_success": "2026-12-23T18:34:11.350350+00:00",
       "last_count": 2273,
-      "observed_count": 2273,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "mistænkeligt lavt produktantal: 0 < 20"
     },
     "faraos": {
       "status": "ok",
@@ -121652,7 +121650,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1798052729,
+  "_last_full_scan_epoch": 1798052937,
   "proshop_detail_checks": {
     "3417744": 1798047695.5196323,
     "3447592": 1798052187.8725376,
@@ -121664,7 +121662,7 @@
     "3530352": 1795955764.7855225,
     "3530353": 1797988651.3840418,
     "3421827": 1794599166.5642803,
-    "3447590": 1798044672.6459415,
+    "3447590": 1798052820.9942024,
     "3478501": 1796212901.231989,
     "3530350": 1798044672.6459415,
     "3519993": 1798047695.5196323,
@@ -121678,7 +121676,7 @@
     "3502025": 1797856594.7116933,
     "3546679": 1797892273.852779,
     "3546698": 1798051265.3260264,
-    "3546728": 1798044374.5202954,
+    "3546728": 1798052820.9942024,
     "3546717": 1797965774.6664138,
     "3546719": 1797966141.0419497,
     "3546720": 1797966141.0419497,
