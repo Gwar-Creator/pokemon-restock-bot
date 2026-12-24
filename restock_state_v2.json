@@ -422,18 +422,18 @@
       "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Lucario-ex-League-Battle-Deck/3447590",
       "fetch_via": "jina_reader"
     },
-    "3502018": {
-      "name": "Pokemon Tech Sticker Collection 30th Celebration assorted",
-      "price": null,
-      "stock": "BESTILLINGSVARE",
-      "url": "https://www.proshop.dk/Pokemon/Pokemon-Tech-Sticker-Collection-30th-Celebration-assorted/3502018",
-      "fetch_via": "jina_reader"
-    },
     "3519993": {
       "name": "Pokemon TCG Figure Collection 30th Celebration assorted",
       "price": null,
       "stock": "BESTILLINGSVARE",
       "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Figure-Collection-30th-Celebration-assorted/3519993",
+      "fetch_via": "jina_reader"
+    },
+    "3502018": {
+      "name": "Pokemon Tech Sticker Collection 30th Celebration assorted",
+      "price": null,
+      "stock": "BESTILLINGSVARE",
+      "url": "https://www.proshop.dk/Pokemon/Pokemon-Tech-Sticker-Collection-30th-Celebration-assorted/3502018",
       "fetch_via": "jina_reader"
     },
     "3530350": {
@@ -70944,14 +70944,6 @@
         "preorder": false,
         "url": "https://www.hyggeonkel.dk/produkt/lorcana-archazias-island-single-player-deck-amethyst-steel"
       },
-      "1a4ecc7767041a1bea2d": {
-        "name": "Disney Lorcana: Azurite Sea (Set 6) - Booster Pack",
-        "game": "LORCANA",
-        "price": 54.95,
-        "in_stock": false,
-        "preorder": false,
-        "url": "https://www.hyggeonkel.dk/produkt/lorcana-azurite-sea-booster-pack"
-      },
       "dca60fc8fe10b112ea70": {
         "name": "Disney Lorcana: Azurite Sea (Set 6) - Emerald & Sapphire - Starter Deck",
         "game": "LORCANA",
@@ -70959,6 +70951,14 @@
         "in_stock": false,
         "preorder": false,
         "url": "https://www.hyggeonkel.dk/produkt/lorcana-azurite-sea-single-player-deck-emerald-sapphire"
+      },
+      "1a4ecc7767041a1bea2d": {
+        "name": "Disney Lorcana: Azurite Sea (Set 6) - Booster Pack",
+        "game": "LORCANA",
+        "price": 54.95,
+        "in_stock": false,
+        "preorder": false,
+        "url": "https://www.hyggeonkel.dk/produkt/lorcana-azurite-sea-booster-pack"
       },
       "2b48c63681cb42bfb44d": {
         "name": "Disney Lorcana: Azurite Sea (Set 6) - Booster Display",
@@ -91819,7 +91819,7 @@
         "last_seen": "2026-12-22T02:03:41.010806+01:00"
       }
     },
-    "updated_at": "2026-12-25T00:23:13.527710+01:00"
+    "updated_at": "2026-12-25T00:28:43.685715+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -107419,20 +107419,20 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-24T23:21:25.288975+00:00",
+      "last_attempt": "2026-12-24T23:26:19.145645+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 8286,
+      "consecutive_failures": 8287,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "failed",
-      "last_attempt": "2026-12-24T23:21:29.838879+00:00",
-      "consecutive_failures": 1,
-      "last_error": "Proshop utilgængelig (Jina Reader: Jina Reader returned too little raw Proshop data (0 product links); pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
-      "observed_count": null,
-      "last_success": "2026-12-24T23:16:17.799864+00:00",
+      "status": "ok",
+      "last_attempt": "2026-12-24T23:26:29.216724+00:00",
+      "consecutive_failures": 0,
+      "last_error": "",
+      "observed_count": 15,
+      "last_success": "2026-12-24T23:26:29.216738+00:00",
       "last_count": 15,
       "transport_status": "available",
       "coverage_status": "unverified",
@@ -107528,29 +107528,29 @@
     },
     "nostalgic": {
       "status": "failed",
-      "last_attempt": "2026-12-24T23:22:03.670246+00:00",
+      "last_attempt": "2026-12-24T23:27:00.253208+00:00",
       "last_success": "2026-12-24T22:17:05.611186+00:00",
       "last_count": 45,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://nostalgiccollectibles.dk/wp-json/wc/store/v1/products?category=15&per_page=100&page=1&orderby=id&order=desc"
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-24T23:22:37.305145+00:00",
+      "last_attempt": "2026-12-24T23:27:39.138584+00:00",
       "last_success": "2026-12-24T22:53:04.826035+00:00",
       "last_count": 231,
       "observed_count": null,
-      "consecutive_failures": 4,
+      "consecutive_failures": 5,
       "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
     },
     "pokecards": {
       "status": "failed",
-      "last_attempt": "2026-12-24T23:22:38.112867+00:00",
+      "last_attempt": "2026-12-24T23:27:39.928465+00:00",
       "last_success": "2026-12-24T22:17:31.089617+00:00",
       "last_count": 1001,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://pokecards.dk/wp-json/wc/store/v1/products?category=16&per_page=100&page=1&orderby=id&order=desc"
     },
     "epicpanda": {
@@ -107573,11 +107573,11 @@
     },
     "nextlevel": {
       "status": "failed",
-      "last_attempt": "2026-12-24T23:23:12.710101+00:00",
+      "last_attempt": "2026-12-24T23:28:42.873570+00:00",
       "last_success": "2026-12-24T22:19:05.196976+00:00",
       "last_count": 27,
       "observed_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "mistænkeligt lavt produktantal: 0 < 5"
     },
     "symbizon": {
@@ -107645,11 +107645,11 @@
     },
     "pokemonsdk": {
       "status": "failed",
-      "last_attempt": "2026-12-24T23:22:39.365529+00:00",
+      "last_attempt": "2026-12-24T23:27:41.132495+00:00",
       "last_success": "2026-12-24T22:17:39.289545+00:00",
       "last_count": 822,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://www.pokemons.dk/wp-json/wc/store/v1/products?search=booster&per_page=100&page=1&orderby=id&order=desc"
     },
     "pocketmonster": {
@@ -107733,8 +107733,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-24T23:22:49.330277+00:00",
-      "consecutive_failures": 9973,
+      "last_attempt": "2026-12-24T23:27:51.112829+00:00",
+      "consecutive_failures": 9974,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -107742,8 +107742,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-24T23:22:51.462133+00:00",
-      "consecutive_failures": 16548,
+      "last_attempt": "2026-12-24T23:27:52.046840+00:00",
+      "consecutive_failures": 16549,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -107767,12 +107767,12 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2026-12-24T23:22:55.835313+00:00",
+      "last_attempt": "2026-12-24T23:28:26.040253+00:00",
       "last_success": "2026-12-24T22:18:47.541488+00:00",
       "last_count": 2273,
-      "observed_count": 0,
-      "consecutive_failures": 1,
-      "last_error": "mistænkeligt lavt produktantal: 0 < 20"
+      "observed_count": null,
+      "consecutive_failures": 2,
+      "last_error": "HTTPSConnectionPool(host='www.kelz0r.dk', port=443): Max retries exceeded with url: /magic/pokemon-boosters-c-187_191.html?currency=DKK (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kelz0r.dk', port=443) at 0x7f432162efd0>, 'Connection to www.kelz0r.dk timed out. (connect timeout=30)'))"
     },
     "faraos": {
       "status": "ok",
@@ -121572,11 +121572,11 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1798154593,
+  "_last_full_scan_epoch": 1798154923,
   "proshop_detail_checks": {
     "3417744": 1798154168.8967383,
     "3447592": 1798150292.1996439,
-    "3478496": 1798141868.4156048,
+    "3478496": 1798154780.628697,
     "3478497": 1798143366.4609244,
     "3478498": 1798149979.8889177,
     "3519999": 1798143366.4609244,
@@ -121586,7 +121586,7 @@
     "3421827": 1794599166.5642803,
     "3447590": 1798153626.0515456,
     "3478501": 1796212901.231989,
-    "3530350": 1798141868.4156048,
+    "3530350": 1798154780.628697,
     "3519993": 1798142483.1702757,
     "3519997": 1795119075.9466813,
     "3519996": 1795781770.3146296,
