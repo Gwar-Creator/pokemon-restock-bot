@@ -221,18 +221,25 @@
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Figure-Collection-30th-Celebration-assorted/3519993",
         "fetch_via": "jina_reader"
       },
-      "3502023": {
-        "name": "Pokemon TCG Sylveon/Greninja ex Box 30th Celebration - assorted",
-        "price": null,
+      "3478496": {
+        "name": "Pokemon TCG Mega Greninja ex Premium Collection",
+        "price": 499.0,
         "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-SylveonGreninja-ex-Box-30th-Celebration-assorted/3502023",
-        "fetch_via": "preserved_previous_scan"
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Greninja-ex-Premium-Collection/3478496",
+        "fetch_via": "jina_verified_detail"
       },
       "3417744": {
         "name": "Pokemon TCG Mega Charizard X ex Ultra-Premium Collection",
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Charizard-X-ex-Ultra-Premium-Collection/3417744",
+        "fetch_via": "preserved_previous_scan"
+      },
+      "3502023": {
+        "name": "Pokemon TCG Sylveon/Greninja ex Box 30th Celebration - assorted",
+        "price": null,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-SylveonGreninja-ex-Box-30th-Celebration-assorted/3502023",
         "fetch_via": "preserved_previous_scan"
       },
       "3530352": {
@@ -296,13 +303,6 @@
         "price": 5000.0,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Binder-Collection-30th-Celebration/3502019",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3478496": {
-        "name": "Pokemon TCG Mega Greninja ex Premium Collection",
-        "price": 499.0,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Greninja-ex-Premium-Collection/3478496",
         "fetch_via": "preserved_previous_scan"
       },
       "3502025": {
@@ -1066,11 +1066,11 @@
     },
     "proshop": {
       "backoff_level": 1,
-      "next_allowed_at": 1798121431.7305033,
+      "next_allowed_at": 1798121746.6959896,
       "generic_failures": 2,
       "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
-      "last_failure_at": "2026-12-24T14:08:31.730469+00:00",
-      "last_success_at": "2026-12-24T14:06:39.415751+00:00"
+      "last_failure_at": "2026-12-24T14:13:46.695958+00:00",
+      "last_success_at": "2026-12-24T14:12:03.127095+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1097,23 +1097,23 @@
       "last_success_at": "2026-12-24T12:39:24.670575+00:00"
     },
     "boozt": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-24T11:12:04.851552+00:00",
-      "last_success_at": "2026-12-24T11:15:06.947218+00:00"
+      "backoff_level": 1,
+      "next_allowed_at": 1798121806.6078687,
+      "generic_failures": 1,
+      "last_error": "BOOZT fejlede: Reader: 503 Server Error: Service Unavailable for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "last_failure_at": "2026-12-24T14:14:46.607845+00:00",
+      "last_success_at": "2026-12-24T14:14:05.241492+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798121411.0738986,
+      "next_allowed_at": 1798121728.1718526,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-24T14:06:11.073858+00:00"
+      "last_success_at": "2026-12-24T14:11:28.171816+00:00"
     }
   },
-  "updated_at": "2026-12-24T14:09:34.480569+00:00",
+  "updated_at": "2026-12-24T14:14:46.609098+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1142,7 +1142,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-24T14:06:09.078351+00:00"
+          "last_checked": "2026-12-24T14:11:26.630880+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1152,7 +1152,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798121167.907442,
+      "last_discovery_epoch": 1798121485.5541596,
       "last_full_discovery_epoch": 1798120879.0612786,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1225,29 +1225,29 @@
     "proshop:3502018": 1797945588.9197109
   },
   "proshop_detail_checks": {
-    "3417744": 1798120060.9947085,
+    "3417744": 1798121462.2625713,
     "3447592": 1798120405.7061274,
-    "3478496": 1798120099.7584913,
-    "3478497": 1798120099.7584913,
+    "3478496": 1798121517.3897362,
+    "3478497": 1798121517.3897362,
     "3478498": 1798120593.7578619,
     "3519999": 1798120593.7578619,
     "3530350": 1798120961.445366,
     "3530351": 1798121192.5303254,
     "3530352": 1798121302.6205235,
     "3530353": 1798120906.9437778,
-    "3421827": 1798120155.0143268,
+    "3421827": 1798121563.1592832,
     "3447590": 1798120757.130343,
     "3478501": 1798121139.0427752,
-    "3502023": 1798120296.2238429,
+    "3502023": 1798121618.2098129,
     "3519996": 1798120405.7061274,
     "3530348": 1798120961.445366,
     "3530349": 1798121139.0427752,
     "3519993": 1798120538.2941043,
     "3519997": 1798120849.726148,
     "3519992": 1798120538.2941043,
-    "3502019": 1798120155.0143268,
+    "3502019": 1798121563.1592832,
     "3502022": 1798121250.4834924,
-    "3502025": 1798120060.9947085,
+    "3502025": 1798121462.2625713,
     "3546679": 1798121250.4834924,
     "3546698": 1798121302.6205235,
     "3546717": 1798120368.835384,
@@ -1256,11 +1256,11 @@
     "3546721": 1798120368.835384,
     "3546722": 1798120463.6460896,
     "3546725": 1798120906.9437778,
-    "3546726": 1798120296.2238429,
+    "3546726": 1798121618.2098129,
     "3546728": 1798120757.130343,
     "3502018": 1798121192.5303254
   },
-  "proshop_broad_attempt_at": 1798121137.5980206,
+  "proshop_broad_attempt_at": 1798121458.1365206,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1285,10 +1285,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-24T14:08:22.620426+00:00",
+    "checked_at": "2026-12-24T14:13:38.209713+00:00",
     "details_or_listings_count": 0
   },
-  "proshop_last_usable_count": 15,
-  "proshop_last_usable_at": "2026-12-24T14:06:39.415783+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_last_usable_count": 16,
+  "proshop_last_usable_at": "2026-12-24T14:12:03.127126+00:00",
+  "proshop_broad_next_index": 1
 }
