@@ -123,12 +123,19 @@
       }
     },
     "proshop": {
+      "3546719": {
+        "name": "Pokémon - JPN Abyss Eye Booster Box (M5)",
+        "price": 763.0,
+        "stock": "PÅ LAGER",
+        "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Abyss-Eye-Booster-Box-M5/3546719",
+        "fetch_via": "jina_verified_detail"
+      },
       "3546726": {
         "name": "Pokémon - JPN Mega Symphonia Booster Box (M1S)",
         "price": 724.0,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Mega-Symphonia-Booster-Box-M1S/3546726",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3417744": {
         "name": "Pokemon TCG Mega Charizard X ex Ultra-Premium Collection",
@@ -177,13 +184,6 @@
         "price": 742.0,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Mega-Brave-Booster-Box-M1L/3546728",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3546719": {
-        "name": "Pokmon JPN Abyss Eye Booster Box M5",
-        "price": 763.0,
-        "stock": "PÅ LAGER",
-        "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Abyss-Eye-Booster-Box-M5/3546719",
         "fetch_via": "preserved_previous_scan"
       },
       "3502022": {
@@ -1058,19 +1058,19 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798153698.5111825,
-      "generic_failures": 2677,
+      "next_allowed_at": 1798154646.713063,
+      "generic_failures": 2678,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-24T22:53:18.511122+00:00",
+      "last_failure_at": "2026-12-24T23:09:06.713041+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 3,
-      "next_allowed_at": 1798153550.6616254,
-      "generic_failures": 3,
-      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "backoff_level": 2,
+      "next_allowed_at": 1798153897.6273565,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-24T22:50:50.661581+00:00",
-      "last_success_at": "2026-12-24T22:41:00.809224+00:00"
+      "last_success_at": "2026-12-24T23:06:37.627339+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1106,14 +1106,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798153514.3147528,
+      "next_allowed_at": 1798153787.8680515,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-24T23:01:14.314719+00:00"
+      "last_success_at": "2026-12-24T23:05:47.868021+00:00"
     }
   },
-  "updated_at": "2026-12-24T23:04:48.919584+00:00",
+  "updated_at": "2026-12-24T23:09:23.425414+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1142,7 +1142,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-24T23:01:11.750600+00:00"
+          "last_checked": "2026-12-24T23:05:46.116573+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1152,7 +1152,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798153270.8123627,
+      "last_discovery_epoch": 1798153544.878518,
       "last_full_discovery_epoch": 1798142753.4882348,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1242,7 +1242,7 @@
     "3519996": 1798152203.7849097,
     "3530348": 1798149505.7045405,
     "3530349": 1798149841.0228121,
-    "3519993": 1798149173.7681885,
+    "3519993": 1798153590.5189261,
     "3519997": 1798152641.9566705,
     "3519992": 1798152641.9566705,
     "3502019": 1798151660.0497627,
@@ -1251,7 +1251,7 @@
     "3546679": 1798151495.22421,
     "3546698": 1798151445.0571535,
     "3546717": 1798152203.7849097,
-    "3546719": 1798149222.3600502,
+    "3546719": 1798153590.5189261,
     "3546720": 1798149505.7045405,
     "3546721": 1798149222.3600502,
     "3546722": 1798149337.0172923,
@@ -1260,7 +1260,7 @@
     "3546728": 1798149275.4652457,
     "3502018": 1798151140.0789893
   },
-  "proshop_broad_attempt_at": 1798152637.6394622,
+  "proshop_broad_attempt_at": 1798153586.1573238,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1285,10 +1285,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-24T22:50:41.956397+00:00",
-    "details_or_listings_count": 0
+    "checked_at": "2026-12-24T23:06:30.518662+00:00",
+    "details_or_listings_count": 1
   },
   "proshop_last_usable_count": 1,
-  "proshop_last_usable_at": "2026-12-24T22:41:00.809255+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_last_usable_at": "2026-12-24T23:06:37.627376+00:00",
+  "proshop_broad_next_index": 0
 }
