@@ -131,11 +131,11 @@
         "fetch_via": "jina_reader"
       },
       "3546720": {
-        "name": "Pokmon JPN 30th Celebration Booster Box M6a",
+        "name": "Pokémon - JPN 30th Celebration Booster Box (M6a)",
         "price": 1612.0,
-        "stock": "PÅ LAGER",
+        "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-30th-Celebration-Booster-Box-M6a/3546720",
-        "fetch_via": "jina_reader"
+        "fetch_via": "jina_verified_detail"
       },
       "3546721": {
         "name": "Pokmon JPN 151 Booster Box sv2a",
@@ -221,6 +221,20 @@
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Figure-Collection-30th-Celebration-assorted/3519993",
         "fetch_via": "jina_reader"
       },
+      "3421827": {
+        "name": "Pokemon TCG 2024 World Championships Deck",
+        "price": 329.0,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2024-World-Championships-Deck/3421827",
+        "fetch_via": "preserved_previous_scan"
+      },
+      "3502023": {
+        "name": "Pokemon TCG Sylveon/Greninja ex Box 30th Celebration - assorted",
+        "price": null,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-SylveonGreninja-ex-Box-30th-Celebration-assorted/3502023",
+        "fetch_via": "preserved_previous_scan"
+      },
       "3546726": {
         "name": "Pokémon - JPN Mega Symphonia Booster Box (M1S)",
         "price": 724.0,
@@ -275,20 +289,6 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Ultra-Premium-Collection-30th-Celebration-assorted/3519996",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3421827": {
-        "name": "Pokemon TCG 2024 World Championships Deck",
-        "price": 329.0,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2024-World-Championships-Deck/3421827",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3502023": {
-        "name": "Pokemon TCG Sylveon/Greninja ex Box 30th Celebration - assorted",
-        "price": null,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-SylveonGreninja-ex-Box-30th-Celebration-assorted/3502023",
         "fetch_via": "preserved_previous_scan"
       },
       "3478497": {
@@ -1058,10 +1058,10 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798115541.9339163,
-      "generic_failures": 2636,
+      "next_allowed_at": 1798116448.8575675,
+      "generic_failures": 2637,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-24T12:17:21.933889+00:00",
+      "last_failure_at": "2026-12-24T12:32:28.857546+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
@@ -1073,28 +1073,28 @@
       "last_success_at": "2026-12-24T12:19:20.204484+00:00"
     },
     "br": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798115652.6554327,
-      "generic_failures": 3,
-      "last_error": "404 Client Error: Not Found for url: https://www.br.dk/",
+      "backoff_level": 1,
+      "next_allowed_at": 1798115791.3901951,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-24T12:29:12.655417+00:00",
-      "last_success_at": "2026-12-24T09:14:34.243573+00:00"
+      "last_success_at": "2026-12-24T12:34:31.390178+00:00"
     },
     "bilka": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798115652.6796246,
-      "generic_failures": 3,
-      "last_error": "404 Client Error: Not Found for url: https://www.bilka.dk/",
+      "backoff_level": 1,
+      "next_allowed_at": 1798115794.892806,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-24T12:29:12.679605+00:00",
-      "last_success_at": "2026-12-24T09:14:36.815114+00:00"
+      "last_success_at": "2026-12-24T12:34:34.892790+00:00"
     },
     "foetex": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798115652.7030184,
-      "generic_failures": 3,
-      "last_error": "404 Client Error: Not Found for url: https://www.foetex.dk/",
+      "backoff_level": 1,
+      "next_allowed_at": 1798115801.3989902,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-24T12:29:12.703002+00:00",
-      "last_success_at": "2026-12-24T09:14:41.700882+00:00"
+      "last_success_at": "2026-12-24T12:34:41.398974+00:00"
     },
     "boozt": {
       "backoff_level": 0,
@@ -1106,14 +1106,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798115380.3567011,
+      "next_allowed_at": 1798115691.3704658,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-24T12:25:40.356666+00:00"
+      "last_success_at": "2026-12-24T12:30:51.370441+00:00"
     }
   },
-  "updated_at": "2026-12-24T12:29:16.766535+00:00",
+  "updated_at": "2026-12-24T12:34:45.422099+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1142,7 +1142,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-24T12:25:38.186087+00:00"
+          "last_checked": "2026-12-24T12:30:49.845930+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1152,7 +1152,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798115137.4436526,
+      "last_discovery_epoch": 1798115448.6105633,
       "last_full_discovery_epoch": 1798098982.8189137,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1226,25 +1226,25 @@
   },
   "proshop_detail_checks": {
     "3417744": 1798115130.4897923,
-    "3447592": 1798114644.1720827,
+    "3447592": 1798115551.0555391,
     "3478496": 1798115130.4897923,
     "3478497": 1798115185.4484804,
-    "3478498": 1798114753.3326452,
-    "3519999": 1798114703.353046,
+    "3478498": 1798115662.3746529,
+    "3519999": 1798115605.2213705,
     "3530350": 1798114753.3326452,
     "3530351": 1798115008.9044788,
     "3530352": 1798115059.58992,
     "3530353": 1798109902.773005,
-    "3421827": 1798114534.6346636,
+    "3421827": 1798115440.6421123,
     "3447590": 1798115296.2895038,
     "3478501": 1798114839.6859345,
-    "3502023": 1798114534.6346636,
-    "3519996": 1798114588.6773095,
+    "3502023": 1798115440.6421123,
+    "3519996": 1798115495.7323384,
     "3530348": 1798114895.9918392,
     "3530349": 1798114949.6901658,
-    "3519993": 1798114644.1720827,
+    "3519993": 1798115551.0555391,
     "3519997": 1798114839.6859345,
-    "3519992": 1798114588.6773095,
+    "3519992": 1798115495.7323384,
     "3502019": 1798115185.4484804,
     "3502022": 1798114949.6901658,
     "3502025": 1798115059.58992,
@@ -1252,15 +1252,15 @@
     "3546698": 1798115008.9044788,
     "3546717": 1798109960.4589443,
     "3546719": 1798112067.138215,
-    "3546720": 1798109960.4589443,
+    "3546720": 1798115662.3746529,
     "3546721": 1798110657.8753576,
     "3546722": 1798110657.8753576,
     "3546725": 1798112067.138215,
     "3546726": 1798115296.2895038,
-    "3546728": 1798114703.353046,
+    "3546728": 1798115605.2213705,
     "3502018": 1798114895.9918392
   },
-  "proshop_broad_attempt_at": 1798115350.3734822,
+  "proshop_broad_attempt_at": 1798115660.3658843,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1285,10 +1285,10 @@
     "transport_status": "available",
     "primary_count": 15,
     "broad_count": 1,
-    "checked_at": "2026-12-24T12:29:12.630536+00:00",
+    "checked_at": "2026-12-24T12:34:22.374534+00:00",
     "details_or_listings_count": 15
   },
   "proshop_last_usable_count": 15,
-  "proshop_last_usable_at": "2026-12-24T12:29:12.632002+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_at": "2026-12-24T12:34:26.819067+00:00",
+  "proshop_broad_next_index": 2
 }
