@@ -1065,11 +1065,11 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798223150.4496121,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-25T18:04:40.665752+00:00",
+      "backoff_level": 3,
+      "next_allowed_at": 1798224157.4050653,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-25T18:27:37.405038+00:00",
       "last_success_at": "2026-12-25T18:20:50.449552+00:00"
     },
     "br": {
@@ -1106,14 +1106,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798223108.084005,
+      "next_allowed_at": 1798223397.6957881,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-25T18:21:08.083968+00:00"
+      "last_success_at": "2026-12-25T18:25:57.695754+00:00"
     }
   },
-  "updated_at": "2026-12-25T18:24:31.303121+00:00",
+  "updated_at": "2026-12-25T18:29:33.058853+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1142,7 +1142,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-25T18:21:05.910157+00:00"
+          "last_checked": "2026-12-25T18:25:56.039471+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1152,7 +1152,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798222865.1561055,
+      "last_discovery_epoch": 1798223155.2474282,
       "last_full_discovery_epoch": 1798208153.269658,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1225,7 +1225,7 @@
     "proshop:3502018": 1797945588.9197109
   },
   "proshop_detail_checks": {
-    "3417744": 1798207706.991226,
+    "3417744": 1798223198.4913354,
     "3447592": 1798216701.3197708,
     "3478496": 1798209645.9662495,
     "3478497": 1798211556.1865387,
@@ -1235,9 +1235,9 @@
     "3530351": 1798219111.0390255,
     "3530352": 1798222844.419416,
     "3530353": 1798211556.1865387,
-    "3421827": 1798208665.7005963,
+    "3421827": 1798223248.8696244,
     "3447590": 1798203383.4167182,
-    "3478501": 1798207706.991226,
+    "3478501": 1798223248.8696244,
     "3502023": 1798214459.5562634,
     "3519996": 1798215398.0022497,
     "3530348": 1798217196.3572667,
@@ -1252,7 +1252,7 @@
     "3546698": 1798214459.5562634,
     "3546717": 1798216373.5293922,
     "3546719": 1798216701.3197708,
-    "3546720": 1798205794.809931,
+    "3546720": 1798223198.4913354,
     "3546721": 1798209645.9662495,
     "3546722": 1798210590.712669,
     "3546725": 1798213461.4621482,
@@ -1260,7 +1260,7 @@
     "3546728": 1798222844.419416,
     "3502018": 1798208665.7005963
   },
-  "proshop_broad_attempt_at": 1798222837.5981646,
+  "proshop_broad_attempt_at": 1798223194.091902,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1285,10 +1285,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-25T18:20:44.419003+00:00",
-    "details_or_listings_count": 1
+    "checked_at": "2026-12-25T18:27:28.869531+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 1,
   "proshop_last_usable_at": "2026-12-25T18:20:50.449635+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_broad_next_index": 1
 }
