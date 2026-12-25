@@ -1065,11 +1065,11 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798159545.606821,
-      "generic_failures": 1,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
-      "last_failure_at": "2026-12-25T00:40:45.606812+00:00",
+      "backoff_level": 3,
+      "next_allowed_at": 1798160506.763165,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-25T00:46:46.763129+00:00",
       "last_success_at": "2026-12-25T00:38:28.694943+00:00"
     },
     "br": {
@@ -1097,23 +1097,23 @@
       "last_success_at": "2026-12-24T12:39:24.670575+00:00"
     },
     "boozt": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798159729.533073,
-      "generic_failures": 2,
-      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "backoff_level": 1,
+      "next_allowed_at": 1798159889.7337084,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-25T00:43:49.533054+00:00",
-      "last_success_at": "2026-12-24T14:19:31.139223+00:00"
+      "last_success_at": "2026-12-25T00:49:29.733692+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798159613.5971842,
+      "next_allowed_at": 1798159861.0287805,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-25T00:42:53.597122+00:00"
+      "last_success_at": "2026-12-25T00:47:01.028737+00:00"
     }
   },
-  "updated_at": "2026-12-25T00:44:41.354596+00:00",
+  "updated_at": "2026-12-25T00:49:29.733765+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1142,7 +1142,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-25T00:42:51.992929+00:00"
+          "last_checked": "2026-12-25T00:46:59.222233+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1152,7 +1152,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798159370.869409,
+      "last_discovery_epoch": 1798159618.4809458,
       "last_full_discovery_epoch": 1798142753.4882348,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1238,7 +1238,7 @@
     "3421827": 1798158752.518676,
     "3447590": 1798157957.8016567,
     "3478501": 1798158262.4380934,
-    "3502023": 1798155865.0793269,
+    "3502023": 1798159598.0363953,
     "3519996": 1798155933.4867322,
     "3530348": 1798157550.4287796,
     "3530349": 1798157550.4287796,
@@ -1256,11 +1256,11 @@
     "3546721": 1798157911.4124808,
     "3546722": 1798158146.937813,
     "3546725": 1798158146.937813,
-    "3546726": 1798155865.0793269,
+    "3546726": 1798159598.0363953,
     "3546728": 1798156595.6384065,
     "3502018": 1798158262.4380934
   },
-  "proshop_broad_attempt_at": 1798159094.1679962,
+  "proshop_broad_attempt_at": 1798159593.550786,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1285,9 +1285,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-25T00:40:45.606768+00:00"
+    "checked_at": "2026-12-25T00:46:38.036126+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 15,
   "proshop_last_usable_at": "2026-12-25T00:38:28.694982+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_broad_next_index": 0
 }
