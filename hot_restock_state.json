@@ -1066,34 +1066,34 @@
     },
     "proshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798235387.338072,
-      "generic_failures": 4,
+      "next_allowed_at": 1798236350.6078439,
+      "generic_failures": 5,
       "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
-      "last_failure_at": "2026-12-25T21:34:47.338044+00:00",
+      "last_failure_at": "2026-12-25T21:50:50.607813+00:00",
       "last_success_at": "2026-12-25T21:24:28.271711+00:00"
     },
     "br": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-25T19:01:13.829904+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798235953.3342173,
+      "generic_failures": 3,
+      "last_error": "404 Client Error: Not Found for url: https://www.br.dk/",
+      "last_failure_at": "2026-12-25T21:54:13.334196+00:00",
       "last_success_at": "2026-12-25T19:04:34.055945+00:00"
     },
     "bilka": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-25T18:49:14.124194+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798235953.359604,
+      "generic_failures": 3,
+      "last_error": "404 Client Error: Not Found for url: https://www.bilka.dk/",
+      "last_failure_at": "2026-12-25T21:54:13.359586+00:00",
       "last_success_at": "2026-12-25T18:59:34.806845+00:00"
     },
     "foetex": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-25T18:49:14.149183+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798235953.3819695,
+      "generic_failures": 3,
+      "last_error": "404 Client Error: Not Found for url: https://www.foetex.dk/",
+      "last_failure_at": "2026-12-25T21:54:13.381953+00:00",
       "last_success_at": "2026-12-25T18:59:39.917227+00:00"
     },
     "boozt": {
@@ -1106,14 +1106,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798235463.0681005,
+      "next_allowed_at": 1798235731.4146361,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-25T21:47:03.068059+00:00"
+      "last_success_at": "2026-12-25T21:51:31.414598+00:00"
     }
   },
-  "updated_at": "2026-12-25T21:49:44.741872+00:00",
+  "updated_at": "2026-12-25T21:54:13.382501+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1142,7 +1142,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-25T21:47:01.305231+00:00"
+          "last_checked": "2026-12-25T21:51:29.746909+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1152,7 +1152,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798235219.8316052,
+      "last_discovery_epoch": 1798235488.9010756,
       "last_full_discovery_epoch": 1798229765.0683668,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1234,7 +1234,7 @@
     "3530350": 1798233748.158447,
     "3530351": 1798233566.6023202,
     "3530352": 1798233803.3406742,
-    "3530353": 1798228353.4666657,
+    "3530353": 1798235442.0993314,
     "3421827": 1798233935.5916462,
     "3447590": 1798229302.8089879,
     "3478501": 1798233935.5916462,
@@ -1247,7 +1247,7 @@
     "3519992": 1798233200.7510262,
     "3502019": 1798229302.8089879,
     "3502022": 1798234154.615342,
-    "3502025": 1798228353.4666657,
+    "3502025": 1798235442.0993314,
     "3546679": 1798229663.2903156,
     "3546698": 1798229743.5330558,
     "3546717": 1798229968.305456,
@@ -1260,7 +1260,7 @@
     "3546728": 1798233803.3406742,
     "3502018": 1798233990.4790857
   },
-  "proshop_broad_attempt_at": 1798234468.6470754,
+  "proshop_broad_attempt_at": 1798235437.712599,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1285,10 +1285,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-25T21:34:31.280190+00:00",
+    "checked_at": "2026-12-25T21:50:42.099096+00:00",
     "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 1,
   "proshop_last_usable_at": "2026-12-25T21:24:28.271735+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_broad_next_index": 0
 }
