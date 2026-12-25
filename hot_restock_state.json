@@ -1058,18 +1058,18 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798159293.2002876,
-      "generic_failures": 2683,
+      "next_allowed_at": 1798160200.5504994,
+      "generic_failures": 2684,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-25T00:26:33.200264+00:00",
+      "last_failure_at": "2026-12-25T00:41:40.550475+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 1,
-      "next_allowed_at": 1798159228.6949615,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-25T00:32:41.397373+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798159545.606821,
+      "generic_failures": 1,
+      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "last_failure_at": "2026-12-25T00:40:45.606812+00:00",
       "last_success_at": "2026-12-25T00:38:28.694943+00:00"
     },
     "br": {
@@ -1097,23 +1097,23 @@
       "last_success_at": "2026-12-24T12:39:24.670575+00:00"
     },
     "boozt": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-24T14:14:46.607845+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798159729.533073,
+      "generic_failures": 2,
+      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "last_failure_at": "2026-12-25T00:43:49.533054+00:00",
       "last_success_at": "2026-12-24T14:19:31.139223+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798159370.6326625,
+      "next_allowed_at": 1798159613.5971842,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-25T00:38:50.632626+00:00"
+      "last_success_at": "2026-12-25T00:42:53.597122+00:00"
     }
   },
-  "updated_at": "2026-12-25T00:39:26.330472+00:00",
+  "updated_at": "2026-12-25T00:44:41.354596+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1142,7 +1142,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-25T00:38:49.102729+00:00"
+          "last_checked": "2026-12-25T00:42:51.992929+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1152,7 +1152,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798159128.0756395,
+      "last_discovery_epoch": 1798159370.869409,
       "last_full_discovery_epoch": 1798142753.4882348,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1280,13 +1280,12 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 15,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-25T00:38:19.046808+00:00",
-    "details_or_listings_count": 15
+    "checked_at": "2026-12-25T00:40:45.606768+00:00"
   },
   "proshop_last_usable_count": 15,
   "proshop_last_usable_at": "2026-12-25T00:38:28.694982+00:00",
