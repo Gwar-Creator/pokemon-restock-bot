@@ -123,18 +123,18 @@
       }
     },
     "proshop": {
-      "3530349": {
-        "name": "Pokemon Ex Box - Greninja 30th Celebration",
-        "price": null,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-Ex-Box-Greninja-30th-Celebration/3530349",
-        "fetch_via": "jina_verified_detail"
-      },
       "3530353": {
         "name": "Pokemon TCG Mega Evolution Delta Reign Booster box with 36 booster packs",
         "price": 1749.0,
         "stock": "PÅ LAGER",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Evolution-Delta-Reign-Booster-box-with-36-booster-packs/3530353",
+        "fetch_via": "jina_broad_reader"
+      },
+      "3530349": {
+        "name": "Pokemon Ex Box - Greninja 30th Celebration",
+        "price": null,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-Ex-Box-Greninja-30th-Celebration/3530349",
         "fetch_via": "preserved_previous_scan"
       },
       "3546720": {
@@ -1065,12 +1065,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 3,
-      "next_allowed_at": 1798202739.7288353,
-      "generic_failures": 1,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "backoff_level": 2,
+      "next_allowed_at": 1798203104.26576,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-25T12:30:39.728827+00:00",
-      "last_success_at": "2026-12-25T12:24:23.246466+00:00"
+      "last_success_at": "2026-12-25T12:46:44.265745+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1106,14 +1106,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798202687.69671,
+      "next_allowed_at": 1798203001.9309342,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-25T12:40:47.696675+00:00"
+      "last_success_at": "2026-12-25T12:46:01.930902+00:00"
     }
   },
-  "updated_at": "2026-12-25T12:44:26.550459+00:00",
+  "updated_at": "2026-12-25T12:49:34.583387+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1142,7 +1142,7 @@
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html",
             "https://www.magasin.dk/poke-mini-tins-30th/BTON51-0008.html"
           ],
-          "last_checked": "2026-12-25T12:40:46.060758+00:00"
+          "last_checked": "2026-12-25T12:45:59.832819+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1152,7 +1152,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798202445.3322318,
+      "last_discovery_epoch": 1798202758.690742,
       "last_full_discovery_epoch": 1798186266.5428565,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1230,9 +1230,9 @@
     "3478496": 1798194755.7375314,
     "3478497": 1798194931.3835244,
     "3478498": 1798198597.0034337,
-    "3519999": 1798194439.851476,
+    "3519999": 1798202797.7875135,
     "3530350": 1798194549.5772657,
-    "3530351": 1798194512.836117,
+    "3530351": 1798202797.7875135,
     "3530352": 1798194645.579658,
     "3530353": 1798194868.4855015,
     "3421827": 1798194755.7375314,
@@ -1260,7 +1260,7 @@
     "3546728": 1798194512.836117,
     "3502018": 1798194700.0856338
   },
-  "proshop_broad_attempt_at": 1798201455.890389,
+  "proshop_broad_attempt_at": 1798202796.2306995,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1284,10 +1284,11 @@
     "coverage_status": "unverified",
     "transport_status": "unavailable",
     "primary_count": 0,
-    "broad_count": 0,
-    "checked_at": "2026-12-25T12:30:39.728793+00:00"
+    "broad_count": 1,
+    "checked_at": "2026-12-25T12:46:37.787279+00:00",
+    "details_or_listings_count": 1
   },
   "proshop_last_usable_count": 1,
-  "proshop_last_usable_at": "2026-12-25T12:24:23.246489+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_last_usable_at": "2026-12-25T12:46:44.265780+00:00",
+  "proshop_broad_next_index": 1
 }
