@@ -12,14 +12,14 @@ from vintage_marketplace_live import (
 NOW = datetime(2026, 10, 29, 7, tzinfo=timezone.utc)
 
 
-def item(i, title="Pokemon Gym Heroes lot 11 st"):
+def item(i, title="Pokemon Gym Heroes reverse lot 11 st"):
     return {"id": i, "shortDescription": title,
             "itemUrl": f"http://www.tradera.com/item/1001342/{i}/old-lot"}
 
 
 def details(i, price=123):
     return {
-        "id": i, "shortDescription": "Pokemon Gym Heroes lot 11 st",
+        "id": i, "shortDescription": "Pokemon Gym Heroes reverse lot 11 st",
         "status": {"ended": False},
         "endDate": (NOW + timedelta(days=1)).isoformat(),
         "numberOfImages": 4,
@@ -74,7 +74,7 @@ class LightLiveTests(unittest.TestCase):
         self.assertEqual(repeated, [])
 
     def test_prevents_invalid_images_expired_and_unpriced(self):
-        candidate = {"id": "100", "title": "Pokemon Gym Heroes lot 11 st",
+        candidate = {"id": "100", "title": "Pokemon Gym Heroes reverse lot 11 st",
                      "url": "https://www.tradera.com/item/1001342/100",
                      "tier": "VINTAGE_LOT", "verification": "UNVERIFIED"}
         self.assertIsNotNone(enrich(candidate, details(100), NOW))
@@ -99,7 +99,7 @@ class LightLiveTests(unittest.TestCase):
         self.assertEqual(image_url("https://img.tradera.net.evil.invalid/a"), "")
 
     def test_discord_requires_verified_destination_and_existing_reservation(self):
-        candidate = {"id": "100", "title": "Pokemon Gym Heroes lot 11 st",
+        candidate = {"id": "100", "title": "Pokemon Gym Heroes reverse lot 11 st",
                      "url": "https://www.tradera.com/item/1001342/100",
                      "tier": "VINTAGE_LOT", "verification": "UNVERIFIED"}
         selected = enrich(candidate, details(100), NOW)
@@ -140,7 +140,7 @@ class LightLiveTests(unittest.TestCase):
 
     def test_payload_rejects_unapproved_statuses(self):
         candidate = enrich(
-            {"id": "100", "title": "Pokemon Gym Heroes lot 11 st",
+            {"id": "100", "title": "Pokemon Gym Heroes reverse lot 11 st",
              "url": "https://www.tradera.com/item/1001342/100",
              "tier": "VINTAGE_LOT", "verification": "UNVERIFIED"},
             details(100), NOW)
@@ -158,7 +158,7 @@ if __name__ == "__main__":
 
 class V4CompatibilityTests(unittest.TestCase):
     def test_v4_price_fields_work_without_specified_flags(self):
-        candidate = {"id": "100", "title": "Pokemon Gym Heroes lot 11 st",
+        candidate = {"id": "100", "title": "Pokemon Gym Heroes reverse lot 11 st",
                      "url": "https://www.tradera.com/item/1001342/100",
                      "tier": "VINTAGE_LOT", "verification": "UNVERIFIED"}
         d = details(100, 77)
