@@ -78,11 +78,9 @@ class VintageShortlistTests(unittest.TestCase):
     def test_completion_set_lots_still_pass_broadly(self):
         examples = (
             ("Pokemon Base Set samling 20 kort", "VINTAGE_LOT"),
+            ("Pokemon Base Set 2 samling", "VINTAGE_LOT"),
             ("Pokemon Jungle lot 15 kort", "VINTAGE_LOT"),
             ("Pokemon Fossil samling commons uncommons", "VINTAGE_LOT"),
-            ("Pokemon EX Ruby & Sapphire samling", "VINTAGE_LOT"),
-            ("Pokemon EX Sandstorm lot", "VINTAGE_LOT"),
-            ("Pokemon EX Dragon lot", "VINTAGE_LOT"),
         )
         for idx, (title, tier) in enumerate(examples, 700):
             with self.subTest(title=title):
@@ -90,7 +88,8 @@ class VintageShortlistTests(unittest.TestCase):
 
     def test_non_completion_vintage_lot_needs_quality_signal(self):
         for title in ("Pokemon Neo Revelation samling", "Pokemon Gym Heroes lot 11 st",
-                      "Pokemon e-card Expedition Aquapolis samling", "Pokemon Gym Challenge samling"):
+                      "Pokemon e-card Expedition Aquapolis samling", "Pokemon Gym Challenge samling",
+                      "Pokemon EX Ruby & Sapphire samling", "Pokemon EX Sandstorm lot", "Pokemon EX Dragon lot"):
             with self.subTest(title=title):
                 self.assertIsNone(pick_title(row(720, title)))
         self.assertEqual(
