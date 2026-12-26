@@ -36,7 +36,7 @@ SPECIAL_SINGLE = ("holo", "reverse", "stamped", "gold star", "shining",
 SPECIAL_SETS = ("expedition", "aquapolis", "skyridge", "neo destiny",
                 "ex ruby", "ex sandstorm", "ex dragon", "gym heroes",
                 "gym challenge", "team rocket")
-COMPLETION_SETS = ("base set", "jungle", "fossil")
+COMPLETION_SETS = ("base set", "jungle", "fossil", "ex ruby", "ex sandstorm", "ex dragon")
 LOT_QUALITY_WORDS = (
     "holo", "reverse", "stamped", "rare", "1st edition", "first edition",
     "dark", "light", "gold star", "shining", "crystal", "delta species",
@@ -76,7 +76,7 @@ def pick_title(row):
     old = has_word(s, OLD_WORDS)
     vintage = category == "TITLE_VINTAGE"
     if lot and vintage:
-        # Base/Jungle/Fossil are completion projects, so broad lots stay relevant.
+        # The six core completion sets stay relevant even without a rarity keyword.
         if has_word(s, COMPLETION_SETS):
             tier = "VINTAGE_LOT"
         # For other vintage eras, small generic lots need an extra quality signal.

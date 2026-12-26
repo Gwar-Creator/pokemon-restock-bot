@@ -6,6 +6,14 @@ on:
   schedule:
     - cron: "50 6 * * *"
   workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/workflows/tradera_daily_digest.yml"
+      - "tradera_daily_digest.py"
+      - "vintage_finder_tradera.py"
+      - "vintage_tradera_quality.py"
+      - "vintage_marketplace*.py"
+      - "test_vintage*.py"
   push:
     branches: [main]
     paths:
@@ -23,9 +31,6 @@ jobs:
   daily-auction-digest:
     runs-on: ubuntu-latest
     timeout-minutes: 25
-    env:
-      TRADERA_APP_ID: ${{ secrets.TRADERA_APP_ID }}
-      TRADERA_APP_KEY: ${{ secrets.TRADERA_APP_KEY }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -36,11 +41,15 @@ jobs:
       - name: Offline syntax and regression checks
         run: |
           python -m py_compile tradera_daily_digest.py vintage_finder_tradera.py vintage_marketplace_live.py
-          python -m unittest -q test_vintage_finder_tradera.py test_vintage_marketplace_live.py
+          python -m unittest -q test_vintage_finder_tradera.py test_vintage_marketplace_live.py test_vintage_marketplace_shortlist.py test_vintage_marketplace_webhook_check.py
       - name: Fresh official Tradera auctions and ECB currency check
+        if: github.event_name != 'pull_request'
+        env:
+          TRADERA_APP_ID: ${{ secrets.TRADERA_APP_ID }}
+          TRADERA_APP_KEY: ${{ secrets.TRADERA_APP_KEY }}
         run: python tradera_daily_digest.py
       - name: Save dated read-only shortlist (never sends Discord)
-        if: success()
+        if: success() && github.event_name != 'pull_request'
         uses: actions/upload-artifact@v4
         with:
           name: tradera-daily-auctions

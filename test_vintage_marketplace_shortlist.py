@@ -16,8 +16,8 @@ class VintageShortlistTests(unittest.TestCase):
     def test_high_value_vintage_title_lots_are_discovery_only(self):
         examples = (
             "Pokemon kort lot vintage WotC 10 st",
-            "Pokemon Gym Heroes lot 11 st",
-            "Pokemon e-card Expedition Aquapolis samling",
+            "Pokemon Gym Heroes reverse lot 11 st",
+            "Pokemon e-card Expedition Aquapolis holo samling",
             "Pokemon barndomssamling med gamla ex series kort",
             "Stor samling med gamla Pokemonkort",
         )
@@ -54,7 +54,7 @@ class VintageShortlistTests(unittest.TestCase):
             ("Pokemon Aquapolis reverse holo", "VINTAGE_SINGLE"),
             ("Pokemon neo destiny Light Arcanine", "VINTAGE_SINGLE"),
             ("Pokemon Skyridge crystal holo", "VINTAGE_SINGLE"),
-            ("Pokemon Gym Heroes lot 11 st", "VINTAGE_LOT"),
+            ("Pokemon Gym Heroes reverse lot 11 st", "VINTAGE_LOT"),
         )
         for idx, (title, tier) in enumerate(examples, 500):
             with self.subTest(title=title):
@@ -80,13 +80,19 @@ class VintageShortlistTests(unittest.TestCase):
             ("Pokemon Base Set samling 20 kort", "VINTAGE_LOT"),
             ("Pokemon Jungle lot 15 kort", "VINTAGE_LOT"),
             ("Pokemon Fossil samling commons uncommons", "VINTAGE_LOT"),
+            ("Pokemon EX Ruby & Sapphire samling", "VINTAGE_LOT"),
+            ("Pokemon EX Sandstorm lot", "VINTAGE_LOT"),
+            ("Pokemon EX Dragon lot", "VINTAGE_LOT"),
         )
         for idx, (title, tier) in enumerate(examples, 700):
             with self.subTest(title=title):
                 self.assertEqual(pick_title(row(idx, title))["tier"], tier)
 
     def test_non_completion_vintage_lot_needs_quality_signal(self):
-        self.assertIsNone(pick_title(row(720, "Pokemon Neo Revelation samling")))
+        for title in ("Pokemon Neo Revelation samling", "Pokemon Gym Heroes lot 11 st",
+                      "Pokemon e-card Expedition Aquapolis samling", "Pokemon Gym Challenge samling"):
+            with self.subTest(title=title):
+                self.assertIsNone(pick_title(row(720, title)))
         self.assertEqual(
             pick_title(row(721, "Pokemon Neo Revelation holo samling"))["tier"],
             "VINTAGE_LOT",
@@ -116,14 +122,14 @@ class VintageShortlistTests(unittest.TestCase):
 
     def test_dedupe_and_run_daily_weekly_limits(self):
         state, _, _ = propose_shortlist([row(1, "Pokemon WotC lot")], now=T)
-        rows = [row(i, "Pokemon Gym Heroes lot") for i in range(2, 14)]
+        rows = [row(i, "Pokemon Gym Heroes reverse lot") for i in range(2, 14)]
         state, selected, baseline = propose_shortlist(rows, state, T)
         self.assertFalse(baseline)
         self.assertEqual(len(selected), 6)
         self.assertEqual(len({x["id"] for x in selected}), 6)
         state, again, _ = propose_shortlist(rows, state, T)
         self.assertEqual(again, [])
-        more = [row(i, "Pokemon Aquapolis samling") for i in range(20, 30)]
+        more = [row(i, "Pokemon Aquapolis holo samling") for i in range(20, 30)]
         state, later, _ = propose_shortlist(more, state, T)
         self.assertEqual(later, [])
         tomorrow = datetime(2026, 10, 29, 19, tzinfo=timezone.utc)
@@ -136,7 +142,7 @@ class VintageShortlistTests(unittest.TestCase):
         self.assertEqual(len(picked), 6)
 
     def test_no_secret_or_purchase_fields_in_preview(self):
-        candidate = pick_title(row(789, "Pokemon Gym Challenge samling"))
+        candidate = pick_title(row(789, "Pokemon Gym Challenge holo samling"))
         candidate["private_secret"] = "DO_NOT_LEAK"
         payload = internal_preview(candidate)
         self.assertNotIn("DO_NOT_LEAK", str(payload))
@@ -144,14 +150,10 @@ class VintageShortlistTests(unittest.TestCase):
         self.assertEqual(payload["status"], "UNVERIFIED_MANUAL_REVIEW")
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
     def test_balances_lots_and_singles(self):
         state, _, _ = propose_shortlist([row(1, "Pokemon WotC lot")], now=T)
         rows = [
-            row(100+i, "Pokemon Gym Heroes lot 10 st") for i in range(8)
+            row(100+i, "Pokemon Gym Heroes reverse lot 10 st") for i in range(8)
         ] + [
             row(200+i, "Pokemon Aquapolis reverse holo") for i in range(8)
         ]
@@ -163,9 +165,13 @@ if __name__ == "__main__":
 
     def test_unselected_candidates_are_not_marked_seen(self):
         state, _, _ = propose_shortlist([row(1, "Pokemon WotC lot")], now=T)
-        rows = [row(i, "Pokemon Gym Heroes lot") for i in range(10, 20)]
+        rows = [row(i, "Pokemon Gym Heroes reverse lot") for i in range(10, 20)]
         state, selected, _ = propose_shortlist(rows, state, T)
         selected_ids = {x["id"] for x in selected}
         held_back = {str(i) for i in range(10, 20)} - selected_ids
         self.assertTrue(held_back)
         self.assertTrue(all(i not in state["seen"] for i in held_back))
+
+
+if __name__ == "__main__":
+    unittest.main()
