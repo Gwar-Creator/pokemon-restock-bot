@@ -123,47 +123,54 @@
       }
     },
     "proshop": {
+      "3417744": {
+        "name": "Pokemon TCG Mega Charizard X ex Ultra-Premium Collection",
+        "price": null,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Charizard-X-ex-Ultra-Premium-Collection/3417744",
+        "fetch_via": "jina_verified_detail"
+      },
       "3546720": {
         "name": "Pokmon JPN 30th Celebration Booster Box M6a",
         "price": 1612.0,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-30th-Celebration-Booster-Box-M6a/3546720",
-        "fetch_via": "jina_broad_reader"
+        "fetch_via": "preserved_previous_scan"
       },
       "3502022": {
         "name": "Pokemon Poster Collection 30th Celebration",
         "price": null,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Poster-Collection-30th-Celebration/3502022",
-        "fetch_via": "jina_broad_reader"
+        "fetch_via": "preserved_previous_scan"
       },
       "3502018": {
         "name": "Pokemon Tech Sticker Collection 30th Celebration assorted",
         "price": null,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Tech-Sticker-Collection-30th-Celebration-assorted/3502018",
-        "fetch_via": "jina_broad_reader"
+        "fetch_via": "preserved_previous_scan"
       },
       "3519993": {
         "name": "Pokemon TCG Figure Collection 30th Celebration assorted",
         "price": null,
         "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Figure-Collection-30th-Celebration-assorted/3519993",
-        "fetch_via": "jina_broad_reader"
+        "fetch_via": "preserved_previous_scan"
       },
       "3546717": {
         "name": "Pokémon - JPN Ninja Spinner Booster Box (M4)",
         "price": 861.0,
         "stock": "PÅ LAGER",
         "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Ninja-Spinner-Booster-Box-M4/3546717",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3546721": {
         "name": "Pokémon - JPN 151 Booster Box (sv2a)",
         "price": 3887.0,
         "stock": "PÅ LAGER",
         "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-151-Booster-Box-sv2a/3546721",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3530353": {
         "name": "Pokemon TCG Mega Evolution Delta Reign Booster box with 36 booster packs",
@@ -268,13 +275,6 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2-pack-Booster/3478497",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3417744": {
-        "name": "Pokemon TCG Mega Charizard X ex Ultra-Premium Collection",
-        "price": null,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Charizard-X-ex-Ultra-Premium-Collection/3417744",
         "fetch_via": "preserved_previous_scan"
       },
       "3421827": {
@@ -1065,12 +1065,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798323578.6948695,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-26T21:58:26.519009+00:00",
-      "last_success_at": "2026-12-26T22:14:38.694855+00:00"
+      "backoff_level": 1,
+      "next_allowed_at": 1798323819.3085904,
+      "generic_failures": 1,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-26T22:24:27.120760+00:00",
+      "last_success_at": "2026-12-26T22:21:39.308570+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1097,23 +1097,23 @@
       "last_success_at": "2026-12-26T17:59:20.740808+00:00"
     },
     "boozt": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798323597.7829075,
+      "backoff_level": 0,
+      "next_allowed_at": 0.0,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-26T21:58:41.577385+00:00",
-      "last_success_at": "2026-12-26T22:14:57.782892+00:00"
+      "last_success_at": "2026-12-26T22:24:43.608907+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798323806.6775632,
+      "next_allowed_at": 1798324058.949373,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-26T22:19:26.677533+00:00"
+      "last_success_at": "2026-12-26T22:23:38.949339+00:00"
     }
   },
-  "updated_at": "2026-12-26T22:19:26.677575+00:00",
+  "updated_at": "2026-12-26T22:24:43.608974+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1141,7 +1141,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-26T22:19:24.821810+00:00"
+          "last_checked": "2026-12-26T22:23:37.104988+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1151,7 +1151,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798323563.8047256,
+      "last_discovery_epoch": 1798323816.3453634,
       "last_full_discovery_epoch": 1798317066.8295207,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1224,24 +1224,24 @@
     "proshop:3502018": 1797945588.9197109
   },
   "proshop_detail_checks": {
-    "3417744": 1798310357.615232,
+    "3417744": 1798323692.8498487,
     "3447592": 1798319071.8472793,
     "3478496": 1798312651.5921388,
     "3478497": 1798312702.8163362,
     "3478498": 1798319071.8472793,
-    "3519999": 1798312296.1374679,
+    "3519999": 1798323857.7749372,
     "3530350": 1798312651.5921388,
     "3530351": 1798317164.255173,
     "3530352": 1798321954.4975572,
     "3530353": 1798316192.7486577,
-    "3421827": 1798312296.1374679,
+    "3421827": 1798323857.7749372,
     "3447590": 1798313666.0037036,
     "3478501": 1798314204.4195926,
     "3502023": 1798314044.152409,
     "3519996": 1798314044.152409,
     "3530348": 1798315762.0057566,
     "3530349": 1798316141.3456726,
-    "3519993": 1798310357.615232,
+    "3519993": 1798323692.8498487,
     "3519997": 1798314814.079391,
     "3519992": 1798321954.4975572,
     "3502019": 1798312702.8163362,
@@ -1253,13 +1253,13 @@
     "3546719": 1798317164.255173,
     "3546720": 1798314204.4195926,
     "3546721": 1798323275.5137217,
-    "3546722": 1798308449.8460639,
-    "3546725": 1798309406.6695788,
+    "3546722": 1798323640.9647734,
+    "3546725": 1798323640.9647734,
     "3546726": 1798316141.3456726,
     "3546728": 1798313666.0037036,
     "3502018": 1798314259.471262
   },
-  "proshop_broad_attempt_at": 1798323259.9225779,
+  "proshop_broad_attempt_at": 1798323637.9042466,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1283,11 +1283,11 @@
     "coverage_status": "unverified",
     "transport_status": "unavailable",
     "primary_count": 0,
-    "broad_count": 4,
-    "checked_at": "2026-12-26T22:14:35.513513+00:00",
-    "details_or_listings_count": 6
+    "broad_count": 0,
+    "checked_at": "2026-12-26T22:24:17.774831+00:00",
+    "details_or_listings_count": 0
   },
-  "proshop_last_usable_count": 6,
-  "proshop_last_usable_at": "2026-12-26T22:14:38.694890+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_last_usable_count": 1,
+  "proshop_last_usable_at": "2026-12-26T22:21:39.308613+00:00",
+  "proshop_broad_next_index": 1
 }
