@@ -1058,10 +1058,10 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798396936.9256604,
-      "generic_failures": 2938,
+      "next_allowed_at": 1798397847.2010365,
+      "generic_failures": 2939,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-27T18:27:16.925633+00:00",
+      "last_failure_at": "2026-12-27T18:42:27.201009+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
@@ -1097,23 +1097,23 @@
       "last_success_at": "2026-12-27T08:49:32.958711+00:00"
     },
     "boozt": {
-      "backoff_level": 1,
-      "next_allowed_at": 1798396886.760427,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-27T18:33:57.897433+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798397202.952765,
+      "generic_failures": 1,
+      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "last_failure_at": "2026-12-27T18:41:42.952744+00:00",
       "last_success_at": "2026-12-27T18:39:26.760411+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798396787.0391624,
+      "next_allowed_at": 1798397090.9098184,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-27T18:35:47.039125+00:00"
+      "last_success_at": "2026-12-27T18:40:50.909780+00:00"
     }
   },
-  "updated_at": "2026-12-27T18:39:26.760467+00:00",
+  "updated_at": "2026-12-27T18:44:27.367478+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1141,7 +1141,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-27T18:35:45.733102+00:00"
+          "last_checked": "2026-12-27T18:40:49.075856+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1151,7 +1151,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798396544.8820763,
+      "last_discovery_epoch": 1798396848.2657905,
       "last_full_discovery_epoch": 1798382141.176156,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
