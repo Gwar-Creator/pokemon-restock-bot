@@ -1078,12 +1078,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798488647.9845474,
-      "generic_failures": 3,
-      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "backoff_level": 0,
+      "next_allowed_at": 0.0,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-28T20:05:47.984520+00:00",
-      "last_success_at": "2026-12-28T20:01:00.033851+00:00"
+      "last_success_at": "2026-12-28T20:14:30.276879+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1119,14 +1119,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798488607.8973186,
+      "next_allowed_at": 1798488902.9066677,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-28T20:06:07.897282+00:00"
+      "last_success_at": "2026-12-28T20:11:02.906633+00:00"
     }
   },
-  "updated_at": "2026-12-28T20:09:29.789890+00:00",
+  "updated_at": "2026-12-28T20:14:49.143291+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1154,7 +1154,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-28T20:06:06.467185+00:00"
+          "last_checked": "2026-12-28T20:11:01.329979+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1164,7 +1164,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798488365.5563943,
+      "last_discovery_epoch": 1798488660.4586914,
       "last_full_discovery_epoch": 1798468851.248843,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1248,20 +1248,20 @@
     "3530351": 1798487900.631075,
     "3530352": 1798487547.467454,
     "3530353": 1798488338.1068969,
-    "3421827": 1798486645.6623755,
+    "3421827": 1798488861.820693,
     "3447590": 1798487900.631075,
     "3478501": 1798487790.325677,
     "3502023": 1798487602.5125794,
     "3519996": 1798487602.5125794,
     "3530348": 1798487749.0733376,
-    "3530349": 1798486645.6623755,
+    "3530349": 1798488861.820693,
     "3519993": 1798487955.3785298,
     "3519997": 1798487657.408824,
     "3519992": 1798487790.325677,
     "3502019": 1798487547.467454,
     "3502022": 1798487373.5432484,
     "3502025": 1798487955.3785298,
-    "3546679": 1798486463.1047776,
+    "3546679": 1798488717.7660182,
     "3546698": 1798487848.3122501,
     "3546717": 1798488160.9141114,
     "3546719": 1798488160.9141114,
@@ -1270,10 +1270,10 @@
     "3546722": 1798488106.9401252,
     "3546725": 1798488106.9401252,
     "3546726": 1798486750.220763,
-    "3546728": 1798486463.1047776,
+    "3546728": 1798488717.7660182,
     "3502018": 1798486750.220763
   },
-  "proshop_broad_attempt_at": 1798488048.42421,
+  "proshop_broad_attempt_at": 1798488699.6202662,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1293,15 +1293,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
+    "transport_status": "available",
+    "primary_count": 16,
     "broad_count": 0,
-    "checked_at": "2026-12-28T20:05:38.106726+00:00",
-    "details_or_listings_count": 0
+    "checked_at": "2026-12-28T20:14:21.820598+00:00",
+    "details_or_listings_count": 16
   },
   "proshop_last_usable_count": 16,
-  "proshop_last_usable_at": "2026-12-28T20:01:00.033886+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_last_usable_at": "2026-12-28T20:14:30.276912+00:00",
+  "proshop_broad_next_index": 0
 }
