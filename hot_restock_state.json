@@ -145,11 +145,11 @@
         "fetch_via": "jina_reader"
       },
       "3546698": {
-        "name": "Pokémon - JPN Storm Emeralda Booster Box (M6)",
+        "name": "Pokmon JPN Storm Emeralda Booster Box M6",
         "price": 889.0,
-        "stock": "UDSOLGT",
+        "stock": "BESTILLINGSVARE",
         "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Storm-Emeralda-Booster-Box-M6/3546698",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "jina_reader"
       },
       "3546722": {
         "name": "Pokmon JPN Terastal Festival ex Booster Box SV8a",
@@ -228,6 +228,13 @@
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Tech-Sticker-Collection-30th-Celebration-assorted/3502018",
         "fetch_via": "jina_reader"
       },
+      "3530348": {
+        "name": "Pokemon ex Box Sylveon 30th Celebration",
+        "price": null,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-ex-Box-Sylveon-30th-Celebration/3530348",
+        "fetch_via": "preserved_previous_scan"
+      },
       "3502023": {
         "name": "Pokemon TCG Sylveon/Greninja ex Box 30th Celebration - assorted",
         "price": null,
@@ -275,13 +282,6 @@
         "price": 724.0,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Mega-Symphonia-Booster-Box-M1S/3546726",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3530348": {
-        "name": "Pokemon ex Box Sylveon 30th Celebration",
-        "price": null,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-ex-Box-Sylveon-30th-Celebration/3530348",
         "fetch_via": "preserved_previous_scan"
       },
       "3478496": {
@@ -1058,19 +1058,19 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798447154.1657746,
-      "generic_failures": 2992,
+      "next_allowed_at": 1798448058.4947808,
+      "generic_failures": 2993,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-28T08:24:14.165748+00:00",
+      "last_failure_at": "2026-12-28T08:39:18.494752+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 1,
-      "next_allowed_at": 1798447008.1111283,
+      "backoff_level": 0,
+      "next_allowed_at": 0.0,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-28T08:28:30.554066+00:00",
-      "last_success_at": "2026-12-28T08:34:48.111108+00:00"
+      "last_success_at": "2026-12-28T08:39:24.768910+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1097,23 +1097,23 @@
       "last_success_at": "2026-12-28T04:29:38.341492+00:00"
     },
     "boozt": {
-      "backoff_level": 1,
-      "next_allowed_at": 1798447029.9252355,
+      "backoff_level": 0,
+      "next_allowed_at": 0.0,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-28T08:28:45.854812+00:00",
-      "last_success_at": "2026-12-28T08:35:09.925217+00:00"
+      "last_success_at": "2026-12-28T08:39:44.201837+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798447152.1488216,
+      "next_allowed_at": 1798447429.1647398,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-28T08:35:12.148785+00:00"
+      "last_success_at": "2026-12-28T08:39:49.164705+00:00"
     }
   },
-  "updated_at": "2026-12-28T08:35:12.148836+00:00",
+  "updated_at": "2026-12-28T08:39:49.164756+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1126,13 +1126,13 @@
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-28T02:36:06.708653+00:00"
+          "last_checked": "2026-12-28T08:39:46.048093+00:00"
         },
         "https://www.magasin.dk/sitemap_1-product.xml": {
           "etag": "",
           "last_modified": "",
           "candidates": [],
-          "last_checked": "2026-12-28T02:36:07.379756+00:00"
+          "last_checked": "2026-12-28T08:39:46.502706+00:00"
         },
         "https://www.magasin.dk/sitemap_2-product.xml": {
           "etag": "",
@@ -1141,7 +1141,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-28T08:35:10.601677+00:00"
+          "last_checked": "2026-12-28T08:39:46.840227+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1151,8 +1151,8 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798446909.9252837,
-      "last_full_discovery_epoch": 1798425365.1034622,
+      "last_discovery_epoch": 1798447184.2019167,
+      "last_full_discovery_epoch": 1798447184.2019167,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
         "https://www.magasin.dk/sitemap_1-product.xml",
@@ -1229,7 +1229,7 @@
     "3478496": 1798445310.2649899,
     "3478497": 1798445365.0549161,
     "3478498": 1798446255.9730527,
-    "3519999": 1798444957.7636406,
+    "3519999": 1798447160.59938,
     "3530350": 1798445015.165126,
     "3530351": 1798445072.0556395,
     "3530352": 1798445965.7106743,
@@ -1239,22 +1239,22 @@
     "3478501": 1798445144.7109303,
     "3502023": 1798446200.4186206,
     "3519996": 1798446200.4186206,
-    "3530348": 1798444848.0110686,
-    "3530349": 1798444957.7636406,
-    "3519993": 1798444848.0110686,
+    "3530348": 1798447050.5131948,
+    "3530349": 1798447160.59938,
+    "3519993": 1798447050.5131948,
     "3519997": 1798446880.9667554,
     "3519992": 1798446255.9730527,
     "3502019": 1798446146.3364835,
     "3502022": 1798445201.1706839,
     "3502025": 1798445310.2649899,
-    "3546679": 1798443997.4701028,
+    "3546679": 1798447107.75175,
     "3546698": 1798446880.9667554,
     "3546717": 1798444591.1514375,
     "3546719": 1798444905.3482122,
     "3546720": 1798445365.0549161,
     "3546721": 1798444905.3482122,
     "3546722": 1798445015.165126,
-    "3546725": 1798443997.4701028,
+    "3546725": 1798447107.75175,
     "3546726": 1798445072.0556395,
     "3546728": 1798445254.8250527,
     "3502018": 1798445201.1706839
@@ -1283,11 +1283,11 @@
     "coverage_status": "unverified",
     "transport_status": "available",
     "primary_count": 16,
-    "broad_count": 5,
-    "checked_at": "2026-12-28T08:34:40.966485+00:00",
+    "broad_count": 0,
+    "checked_at": "2026-12-28T08:39:20.599272+00:00",
     "details_or_listings_count": 16
   },
   "proshop_last_usable_count": 16,
-  "proshop_last_usable_at": "2026-12-28T08:34:48.111148+00:00",
+  "proshop_last_usable_at": "2026-12-28T08:39:24.768968+00:00",
   "proshop_broad_next_index": 0
 }
