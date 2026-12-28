@@ -91899,7 +91899,7 @@
         "last_seen": "2026-12-26T09:04:31.535604+01:00"
       }
     },
-    "updated_at": "2026-12-28T04:34:00.925535+01:00"
+    "updated_at": "2026-12-28T04:37:51.584415+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -91989,8 +91989,7 @@
         "name": "Chaos Rising",
         "current_best": 599.0,
         "current_shops": [
-          "CARDSDIRECT",
-          "NOSTALGIC"
+          "CARDSDIRECT"
         ],
         "current_shop": "CARDSDIRECT",
         "current_url": "https://cardsdirect.dk/products/mega-evolution-chaos-rising-elite-trainer-box",
@@ -92001,7 +92000,7 @@
         "historical_low_date": "2026-09-01",
         "historical_low_url": "https://halmeshule.dk/products/pokemon-tcg-chaos-rising-elite-trainer-box",
         "first_seen": "2026-08-16T15:27:14.261074+02:00",
-        "last_seen": "2026-12-28T02:44:00.604054+01:00",
+        "last_seen": "2026-12-28T04:37:51.657447+01:00",
         "baseline_price": 599.0,
         "price_changes": 174,
         "observation_days": 136,
@@ -96714,8 +96713,7 @@
         "name": "Shrouded Fable",
         "current_best": 399.0,
         "current_shops": [
-          "MTGWEBSHOP",
-          "NOSTALGIC"
+          "MTGWEBSHOP"
         ],
         "current_shop": "MTGWEBSHOP",
         "current_url": "https://mtgwebshop.dk/products/shrouded-fable-booster-bundle",
@@ -96726,7 +96724,7 @@
         "historical_low_date": "2026-11-23",
         "historical_low_url": "https://mtgwebshop.dk/products/shrouded-fable-booster-bundle",
         "first_seen": "2026-08-16T15:27:14.261074+02:00",
-        "last_seen": "2026-12-28T02:44:00.604054+01:00",
+        "last_seen": "2026-12-28T04:37:51.657447+01:00",
         "baseline_price": 399.0,
         "price_changes": 1330,
         "observation_days": 136,
@@ -107536,19 +107534,19 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-28T03:31:10.247101+00:00",
+      "last_attempt": "2026-12-28T03:36:30.798450+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 9200,
+      "consecutive_failures": 9201,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
-      "status": "ok",
-      "last_attempt": "2026-12-28T03:26:23.448053+00:00",
-      "consecutive_failures": 0,
-      "last_error": "",
-      "observed_count": 15,
+      "status": "failed",
+      "last_attempt": "2026-12-28T03:36:31.007719+00:00",
+      "consecutive_failures": 1,
+      "last_error": "Proshop utilgængelig (Jina Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort; pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
+      "observed_count": null,
       "last_success": "2026-12-28T03:26:23.448068+00:00",
       "last_count": 15,
       "transport_status": "available",
@@ -107644,13 +107642,13 @@
       "last_error": ""
     },
     "nostalgic": {
-      "status": "ok",
-      "last_attempt": "2026-12-28T01:42:04.580046+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-28T03:37:06.106365+00:00",
       "last_success": "2026-12-28T01:42:04.580062+00:00",
       "last_count": 45,
-      "observed_count": 45,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "403 Client Error: Forbidden for url: https://nostalgiccollectibles.dk/wp-json/wc/store/v1/products?category=15&per_page=100&page=1&orderby=id&order=desc"
     },
     "andcards": {
       "status": "ok",
@@ -107662,13 +107660,13 @@
       "last_error": ""
     },
     "pokecards": {
-      "status": "ok",
-      "last_attempt": "2026-12-28T01:42:28.365961+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-28T03:37:18.296581+00:00",
       "last_success": "2026-12-28T01:42:28.365979+00:00",
       "last_count": 1001,
-      "observed_count": 1001,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "403 Client Error: Forbidden for url: https://pokecards.dk/wp-json/wc/store/v1/products?category=16&per_page=100&page=1&orderby=id&order=desc"
     },
     "epicpanda": {
       "status": "ok",
@@ -107689,13 +107687,13 @@
       "last_error": ""
     },
     "nextlevel": {
-      "status": "ok",
-      "last_attempt": "2026-12-28T01:43:57.675146+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-28T03:37:50.755710+00:00",
       "last_success": "2026-12-28T01:43:57.675164+00:00",
       "last_count": 27,
-      "observed_count": 27,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "mistænkeligt lavt produktantal: 0 < 5"
     },
     "symbizon": {
       "status": "ok",
@@ -107761,13 +107759,13 @@
       "last_error": ""
     },
     "pokemonsdk": {
-      "status": "ok",
-      "last_attempt": "2026-12-28T01:42:34.547770+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-28T03:37:19.549926+00:00",
       "last_success": "2026-12-28T01:42:34.547787+00:00",
       "last_count": 822,
-      "observed_count": 822,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "403 Client Error: Forbidden for url: https://www.pokemons.dk/wp-json/wc/store/v1/products?search=booster&per_page=100&page=1&orderby=id&order=desc"
     },
     "pocketmonster": {
       "status": "ok",
@@ -107822,11 +107820,11 @@
       "last_error": ""
     },
     "kocardz": {
-      "status": "ok",
-      "last_attempt": "2026-12-28T01:27:42.840797+00:00",
-      "consecutive_failures": 0,
-      "last_error": "",
-      "observed_count": 177,
+      "status": "failed",
+      "last_attempt": "2026-12-28T03:37:25.801797+00:00",
+      "consecutive_failures": 1,
+      "last_error": "500 Server Error: Internal Server Error for url: https://www.kocardz.dk/vare-kategori/pokemon/page/2/",
+      "observed_count": null,
       "last_success": "2026-12-28T01:27:42.840816+00:00",
       "last_count": 177
     },
@@ -107850,8 +107848,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-28T03:32:47.953001+00:00",
-      "consecutive_failures": 10887,
+      "last_attempt": "2026-12-28T03:37:26.655624+00:00",
+      "consecutive_failures": 10888,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -107859,8 +107857,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-28T03:32:48.858829+00:00",
-      "consecutive_failures": 17462,
+      "last_attempt": "2026-12-28T03:37:27.849421+00:00",
+      "consecutive_failures": 17463,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -107883,13 +107881,13 @@
       "observed_count": 0
     },
     "kelz0r": {
-      "status": "ok",
-      "last_attempt": "2026-12-28T01:43:42.273397+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-28T03:37:32.182786+00:00",
       "last_success": "2026-12-28T01:43:42.273416+00:00",
       "last_count": 2273,
-      "observed_count": 2273,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "mistænkeligt lavt produktantal: 0 < 20"
     },
     "faraos": {
       "status": "ok",
@@ -121963,7 +121961,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1798428841,
+  "_last_full_scan_epoch": 1798429071,
   "proshop_detail_checks": {
     "3417744": 1798426566.7540042,
     "3447592": 1798428672.8805869,
