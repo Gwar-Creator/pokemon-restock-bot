@@ -1065,11 +1065,11 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 1,
-      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
-      "last_failure_at": "2026-12-28T03:34:47.374955+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798429408.2657704,
+      "generic_failures": 3,
+      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "last_failure_at": "2026-12-28T03:38:28.265765+00:00",
       "last_success_at": "2026-12-28T03:33:33.710268+00:00"
     },
     "br": {
@@ -1097,23 +1097,23 @@
       "last_success_at": "2026-12-27T21:29:29.784207+00:00"
     },
     "boozt": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-28T02:13:53.764414+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798429430.9618852,
+      "generic_failures": 2,
+      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "last_failure_at": "2026-12-28T03:38:50.961864+00:00",
       "last_success_at": "2026-12-28T02:24:47.328765+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798429080.628036,
+      "next_allowed_at": 1798429373.7744396,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-28T03:34:00.628005+00:00"
+      "last_success_at": "2026-12-28T03:38:53.774401+00:00"
     }
   },
-  "updated_at": "2026-12-28T03:35:07.413566+00:00",
+  "updated_at": "2026-12-28T03:39:40.258392+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1141,7 +1141,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-28T03:33:58.763355+00:00"
+          "last_checked": "2026-12-28T03:38:52.335458+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1151,7 +1151,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798428837.8881502,
+      "last_discovery_epoch": 1798429130.9630654,
       "last_full_discovery_epoch": 1798425365.1034622,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1284,8 +1284,7 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-28T03:34:37.864579+00:00",
-    "details_or_listings_count": 0
+    "checked_at": "2026-12-28T03:38:28.265732+00:00"
   },
   "proshop_last_usable_count": 15,
   "proshop_last_usable_at": "2026-12-28T03:33:33.710299+00:00",
