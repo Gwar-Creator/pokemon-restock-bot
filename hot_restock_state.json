@@ -1066,10 +1066,10 @@
     },
     "proshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798467046.9111123,
-      "generic_failures": 5,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
-      "last_failure_at": "2026-12-28T13:55:46.911104+00:00",
+      "next_allowed_at": 1798468003.5911143,
+      "generic_failures": 6,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-28T14:11:43.591084+00:00",
       "last_success_at": "2026-12-28T13:28:36.577177+00:00"
     },
     "br": {
@@ -1097,23 +1097,23 @@
       "last_success_at": "2026-12-28T04:29:38.341492+00:00"
     },
     "boozt": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798467058.672458,
-      "generic_failures": 1,
-      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "backoff_level": 0,
+      "next_allowed_at": 0.0,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-28T14:05:58.672430+00:00",
-      "last_success_at": "2026-12-28T14:02:51.450857+00:00"
+      "last_success_at": "2026-12-28T14:14:29.193620+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798467001.1940448,
+      "next_allowed_at": 1798467289.2277822,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-28T14:06:01.194006+00:00"
+      "last_success_at": "2026-12-28T14:10:49.227745+00:00"
     }
   },
-  "updated_at": "2026-12-28T14:09:36.209900+00:00",
+  "updated_at": "2026-12-28T14:14:29.193684+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1141,7 +1141,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-28T14:05:59.649289+00:00"
+          "last_checked": "2026-12-28T14:10:47.983410+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1151,7 +1151,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798466758.6737401,
+      "last_discovery_epoch": 1798467046.5066388,
       "last_full_discovery_epoch": 1798447184.2019167,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1244,12 +1244,12 @@
     "3530349": 1798462458.1409156,
     "3519993": 1798461746.3480566,
     "3519997": 1798465164.5626771,
-    "3519992": 1798461643.7838936,
+    "3519992": 1798467094.7903452,
     "3502019": 1798464642.7544034,
     "3502022": 1798464450.637373,
     "3502025": 1798462458.1409156,
     "3546679": 1798461693.7194014,
-    "3546698": 1798461643.7838936,
+    "3546698": 1798467094.7903452,
     "3546717": 1798462908.846287,
     "3546719": 1798464207.2360048,
     "3546720": 1798464560.215442,
@@ -1260,7 +1260,7 @@
     "3546728": 1798464507.7856154,
     "3502018": 1798464395.6184928
   },
-  "proshop_broad_attempt_at": 1798465160.2345567,
+  "proshop_broad_attempt_at": 1798467089.868754,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1285,9 +1285,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-28T13:55:46.911062+00:00"
+    "checked_at": "2026-12-28T14:11:34.790125+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 16,
   "proshop_last_usable_at": "2026-12-28T13:28:36.577213+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_broad_next_index": 2
 }
