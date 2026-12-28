@@ -1071,18 +1071,18 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798482391.2867208,
-      "generic_failures": 3030,
+      "next_allowed_at": 1798483343.2996264,
+      "generic_failures": 3031,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-28T18:11:31.286698+00:00",
+      "last_failure_at": "2026-12-28T18:27:23.299599+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798482433.8109264,
-      "generic_failures": 6,
+      "next_allowed_at": 1798483361.5267859,
+      "generic_failures": 7,
       "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
-      "last_failure_at": "2026-12-28T18:12:13.810894+00:00",
+      "last_failure_at": "2026-12-28T18:27:41.526757+00:00",
       "last_success_at": "2026-12-28T17:28:28.147671+00:00"
     },
     "br": {
@@ -1110,23 +1110,23 @@
       "last_success_at": "2026-12-28T15:24:49.919329+00:00"
     },
     "boozt": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798482531.1022487,
-      "generic_failures": 2,
-      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "backoff_level": 1,
+      "next_allowed_at": 1798482688.6438322,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-28T18:23:51.102223+00:00",
-      "last_success_at": "2026-12-28T17:44:37.392028+00:00"
+      "last_success_at": "2026-12-28T18:29:28.643815+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798482310.695172,
+      "next_allowed_at": 1798482586.893455,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-28T18:21:10.695131+00:00"
+      "last_success_at": "2026-12-28T18:25:46.893414+00:00"
     }
   },
-  "updated_at": "2026-12-28T18:24:45.759511+00:00",
+  "updated_at": "2026-12-28T18:29:28.643898+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1154,7 +1154,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-28T18:21:09.231114+00:00"
+          "last_checked": "2026-12-28T18:25:45.019878+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1164,7 +1164,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798482068.1959846,
+      "last_discovery_epoch": 1798482344.445389,
       "last_full_discovery_epoch": 1798468851.248843,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1239,7 +1239,7 @@
   },
   "proshop_detail_checks": {
     "3417744": 1798478492.886702,
-    "3447592": 1798478141.1409526,
+    "3447592": 1798482451.9567907,
     "3478496": 1798478653.4993145,
     "3478497": 1798478794.8952281,
     "3478498": 1798478189.5767283,
@@ -1256,7 +1256,7 @@
     "3530348": 1798478189.5767283,
     "3530349": 1798478492.886702,
     "3519993": 1798478359.2847788,
-    "3519997": 1798478141.1409526,
+    "3519997": 1798482451.9567907,
     "3519992": 1798478247.0341566,
     "3502019": 1798478901.8498719,
     "3502022": 1798478794.8952281,
@@ -1273,7 +1273,7 @@
     "3546728": 1798478854.6072402,
     "3502018": 1798478735.6808536
   },
-  "proshop_broad_attempt_at": 1798481521.0489872,
+  "proshop_broad_attempt_at": 1798482447.4541018,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1298,10 +1298,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-28T18:12:05.555650+00:00",
+    "checked_at": "2026-12-28T18:27:31.956521+00:00",
     "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 18,
   "proshop_last_usable_at": "2026-12-28T17:28:28.147700+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_broad_next_index": 2
 }
