@@ -1089,23 +1089,23 @@
       "last_success_at": "2026-12-29T19:04:56.625956+00:00"
     },
     "boozt": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-29T20:03:54.725369+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798575825.6714606,
+      "generic_failures": 2,
+      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "last_failure_at": "2026-12-29T20:18:45.671442+00:00",
       "last_success_at": "2026-12-29T20:14:36.616879+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798575296.2880378,
+      "next_allowed_at": 1798575605.4618926,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-29T20:10:56.287997+00:00"
+      "last_success_at": "2026-12-29T20:16:05.461853+00:00"
     }
   },
-  "updated_at": "2026-12-29T20:14:36.616957+00:00",
+  "updated_at": "2026-12-29T20:19:40.539909+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1133,7 +1133,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-29T20:10:54.512943+00:00"
+          "last_checked": "2026-12-29T20:16:04.038328+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1143,7 +1143,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798575053.1514082,
+      "last_discovery_epoch": 1798575362.9491622,
       "last_full_discovery_epoch": 1798556156.0830805,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
