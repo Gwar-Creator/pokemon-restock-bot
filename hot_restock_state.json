@@ -1057,11 +1057,11 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798555719.1008973,
-      "generic_failures": 2,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
-      "last_failure_at": "2026-12-29T14:43:39.100892+00:00",
+      "backoff_level": 3,
+      "next_allowed_at": 1798556668.3656352,
+      "generic_failures": 3,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-29T14:49:28.365603+00:00",
       "last_success_at": "2026-12-29T14:39:20.361945+00:00"
     },
     "br": {
@@ -1089,23 +1089,23 @@
       "last_success_at": "2026-12-29T06:44:37.975800+00:00"
     },
     "boozt": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798555734.6919854,
-      "generic_failures": 2,
-      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "backoff_level": 1,
+      "next_allowed_at": 1798555905.5598369,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-29T14:43:54.691969+00:00",
-      "last_success_at": "2026-12-29T14:29:32.686113+00:00"
+      "last_success_at": "2026-12-29T14:49:45.559817+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798555515.9289982,
+      "next_allowed_at": 1798555789.8366458,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-29T14:41:15.928956+00:00"
+      "last_success_at": "2026-12-29T14:45:49.836609+00:00"
     }
   },
-  "updated_at": "2026-12-29T14:44:49.095688+00:00",
+  "updated_at": "2026-12-29T14:49:45.559882+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1133,7 +1133,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-29T14:41:14.556828+00:00"
+          "last_checked": "2026-12-29T14:45:48.508535+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1143,7 +1143,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798555273.1173155,
+      "last_discovery_epoch": 1798555547.3701882,
       "last_full_discovery_epoch": 1798534267.4215536,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1220,7 +1220,7 @@
     "3417744": 1798554993.260059,
     "3447592": 1798554866.0302548,
     "3478496": 1798555043.637141,
-    "3478497": 1798553439.533352,
+    "3478497": 1798555758.8589878,
     "3478498": 1798554866.0302548,
     "3519999": 1798555101.4071324,
     "3530350": 1798553606.8548653,
@@ -1237,7 +1237,7 @@
     "3519993": 1798555101.4071324,
     "3519997": 1798554389.378141,
     "3519992": 1798554936.5910234,
-    "3502019": 1798553439.533352,
+    "3502019": 1798555758.8589878,
     "3502022": 1798553659.1268594,
     "3502025": 1798554936.5910234,
     "3546679": 1798554666.4858654,
@@ -1252,7 +1252,7 @@
     "3546728": 1798554757.2061791,
     "3502018": 1798553659.1268594
   },
-  "proshop_broad_attempt_at": 1798554988.5998452,
+  "proshop_broad_attempt_at": 1798555754.2450783,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1277,9 +1277,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-29T14:43:39.100858+00:00"
+    "checked_at": "2026-12-29T14:49:18.858772+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 15,
   "proshop_last_usable_at": "2026-12-29T14:39:20.361976+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_broad_next_index": 2
 }
