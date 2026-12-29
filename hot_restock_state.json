@@ -233,7 +233,7 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-Mega-Charizard-X-ex-Ultra-Premium-Collection/3417744",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3502025": {
         "name": "Pokemon Tin ex 30th Celebration - assorted",
@@ -1078,12 +1078,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-29T02:46:42.245110+00:00",
-      "last_success_at": "2026-12-29T02:49:21.494021+00:00"
+      "backoff_level": 1,
+      "next_allowed_at": 1798512878.6643155,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-29T02:52:38.664285+00:00",
+      "last_success_at": "2026-12-29T02:50:35.255253+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1114,19 +1114,19 @@
       "next_allowed_at": 0.0,
       "generic_failures": 0,
       "last_error": null,
-      "last_failure_at": "2026-12-29T02:23:53.844924+00:00",
-      "last_success_at": "2026-12-29T02:35:08.428999+00:00"
+      "last_failure_at": "2026-12-29T02:50:59.698674+00:00",
+      "last_success_at": "2026-12-29T02:54:32.128669+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798512826.0458164,
+      "next_allowed_at": 1798513114.4470484,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-29T02:49:46.045780+00:00"
+      "last_success_at": "2026-12-29T02:54:34.447013+00:00"
     }
   },
-  "updated_at": "2026-12-29T02:49:46.045857+00:00",
+  "updated_at": "2026-12-29T02:54:34.447063+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1154,7 +1154,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-29T02:49:44.043485+00:00"
+          "last_checked": "2026-12-29T02:54:33.192213+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1164,7 +1164,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798512581.370977,
+      "last_discovery_epoch": 1798512872.1287336,
       "last_full_discovery_epoch": 1798512581.370977,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1247,7 +1247,7 @@
     "3530350": 1798511903.8719723,
     "3530351": 1798512503.5159287,
     "3530352": 1798512144.9109507,
-    "3530353": 1798511678.9279227,
+    "3530353": 1798512748.7784956,
     "3421827": 1798511794.5161252,
     "3447590": 1798512036.1293828,
     "3478501": 1798512445.921421,
@@ -1263,17 +1263,17 @@
     "3502025": 1798512503.5159287,
     "3546679": 1798511740.7681847,
     "3546698": 1798512092.5404642,
-    "3546717": 1798511553.23098,
-    "3546719": 1798511553.23098,
+    "3546717": 1798512697.2732775,
+    "3546719": 1798512697.2732775,
     "3546720": 1798512092.5404642,
-    "3546721": 1798511678.9279227,
+    "3546721": 1798512748.7784956,
     "3546722": 1798512260.1203809,
     "3546725": 1798512260.1203809,
     "3546726": 1798511903.8719723,
     "3546728": 1798511794.5161252,
     "3502018": 1798511959.8856952
   },
-  "proshop_broad_attempt_at": 1798512345.0325172,
+  "proshop_broad_attempt_at": 1798512692.8845496,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1293,15 +1293,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 16,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-29T02:49:16.826346+00:00",
-    "details_or_listings_count": 17
+    "checked_at": "2026-12-29T02:52:28.778420+00:00",
+    "details_or_listings_count": 0
   },
-  "proshop_last_usable_count": 17,
-  "proshop_last_usable_at": "2026-12-29T02:49:21.494053+00:00",
-  "proshop_broad_next_index": 2
+  "proshop_last_usable_count": 16,
+  "proshop_last_usable_at": "2026-12-29T02:50:35.255270+00:00",
+  "proshop_broad_next_index": 0
 }
