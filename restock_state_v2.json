@@ -91799,7 +91799,7 @@
         "last_seen": "2026-12-26T09:04:31.535604+01:00"
       }
     },
-    "updated_at": "2026-12-30T21:19:23.825461+01:00"
+    "updated_at": "2026-12-30T21:25:10.937506+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -91889,8 +91889,7 @@
         "name": "Chaos Rising",
         "current_best": 599.0,
         "current_shops": [
-          "CARDSDIRECT",
-          "NOSTALGIC"
+          "CARDSDIRECT"
         ],
         "current_shop": "CARDSDIRECT",
         "current_url": "https://cardsdirect.dk/products/mega-evolution-chaos-rising-elite-trainer-box",
@@ -91901,7 +91900,7 @@
         "historical_low_date": "2026-09-01",
         "historical_low_url": "https://halmeshule.dk/products/pokemon-tcg-chaos-rising-elite-trainer-box",
         "first_seen": "2026-08-16T15:27:14.261074+02:00",
-        "last_seen": "2026-12-30T21:19:24.025962+01:00",
+        "last_seen": "2026-12-30T21:25:11.006741+01:00",
         "baseline_price": 599.0,
         "price_changes": 178,
         "observation_days": 138,
@@ -96614,8 +96613,7 @@
         "name": "Shrouded Fable",
         "current_best": 399.0,
         "current_shops": [
-          "MTGWEBSHOP",
-          "NOSTALGIC"
+          "MTGWEBSHOP"
         ],
         "current_shop": "MTGWEBSHOP",
         "current_url": "https://mtgwebshop.dk/products/shrouded-fable-booster-bundle",
@@ -96626,7 +96624,7 @@
         "historical_low_date": "2026-11-23",
         "historical_low_url": "https://mtgwebshop.dk/products/shrouded-fable-booster-bundle",
         "first_seen": "2026-08-16T15:27:14.261074+02:00",
-        "last_seen": "2026-12-30T21:19:24.025962+01:00",
+        "last_seen": "2026-12-30T21:25:11.006741+01:00",
         "baseline_price": 399.0,
         "price_changes": 1330,
         "observation_days": 138,
@@ -97597,12 +97595,12 @@
       },
       "LORCANA|BOOSTER PACK|EN|attack of the vine": {
         "name": "Attack Of The Vine",
-        "current_best": 65.0,
+        "current_best": 70.0,
         "current_shops": [
-          "EPIC PANDA"
+          "BALTZER GAMES"
         ],
-        "current_shop": "EPIC PANDA",
-        "current_url": "https://epicpanda.dk/shop/attack-of-the-vine-booster-pack-37732p.html",
+        "current_shop": "BALTZER GAMES",
+        "current_url": "https://baltzergames.dk/products/disney-lorcana-tcg-attack-of-the-vine-booster",
         "historical_low": 55.0,
         "historical_low_shops": [
           "POKÉPULLS"
@@ -97610,13 +97608,13 @@
         "historical_low_date": "2026-10-16",
         "historical_low_url": "https://pokepulls.dk/products/disney-lorcana-attack-of-the-vine-booster-pack",
         "first_seen": "2026-08-16T15:27:14.261074+02:00",
-        "last_seen": "2026-12-30T12:19:56.501439+01:00",
+        "last_seen": "2026-12-30T21:25:11.006741+01:00",
         "baseline_price": 59.95,
-        "price_changes": 173,
+        "price_changes": 174,
         "observation_days": 138,
         "last_observation_date": "2026-12-30",
-        "previous_best": 70.0,
-        "last_change_pct": -7.14285714285714,
+        "previous_best": 65.0,
+        "last_change_pct": 7.692307692307687,
         "last_change_date": "2026-12-30",
         "last_daily_signal_date": "2026-08-28"
       },
@@ -107458,18 +107456,18 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2026-12-30T20:16:10.921052+00:00",
+      "last_attempt": "2026-12-30T20:21:35.723907+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 9971,
+      "consecutive_failures": 9972,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
       "status": "failed",
-      "last_attempt": "2026-12-30T20:16:15.323928+00:00",
-      "consecutive_failures": 2,
-      "last_error": "Proshop utilgængelig (Jina Reader: Jina Reader returned too little raw Proshop data (0 product links); pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
+      "last_attempt": "2026-12-30T20:21:35.932366+00:00",
+      "consecutive_failures": 3,
+      "last_error": "Proshop utilgængelig (Jina Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort; pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
       "observed_count": null,
       "last_success": "2026-12-30T20:06:13.785418+00:00",
       "last_count": 15,
@@ -107566,58 +107564,58 @@
       "last_error": ""
     },
     "nostalgic": {
-      "status": "ok",
-      "last_attempt": "2026-12-30T20:16:59.293232+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-30T20:22:07.991269+00:00",
       "last_success": "2026-12-30T20:16:59.293246+00:00",
       "last_count": 45,
-      "observed_count": 45,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "403 Client Error: Forbidden for url: https://nostalgiccollectibles.dk/wp-json/wc/store/v1/products?category=15&per_page=100&page=1&orderby=id&order=desc"
     },
     "andcards": {
       "status": "failed",
-      "last_attempt": "2026-12-30T20:17:33.899012+00:00",
+      "last_attempt": "2026-12-30T20:22:38.089521+00:00",
       "last_success": "2026-12-30T11:12:25.243152+00:00",
       "last_count": 228,
       "observed_count": null,
-      "consecutive_failures": 104,
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
+      "consecutive_failures": 105,
+      "last_error": "HTTPSConnectionPool(host='www.andcards.dk', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?category=21&per_page=100&page=1&orderby=id&order=desc (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.andcards.dk', port=443) at 0x7f5c4ea7fd90>, 'Connection to www.andcards.dk timed out. (connect timeout=30)'))"
     },
     "pokecards": {
-      "status": "ok",
-      "last_attempt": "2026-12-30T20:17:46.981435+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-30T20:22:38.877664+00:00",
       "last_success": "2026-12-30T20:17:46.981456+00:00",
       "last_count": 1001,
-      "observed_count": 1001,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "403 Client Error: Forbidden for url: https://pokecards.dk/wp-json/wc/store/v1/products?category=16&per_page=100&page=1&orderby=id&order=desc"
     },
     "epicpanda": {
-      "status": "ok",
-      "last_attempt": "2026-12-30T09:04:52.031466+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-30T20:24:48.236506+00:00",
       "last_success": "2026-12-30T09:04:52.031483+00:00",
       "last_count": 87,
-      "observed_count": 87,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "HTTPSConnectionPool(host='epicpanda.dk', port=443): Max retries exceeded with url: /shop/pokemon-kort-360s1.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='epicpanda.dk', port=443) at 0x7f5c4bddbc50>, 'Connection to epicpanda.dk timed out. (connect timeout=30)'))"
     },
     "steffeno": {
-      "status": "ok",
-      "last_attempt": "2026-12-30T09:04:53.500543+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-30T20:25:08.608280+00:00",
       "last_success": "2026-12-30T09:04:53.500559+00:00",
       "last_count": 14,
-      "observed_count": 14,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "HTTPSConnectionPool(host='steffen-o.dk', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='steffen-o.dk', port=443) at 0x7f5c4bddb890>, 'Connection to steffen-o.dk timed out. (connect timeout=20)'))"
     },
     "nextlevel": {
-      "status": "ok",
-      "last_attempt": "2026-12-30T20:19:21.103209+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-30T20:25:10.153422+00:00",
       "last_success": "2026-12-30T20:19:21.103226+00:00",
       "last_count": 27,
-      "observed_count": 27,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": 0,
+      "consecutive_failures": 1,
+      "last_error": "mistænkeligt lavt produktantal: 0 < 5"
     },
     "symbizon": {
       "status": "ok",
@@ -107683,13 +107681,13 @@
       "last_error": ""
     },
     "pokemonsdk": {
-      "status": "ok",
-      "last_attempt": "2026-12-30T20:17:54.312664+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-30T20:22:40.127850+00:00",
       "last_success": "2026-12-30T20:17:54.312681+00:00",
       "last_count": 822,
-      "observed_count": 822,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "403 Client Error: Forbidden for url: https://www.pokemons.dk/wp-json/wc/store/v1/products?search=booster&per_page=100&page=1&orderby=id&order=desc"
     },
     "pocketmonster": {
       "status": "ok",
@@ -107772,8 +107770,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2026-12-30T20:18:04.455193+00:00",
-      "consecutive_failures": 11658,
+      "last_attempt": "2026-12-30T20:22:48.586913+00:00",
+      "consecutive_failures": 11659,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -107781,21 +107779,21 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2026-12-30T20:18:06.020833+00:00",
-      "consecutive_failures": 18233,
+      "last_attempt": "2026-12-30T20:22:49.538053+00:00",
+      "consecutive_failures": 18234,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
       "last_count": 6
     },
     "pokemonplaza": {
-      "status": "ok",
-      "last_attempt": "2026-12-30T09:03:40.029575+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-30T20:23:09.904306+00:00",
       "last_success": "2026-12-30T09:03:40.029590+00:00",
       "last_count": 57,
-      "observed_count": 57,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "HTTPSConnectionPool(host='pokemonplaza.dk', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='pokemonplaza.dk', port=443) at 0x7f5c4ea7fd90>, 'Connection to pokemonplaza.dk timed out. (connect timeout=20)'))"
     },
     "zzgames": {
       "status": "retired",
@@ -107805,13 +107803,13 @@
       "observed_count": 0
     },
     "kelz0r": {
-      "status": "ok",
-      "last_attempt": "2026-12-30T20:19:03.929729+00:00",
+      "status": "failed",
+      "last_attempt": "2026-12-30T20:23:40.100106+00:00",
       "last_success": "2026-12-30T20:19:03.929749+00:00",
       "last_count": 2273,
-      "observed_count": 2273,
-      "consecutive_failures": 0,
-      "last_error": ""
+      "observed_count": null,
+      "consecutive_failures": 1,
+      "last_error": "HTTPSConnectionPool(host='www.kelz0r.dk', port=443): Max retries exceeded with url: /magic/pokemon-boosters-c-187_191.html?currency=DKK (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kelz0r.dk', port=443) at 0x7f5c4d22a210>, 'Connection to www.kelz0r.dk timed out. (connect timeout=30)'))"
     },
     "faraos": {
       "status": "ok",
@@ -107832,11 +107830,11 @@
       "last_error": ""
     },
     "hyggeonkel": {
-      "status": "ok",
-      "last_attempt": "2026-12-30T09:04:44.971363+00:00",
-      "consecutive_failures": 0,
-      "last_error": "",
-      "observed_count": 23,
+      "status": "failed",
+      "last_attempt": "2026-12-30T20:24:17.836180+00:00",
+      "consecutive_failures": 1,
+      "last_error": "HTTPSConnectionPool(host='www.hyggeonkel.dk', port=443): Max retries exceeded with url: /tcg/disney-lorcana/?brand_filter=ZLorcana&isgoodprice=false&isinstock=false&onlynew=false&order=newestfirst&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hyggeonkel.dk', port=443) at 0x7f5c4bddbed0>, 'Connection to www.hyggeonkel.dk timed out. (connect timeout=30)'))",
+      "observed_count": null,
       "last_success": "2026-12-30T09:04:44.971378+00:00",
       "last_count": 23
     }
@@ -121911,7 +121909,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1798661964,
+  "_last_full_scan_epoch": 1798662311,
   "proshop_detail_checks": {
     "3417744": 1798659376.9394526,
     "3447592": 1798659667.473511,
