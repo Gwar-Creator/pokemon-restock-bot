@@ -1032,55 +1032,55 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-30T13:04:41.776588+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798638816.9967406,
+      "generic_failures": 2,
+      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "last_failure_at": "2026-12-30T13:48:36.996734+00:00",
       "last_success_at": "2026-12-30T13:09:34.921952+00:00"
     },
     "br": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798638551.6877773,
-      "generic_failures": 3,
-      "last_error": "404 Client Error: Not Found for url: https://www.br.dk/",
-      "last_failure_at": "2026-12-30T13:44:11.687753+00:00",
-      "last_success_at": "2026-12-30T03:49:29.244659+00:00"
-    },
-    "bilka": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798638551.7536008,
-      "generic_failures": 3,
-      "last_error": "404 Client Error: Not Found for url: https://www.bilka.dk/",
-      "last_failure_at": "2026-12-30T13:44:11.753577+00:00",
-      "last_success_at": "2026-12-30T03:49:32.036734+00:00"
-    },
-    "foetex": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798638551.808065,
-      "generic_failures": 3,
-      "last_error": "404 Client Error: Not Found for url: https://www.foetex.dk/",
-      "last_failure_at": "2026-12-30T13:44:11.808042+00:00",
-      "last_success_at": "2026-12-30T03:49:39.153005+00:00"
-    },
-    "boozt": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
+      "backoff_level": 1,
+      "next_allowed_at": 1798638698.1259866,
       "generic_failures": 0,
       "last_error": null,
-      "last_failure_at": "2026-12-30T12:48:44.654385+00:00",
+      "last_failure_at": "2026-12-30T13:44:11.687753+00:00",
+      "last_success_at": "2026-12-30T13:49:38.125966+00:00"
+    },
+    "bilka": {
+      "backoff_level": 1,
+      "next_allowed_at": 1798638701.8760526,
+      "generic_failures": 0,
+      "last_error": null,
+      "last_failure_at": "2026-12-30T13:44:11.753577+00:00",
+      "last_success_at": "2026-12-30T13:49:41.876034+00:00"
+    },
+    "foetex": {
+      "backoff_level": 1,
+      "next_allowed_at": 1798638708.6155553,
+      "generic_failures": 0,
+      "last_error": null,
+      "last_failure_at": "2026-12-30T13:44:11.808042+00:00",
+      "last_success_at": "2026-12-30T13:49:48.615537+00:00"
+    },
+    "boozt": {
+      "backoff_level": 2,
+      "next_allowed_at": 1798638817.286503,
+      "generic_failures": 2,
+      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "last_failure_at": "2026-12-30T13:48:37.286480+00:00",
       "last_success_at": "2026-12-30T12:59:42.141373+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798638283.0763814,
+      "next_allowed_at": 1798638594.763226,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-30T13:40:43.076349+00:00"
+      "last_success_at": "2026-12-30T13:45:54.763184+00:00"
     }
   },
-  "updated_at": "2026-12-30T13:44:19.276974+00:00",
+  "updated_at": "2026-12-30T13:49:48.615610+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1108,7 +1108,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-30T13:40:41.706864+00:00"
+          "last_checked": "2026-12-30T13:45:53.216122+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1118,7 +1118,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798638040.1950781,
+      "last_discovery_epoch": 1798638352.276964,
       "last_full_discovery_epoch": 1798621559.4360445,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1247,13 +1247,12 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 15,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2026-12-30T13:44:11.627141+00:00",
-    "details_or_listings_count": 15
+    "checked_at": "2026-12-30T13:48:36.996701+00:00"
   },
   "proshop_last_usable_count": 15,
   "proshop_last_usable_at": "2026-12-30T13:44:11.628044+00:00",
