@@ -1025,18 +1025,18 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798758844.3653266,
-      "generic_failures": 3327,
+      "next_allowed_at": 1798759757.8072624,
+      "generic_failures": 3328,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-31T22:59:04.365296+00:00",
+      "last_failure_at": "2026-12-31T23:14:17.807229+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798758717.4906516,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-31T22:50:48.574756+00:00",
+      "backoff_level": 3,
+      "next_allowed_at": 1798759716.452493,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-31T23:13:36.452455+00:00",
       "last_success_at": "2026-12-31T23:06:57.490635+00:00"
     },
     "br": {
@@ -1073,14 +1073,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798758587.061665,
+      "next_allowed_at": 1798758896.7353315,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-31T23:05:47.061626+00:00"
+      "last_success_at": "2026-12-31T23:10:56.735244+00:00"
     }
   },
-  "updated_at": "2026-12-31T23:09:23.085035+00:00",
+  "updated_at": "2026-12-31T23:14:31.694917+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1108,7 +1108,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-31T23:05:45.158364+00:00"
+          "last_checked": "2026-12-31T23:10:54.486253+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1118,7 +1118,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798758344.4284024,
+      "last_discovery_epoch": 1798758653.4741685,
       "last_full_discovery_epoch": 1798752341.1054857,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1193,13 +1193,13 @@
   },
   "proshop_detail_checks": {
     "3417744": 1798755256.8835742,
-    "3447592": 1798754051.2115755,
+    "3447592": 1798758807.6956518,
     "3478496": 1798757440.112178,
-    "3478497": 1798753999.6601827,
-    "3478498": 1798754051.2115755,
+    "3478497": 1798758757.0331817,
+    "3478498": 1798758807.6956518,
     "3519999": 1798755200.0373564,
     "3530350": 1798756099.4514604,
-    "3530351": 1798753999.6601827,
+    "3530351": 1798758757.0331817,
     "3530352": 1798758408.5467918,
     "3530353": 1798755873.4669333,
     "3421827": 1798756099.4514604,
@@ -1227,7 +1227,7 @@
     "3546728": 1798755873.4669333,
     "3502018": 1798755200.0373564
   },
-  "proshop_broad_attempt_at": 1798758392.49523,
+  "proshop_broad_attempt_at": 1798758752.7401052,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1251,11 +1251,11 @@
     "coverage_status": "unverified",
     "transport_status": "unavailable",
     "primary_count": 0,
-    "broad_count": 4,
-    "checked_at": "2026-12-31T23:06:48.546572+00:00",
-    "details_or_listings_count": 4
+    "broad_count": 0,
+    "checked_at": "2026-12-31T23:13:27.695536+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 4,
   "proshop_last_usable_at": "2026-12-31T23:06:57.490676+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_broad_next_index": 1
 }
