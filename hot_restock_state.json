@@ -221,12 +221,19 @@
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Tech-Sticker-Collection-30th-Celebration-assorted/3502018",
         "fetch_via": "jina_reader"
       },
+      "3478497": {
+        "name": "Pokemon TCG 2-pack Booster",
+        "price": null,
+        "stock": "UDSOLGT",
+        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2-pack-Booster/3478497",
+        "fetch_via": "jina_verified_detail"
+      },
       "3530351": {
         "name": "Pokemon Mega Evolution Delta Reign Booster Bundle",
         "price": 329.0,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-Mega-Evolution-Delta-Reign-Booster-Bundle/3530351",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3478496": {
         "name": "Pokemon TCG Mega Greninja ex Premium Collection",
@@ -303,13 +310,6 @@
         "price": 724.0,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokmon-JPN-Mega-Symphonia-Booster-Box-M1S/3546726",
-        "fetch_via": "preserved_previous_scan"
-      },
-      "3478497": {
-        "name": "Pokemon TCG 2-pack Booster",
-        "price": null,
-        "stock": "UDSOLGT",
-        "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2-pack-Booster/3478497",
         "fetch_via": "preserved_previous_scan"
       },
       "3519993": {
@@ -1025,19 +1025,19 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798716935.150097,
-      "generic_failures": 3282,
+      "next_allowed_at": 1798717885.344191,
+      "generic_failures": 3283,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-31T11:20:35.150060+00:00",
+      "last_failure_at": "2026-12-31T11:36:25.344163+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798717115.8337944,
-      "generic_failures": 2,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "backoff_level": 1,
+      "next_allowed_at": 1798717277.5948005,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-31T11:33:35.833788+00:00",
-      "last_success_at": "2026-12-31T10:34:31.359757+00:00"
+      "last_success_at": "2026-12-31T11:39:17.594783+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1064,23 +1064,23 @@
       "last_success_at": "2026-12-31T07:44:38.795068+00:00"
     },
     "boozt": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798717130.7429693,
-      "generic_failures": 2,
-      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "backoff_level": 1,
+      "next_allowed_at": 1798717293.0799134,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2026-12-31T11:33:50.742944+00:00",
-      "last_success_at": "2026-12-31T10:34:47.049216+00:00"
+      "last_success_at": "2026-12-31T11:39:33.079897+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798716911.461216,
+      "next_allowed_at": 1798717184.3193893,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-31T11:31:11.461175+00:00"
+      "last_success_at": "2026-12-31T11:35:44.319351+00:00"
     }
   },
-  "updated_at": "2026-12-31T11:34:45.213140+00:00",
+  "updated_at": "2026-12-31T11:39:33.079975+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1108,7 +1108,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-31T11:31:09.695997+00:00"
+          "last_checked": "2026-12-31T11:35:42.411179+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1118,7 +1118,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798716668.7666478,
+      "last_discovery_epoch": 1798716941.8501718,
       "last_full_discovery_epoch": 1798708566.6383998,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1195,8 +1195,8 @@
     "3417744": 1798716261.5307708,
     "3447592": 1798716549.0386899,
     "3478496": 1798716493.5712876,
-    "3478497": 1798715790.768541,
-    "3478498": 1798715790.768541,
+    "3478497": 1798717153.4632177,
+    "3478498": 1798717153.4632177,
     "3519999": 1798716091.9806077,
     "3530350": 1798716261.5307708,
     "3530351": 1798716549.0386899,
@@ -1227,7 +1227,7 @@
     "3546728": 1798710508.3674583,
     "3502018": 1798716146.6449933
   },
-  "proshop_broad_attempt_at": 1798716259.3780146,
+  "proshop_broad_attempt_at": 1798717151.8735015,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1247,14 +1247,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
+    "transport_status": "available",
+    "primary_count": 15,
     "broad_count": 0,
-    "checked_at": "2026-12-31T11:33:35.833730+00:00"
+    "checked_at": "2026-12-31T11:39:13.462916+00:00",
+    "details_or_listings_count": 16
   },
   "proshop_last_usable_count": 16,
-  "proshop_last_usable_at": "2026-12-31T11:29:12.430577+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_at": "2026-12-31T11:39:17.594832+00:00",
+  "proshop_broad_next_index": 2
 }
