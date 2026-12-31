@@ -1025,18 +1025,18 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798756043.037695,
-      "generic_failures": 3324,
+      "next_allowed_at": 1798756994.9318428,
+      "generic_failures": 3325,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2026-12-31T22:12:23.037662+00:00",
+      "last_failure_at": "2026-12-31T22:28:14.931816+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 1,
-      "next_allowed_at": 1798755998.7782388,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2026-12-31T22:18:32.704661+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798756408.1927316,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2026-12-31T22:28:28.192700+00:00",
       "last_success_at": "2026-12-31T22:24:38.778222+00:00"
     },
     "br": {
@@ -1064,23 +1064,23 @@
       "last_success_at": "2026-12-31T21:44:27.342688+00:00"
     },
     "boozt": {
-      "backoff_level": 1,
-      "next_allowed_at": 1798756017.1346157,
+      "backoff_level": 0,
+      "next_allowed_at": 0.0,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-31T22:18:47.505727+00:00",
-      "last_success_at": "2026-12-31T22:24:57.134599+00:00"
+      "last_success_at": "2026-12-31T22:29:27.051098+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798756053.7385068,
+      "next_allowed_at": 1798756312.186399,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2026-12-31T22:23:33.738468+00:00"
+      "last_success_at": "2026-12-31T22:27:52.186362+00:00"
     }
   },
-  "updated_at": "2026-12-31T22:24:57.134667+00:00",
+  "updated_at": "2026-12-31T22:29:27.051174+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1108,7 +1108,7 @@
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html",
             "https://www.magasin.dk/poke-me06-booster-rel-6-1/BTYS13-0008.html"
           ],
-          "last_checked": "2026-12-31T22:23:32.254117+00:00"
+          "last_checked": "2026-12-31T22:27:50.607376+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1118,7 +1118,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798755811.3427942,
+      "last_discovery_epoch": 1798756069.8158026,
       "last_full_discovery_epoch": 1798752341.1054857,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1198,19 +1198,19 @@
     "3478497": 1798753999.6601827,
     "3478498": 1798754051.2115755,
     "3519999": 1798755200.0373564,
-    "3530350": 1798753644.2253673,
+    "3530350": 1798756099.4514604,
     "3530351": 1798753999.6601827,
     "3530352": 1798753942.4953504,
     "3530353": 1798755873.4669333,
-    "3421827": 1798753644.2253673,
+    "3421827": 1798756099.4514604,
     "3447590": 1798755089.6220164,
     "3478501": 1798755089.6220164,
     "3502023": 1798754954.1226382,
     "3519996": 1798755144.7503762,
     "3530348": 1798753942.4953504,
-    "3530349": 1798753587.825717,
+    "3530349": 1798756045.5507488,
     "3519993": 1798755144.7503762,
-    "3519997": 1798753587.825717,
+    "3519997": 1798756045.5507488,
     "3519992": 1798754896.1929812,
     "3502019": 1798754954.1226382,
     "3502022": 1798753886.5145981,
@@ -1251,9 +1251,9 @@
     "coverage_status": "unverified",
     "transport_status": "unavailable",
     "primary_count": 0,
-    "broad_count": 4,
-    "checked_at": "2026-12-31T22:24:33.466753+00:00",
-    "details_or_listings_count": 6
+    "broad_count": 0,
+    "checked_at": "2026-12-31T22:28:19.451367+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 6,
   "proshop_last_usable_at": "2026-12-31T22:24:38.778260+00:00",
