@@ -1032,11 +1032,11 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798767943.1281877,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-01T01:24:33.648462+00:00",
+      "backoff_level": 3,
+      "next_allowed_at": 1798768948.675917,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2027-01-01T01:47:28.675886+00:00",
       "last_success_at": "2027-01-01T01:40:43.128172+00:00"
     },
     "br": {
@@ -1064,23 +1064,23 @@
       "last_success_at": "2026-12-31T21:44:27.342688+00:00"
     },
     "boozt": {
-      "backoff_level": 1,
-      "next_allowed_at": 1798768009.5212278,
+      "backoff_level": 0,
+      "next_allowed_at": 0.0,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2027-01-01T01:38:52.225539+00:00",
-      "last_success_at": "2027-01-01T01:44:49.521212+00:00"
+      "last_success_at": "2027-01-01T01:49:19.949889+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798767904.6936986,
+      "next_allowed_at": 1798768181.7284935,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2027-01-01T01:41:04.693659+00:00"
+      "last_success_at": "2027-01-01T01:45:41.728453+00:00"
     }
   },
-  "updated_at": "2027-01-01T01:44:49.521329+00:00",
+  "updated_at": "2027-01-01T01:49:19.949945+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1107,7 +1107,7 @@
           "candidates": [
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html"
           ],
-          "last_checked": "2027-01-01T01:41:02.666374+00:00"
+          "last_checked": "2027-01-01T01:45:40.293561+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1117,7 +1117,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798767660.8093507,
+      "last_discovery_epoch": 1798767939.338856,
       "last_full_discovery_epoch": 1798752341.1054857,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1197,19 +1197,19 @@
     "3478497": 1798764687.8547475,
     "3478498": 1798764741.143058,
     "3519999": 1798765149.0086436,
-    "3530350": 1798764200.2188385,
+    "3530350": 1798768039.527666,
     "3530351": 1798764687.8547475,
     "3530352": 1798764390.9403512,
     "3530353": 1798764799.1802573,
-    "3421827": 1798764200.2188385,
+    "3421827": 1798768039.527666,
     "3447590": 1798765149.0086436,
     "3478501": 1798765040.480082,
     "3502023": 1798764981.7035606,
     "3519996": 1798765040.480082,
     "3530348": 1798764390.9403512,
-    "3530349": 1798764140.6107168,
+    "3530349": 1798767990.083445,
     "3519993": 1798765095.7796206,
-    "3519997": 1798764140.6107168,
+    "3519997": 1798767990.083445,
     "3519992": 1798764852.3748825,
     "3502019": 1798764981.7035606,
     "3502022": 1798764340.2727668,
@@ -1226,7 +1226,7 @@
     "3546728": 1798764799.1802573,
     "3502018": 1798765095.7796206
   },
-  "proshop_broad_attempt_at": 1798767634.5017624,
+  "proshop_broad_attempt_at": 1798767985.5418222,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1250,11 +1250,11 @@
     "coverage_status": "unverified",
     "transport_status": "unavailable",
     "primary_count": 0,
-    "broad_count": 2,
-    "checked_at": "2027-01-01T01:40:37.003574+00:00",
-    "details_or_listings_count": 3
+    "broad_count": 0,
+    "checked_at": "2027-01-01T01:47:19.527595+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 3,
   "proshop_last_usable_at": "2027-01-01T01:40:43.128210+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_broad_next_index": 2
 }
