@@ -1033,10 +1033,10 @@
     },
     "proshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798770261.8261409,
-      "generic_failures": 1,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
-      "last_failure_at": "2027-01-01T02:09:21.826135+00:00",
+      "next_allowed_at": 1798771246.168075,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2027-01-01T02:25:46.168047+00:00",
       "last_success_at": "2027-01-01T02:03:45.658632+00:00"
     },
     "br": {
@@ -1073,14 +1073,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798770299.0754237,
+      "next_allowed_at": 1798770617.168339,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2027-01-01T02:20:59.075390+00:00"
+      "last_success_at": "2027-01-01T02:26:17.168307+00:00"
     }
   },
-  "updated_at": "2027-01-01T02:24:37.617715+00:00",
+  "updated_at": "2027-01-01T02:29:23.586478+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1107,7 +1107,7 @@
           "candidates": [
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html"
           ],
-          "last_checked": "2027-01-01T02:20:57.154396+00:00"
+          "last_checked": "2027-01-01T02:26:15.901942+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1117,7 +1117,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798770056.1177998,
+      "last_discovery_epoch": 1798770374.8991303,
       "last_full_discovery_epoch": 1798752341.1054857,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1215,18 +1215,18 @@
     "3502022": 1798769016.8937433,
     "3502025": 1798767637.0037942,
     "3546679": 1798764447.8603582,
-    "3546698": 1798764253.4404676,
+    "3546698": 1798770333.8872464,
     "3546717": 1798764930.084026,
     "3546719": 1798764930.084026,
     "3546720": 1798764502.834055,
-    "3546721": 1798764253.4404676,
+    "3546721": 1798770333.8872464,
     "3546722": 1798764447.8603582,
     "3546725": 1798764502.834055,
     "3546726": 1798764852.3748825,
     "3546728": 1798764799.1802573,
     "3502018": 1798765095.7796206
   },
-  "proshop_broad_attempt_at": 1798769012.4745593,
+  "proshop_broad_attempt_at": 1798770329.2752895,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1251,9 +1251,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2027-01-01T02:09:21.826096+00:00"
+    "checked_at": "2027-01-01T02:25:33.887041+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 15,
   "proshop_last_usable_at": "2027-01-01T02:03:45.658674+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_broad_next_index": 1
 }
