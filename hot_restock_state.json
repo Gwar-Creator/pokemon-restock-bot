@@ -1064,23 +1064,23 @@
       "last_success_at": "2027-01-01T12:14:18.774560+00:00"
     },
     "boozt": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-01T18:03:58.156609+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798828124.9809508,
+      "generic_failures": 2,
+      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "last_failure_at": "2027-01-01T18:23:44.980927+00:00",
       "last_success_at": "2027-01-01T18:14:34.188721+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798827592.4352078,
+      "next_allowed_at": 1798827904.7331483,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2027-01-01T18:15:52.435176+00:00"
+      "last_success_at": "2027-01-01T18:21:04.733109+00:00"
     }
   },
-  "updated_at": "2027-01-01T18:19:28.441563+00:00",
+  "updated_at": "2027-01-01T18:24:39.772270+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1107,7 +1107,7 @@
           "candidates": [
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html"
           ],
-          "last_checked": "2027-01-01T18:15:50.510079+00:00"
+          "last_checked": "2027-01-01T18:21:03.068993+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1117,7 +1117,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798827349.6682384,
+      "last_discovery_epoch": 1798827662.142544,
       "last_full_discovery_epoch": 1798817765.3794038,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
