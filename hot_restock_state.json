@@ -1032,11 +1032,11 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-02T07:38:27.896950+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798876464.9571319,
+      "generic_failures": 3,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2027-01-02T07:49:24.957103+00:00",
       "last_success_at": "2027-01-02T07:39:22.201700+00:00"
     },
     "br": {
@@ -1073,14 +1073,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798876119.1302624,
+      "next_allowed_at": 1798876422.1159294,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2027-01-02T07:44:39.130231+00:00"
+      "last_success_at": "2027-01-02T07:49:42.115893+00:00"
     }
   },
-  "updated_at": "2027-01-02T07:44:39.130277+00:00",
+  "updated_at": "2027-01-02T07:49:42.115944+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1107,7 +1107,7 @@
           "candidates": [
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html"
           ],
-          "last_checked": "2027-01-02T07:44:35.549740+00:00"
+          "last_checked": "2027-01-02T07:49:40.767714+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1117,7 +1117,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798875874.5922658,
+      "last_discovery_epoch": 1798876179.7404096,
       "last_full_discovery_epoch": 1798861187.992027,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1191,11 +1191,11 @@
     "proshop:3502025": 1798452573.0557585
   },
   "proshop_detail_checks": {
-    "3417744": 1798874354.7997797,
+    "3417744": 1798875993.1973608,
     "3447592": 1798875796.3905773,
     "3478496": 1798875281.0278606,
     "3478497": 1798875388.852863,
-    "3478498": 1798874299.6659682,
+    "3478498": 1798875938.4232514,
     "3519999": 1798875281.0278606,
     "3530350": 1798875552.458843,
     "3530351": 1798875442.6076975,
@@ -1204,13 +1204,13 @@
     "3421827": 1798875210.547473,
     "3447590": 1798874947.9623528,
     "3478501": 1798875796.3905773,
-    "3502023": 1798875100.397822,
+    "3502023": 1798876156.5907602,
     "3519996": 1798875155.410185,
     "3530348": 1798875334.0446837,
     "3530349": 1798875442.6076975,
     "3519993": 1798875210.547473,
     "3519997": 1798875334.0446837,
-    "3519992": 1798874947.9623528,
+    "3519992": 1798876156.5907602,
     "3502019": 1798875740.6311405,
     "3502022": 1798875388.852863,
     "3502025": 1798875100.397822,
@@ -1220,13 +1220,13 @@
     "3546719": 1798875637.2698777,
     "3546720": 1798875852.4831357,
     "3546721": 1798875687.513377,
-    "3546722": 1798874299.6659682,
-    "3546725": 1798874354.7997797,
+    "3546722": 1798875938.4232514,
+    "3546725": 1798875993.1973608,
     "3546726": 1798875740.6311405,
     "3546728": 1798875499.0001001,
     "3502018": 1798875155.410185
   },
-  "proshop_broad_attempt_at": 1798875632.616081,
+  "proshop_broad_attempt_at": 1798875936.5728858,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1251,10 +1251,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2027-01-02T07:44:12.483048+00:00",
-    "details_or_listings_count": 1
+    "checked_at": "2027-01-02T07:49:16.590695+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 1,
   "proshop_last_usable_at": "2027-01-02T07:44:19.871200+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_broad_next_index": 2
 }
