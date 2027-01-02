@@ -91623,7 +91623,7 @@
         "last_seen": "2026-12-26T09:04:31.535604+01:00"
       }
     },
-    "updated_at": "2027-01-02T07:48:11.461926+01:00"
+    "updated_at": "2027-01-02T07:52:58.734242+01:00"
   },
   "_elgiganten_key_cache": {
     "api_key": null,
@@ -104337,12 +104337,12 @@
       },
       "LORCANA|BOOSTER PACK|EN|hyperia city": {
         "name": "Hyperia City",
-        "current_best": 59.0,
+        "current_best": 55.0,
         "current_shops": [
-          "ROGERZ"
+          "ANDCARDS"
         ],
-        "current_shop": "ROGERZ",
-        "current_url": "https://rogerz.dk/products/disney-lorcana-hyperia-city-booster-pack",
+        "current_shop": "ANDCARDS",
+        "current_url": "https://www.andcards.dk/vare/disney-lorcana-hyperia-city-booster-pack/",
         "historical_low": 39.0,
         "historical_low_shops": [
           "HALMES HULE"
@@ -104350,23 +104350,24 @@
         "historical_low_date": "2026-11-30",
         "historical_low_url": "https://halmeshule.dk/products/lorcana-hyperia-city-set-14-booster-pack",
         "first_seen": "2026-10-09T10:22:47.520800+02:00",
-        "last_seen": "2027-01-02T07:48:11.534502+01:00",
+        "last_seen": "2027-01-02T07:52:58.809760+01:00",
         "baseline_price": 65.0,
         "observation_days": 79,
         "last_observation_date": "2027-01-02",
-        "price_changes": 3912,
-        "previous_best": 55.0,
-        "last_change_pct": 7.272727272727275,
+        "price_changes": 3913,
+        "previous_best": 59.0,
+        "last_change_pct": -6.779661016949157,
         "last_change_date": "2027-01-02"
       },
       "LORCANA|SLEEVED BOOSTER|EN|hyperia city pack": {
         "name": "Hyperia City Pack",
         "current_best": 70.0,
         "current_shops": [
+          "ANDCARDS",
           "EPIC PANDA"
         ],
-        "current_shop": "EPIC PANDA",
-        "current_url": "https://epicpanda.dk/shop/hyperia-city-sleeved-booster-pack-disney-lorcana-38387p.html",
+        "current_shop": "ANDCARDS",
+        "current_url": "https://www.andcards.dk/vare/disney-lorcana-hyperia-city-sleeved-booster-pack/",
         "historical_low": 70.0,
         "historical_low_shops": [
           "ANDCARDS"
@@ -104374,7 +104375,7 @@
         "historical_low_date": "2026-10-17",
         "historical_low_url": "https://www.andcards.dk/vare/disney-lorcana-hyperia-city-sleeved-booster-pack/",
         "first_seen": "2026-10-09T10:58:02.318979+02:00",
-        "last_seen": "2027-01-02T07:48:11.534502+01:00",
+        "last_seen": "2027-01-02T07:52:58.809760+01:00",
         "baseline_price": 75.0,
         "observation_days": 75,
         "last_observation_date": "2027-01-02",
@@ -107304,17 +107305,17 @@
   "_source_health": {
     "coolshop": {
       "status": "failed",
-      "last_attempt": "2027-01-02T06:46:26.423032+00:00",
+      "last_attempt": "2027-01-02T06:51:34.857613+00:00",
       "last_success": "2026-11-24T14:41:52.970565+00:00",
       "last_count": 48,
       "observed_count": null,
-      "consecutive_failures": 10673,
+      "consecutive_failures": 10674,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search"
     },
     "proshop": {
       "status": "failed",
-      "last_attempt": "2027-01-02T06:46:26.766388+00:00",
-      "consecutive_failures": 1,
+      "last_attempt": "2027-01-02T06:51:35.024583+00:00",
+      "consecutive_failures": 2,
       "last_error": "Proshop utilgængelig (Jina Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort; pokemon-kort: HTTP 403; Pokemon fallback: HTTP 403)",
       "observed_count": null,
       "last_success": "2027-01-02T06:41:06.674855+00:00",
@@ -107413,29 +107414,29 @@
     },
     "nostalgic": {
       "status": "failed",
-      "last_attempt": "2027-01-02T06:46:59.963175+00:00",
+      "last_attempt": "2027-01-02T06:52:06.033943+00:00",
       "last_success": "2027-01-02T06:07:06.388867+00:00",
       "last_count": 45,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://nostalgiccollectibles.dk/wp-json/wc/store/v1/products?category=15&per_page=100&page=1&orderby=id&order=desc"
     },
     "andcards": {
-      "status": "failed",
-      "last_attempt": "2027-01-02T06:47:34.669255+00:00",
-      "last_success": "2027-01-02T06:32:13.921015+00:00",
+      "status": "ok",
+      "last_attempt": "2027-01-02T06:52:21.995002+00:00",
+      "last_success": "2027-01-02T06:52:21.995017+00:00",
       "last_count": 223,
-      "observed_count": null,
-      "consecutive_failures": 1,
-      "last_error": "429 Client Error: Too Many Requests for url: https://www.andcards.dk/wp-json/wc/store/v1/products?category=21&per_page=100&page=11&orderby=id&order=desc"
+      "observed_count": 223,
+      "consecutive_failures": 0,
+      "last_error": ""
     },
     "pokecards": {
       "status": "failed",
-      "last_attempt": "2027-01-02T06:47:35.530251+00:00",
+      "last_attempt": "2027-01-02T06:52:22.776521+00:00",
       "last_success": "2027-01-02T06:07:49.842135+00:00",
       "last_count": 1001,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://pokecards.dk/wp-json/wc/store/v1/products?category=16&per_page=100&page=1&orderby=id&order=desc"
     },
     "epicpanda": {
@@ -107458,11 +107459,11 @@
     },
     "nextlevel": {
       "status": "failed",
-      "last_attempt": "2027-01-02T06:48:10.650453+00:00",
+      "last_attempt": "2027-01-02T06:52:57.879800+00:00",
       "last_success": "2027-01-02T06:09:24.468036+00:00",
       "last_count": 27,
       "observed_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "mistænkeligt lavt produktantal: 0 < 5"
     },
     "symbizon": {
@@ -107530,11 +107531,11 @@
     },
     "pokemonsdk": {
       "status": "failed",
-      "last_attempt": "2027-01-02T06:47:36.767044+00:00",
+      "last_attempt": "2027-01-02T06:52:24.001661+00:00",
       "last_success": "2027-01-02T06:07:58.016588+00:00",
       "last_count": 822,
       "observed_count": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "403 Client Error: Forbidden for url: https://www.pokemons.dk/wp-json/wc/store/v1/products?search=booster&per_page=100&page=1&orderby=id&order=desc"
     },
     "pocketmonster": {
@@ -107618,8 +107619,8 @@
     },
     "pokemonportalen": {
       "status": "failed",
-      "last_attempt": "2027-01-02T06:47:47.463138+00:00",
-      "consecutive_failures": 12360,
+      "last_attempt": "2027-01-02T06:52:35.077785+00:00",
+      "consecutive_failures": 12361,
       "last_error": "mistænkeligt lavt produktantal: 0 < 10",
       "observed_count": 0,
       "last_success": "2026-11-18T21:57:31.988646+00:00",
@@ -107627,8 +107628,8 @@
     },
     "tcgbruus": {
       "status": "failed",
-      "last_attempt": "2027-01-02T06:47:49.279146+00:00",
-      "consecutive_failures": 18935,
+      "last_attempt": "2027-01-02T06:52:36.454124+00:00",
+      "consecutive_failures": 18936,
       "last_error": "mistænkeligt lavt produktantal: 3 < 5",
       "observed_count": 3,
       "last_success": "2026-10-26T15:12:41.350111+00:00",
@@ -107652,11 +107653,11 @@
     },
     "kelz0r": {
       "status": "failed",
-      "last_attempt": "2027-01-02T06:47:53.575950+00:00",
+      "last_attempt": "2027-01-02T06:52:40.495474+00:00",
       "last_success": "2027-01-02T06:09:06.864561+00:00",
       "last_count": 2273,
       "observed_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "mistænkeligt lavt produktantal: 0 < 20"
     },
     "faraos": {
@@ -121799,7 +121800,7 @@
     "fff940439ebc8fbda0afe0b985ab8c51",
     "fffcef15b6da7fe5087a520dad6f7197"
   ],
-  "_last_full_scan_epoch": 1798872491,
+  "_last_full_scan_epoch": 1798872778,
   "proshop_detail_checks": {
     "3417744": 1798866660.6228826,
     "3447592": 1798867573.7294767,
