@@ -1025,10 +1025,10 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798903448.7875912,
-      "generic_failures": 3482,
+      "next_allowed_at": 1798904368.2691517,
+      "generic_failures": 3483,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2027-01-02T15:09:08.787565+00:00",
+      "last_failure_at": "2027-01-02T15:24:28.269132+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
@@ -1064,23 +1064,23 @@
       "last_success_at": "2027-01-02T15:04:37.698048+00:00"
     },
     "boozt": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-02T13:48:47.304705+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798903726.7551394,
+      "generic_failures": 2,
+      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "last_failure_at": "2027-01-02T15:23:46.755119+00:00",
       "last_success_at": "2027-01-02T13:59:19.307225+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798903196.8499472,
+      "next_allowed_at": 1798903506.0458772,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2027-01-02T15:15:56.849913+00:00"
+      "last_success_at": "2027-01-02T15:21:06.045842+00:00"
     }
   },
-  "updated_at": "2027-01-02T15:19:28.387324+00:00",
+  "updated_at": "2027-01-02T15:24:42.079173+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1107,7 +1107,7 @@
           "candidates": [
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html"
           ],
-          "last_checked": "2027-01-02T15:15:55.282267+00:00"
+          "last_checked": "2027-01-02T15:21:04.641968+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1117,7 +1117,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798902953.9611676,
+      "last_discovery_epoch": 1798903263.419954,
       "last_full_discovery_epoch": 1798882847.7947047,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
