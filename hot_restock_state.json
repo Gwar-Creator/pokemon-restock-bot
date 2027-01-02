@@ -226,7 +226,7 @@
         "price": null,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2-pack-Booster/3478497",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3502023": {
         "name": "Pokemon TCG Sylveon/Greninja ex Box 30th Celebration - assorted",
@@ -1032,12 +1032,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-02T00:49:31.328838+00:00",
-      "last_success_at": "2027-01-02T00:59:16.881056+00:00"
+      "backoff_level": 1,
+      "next_allowed_at": 1798851995.0243223,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2027-01-02T01:04:35.024294+00:00",
+      "last_success_at": "2027-01-02T01:02:42.569267+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1073,14 +1073,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798851595.805714,
+      "next_allowed_at": 1798851920.7600296,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2027-01-02T00:55:55.805676+00:00"
+      "last_success_at": "2027-01-02T01:01:20.759999+00:00"
     }
   },
-  "updated_at": "2027-01-02T00:59:30.737447+00:00",
+  "updated_at": "2027-01-02T01:05:00.743105+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1107,7 +1107,7 @@
           "candidates": [
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html"
           ],
-          "last_checked": "2027-01-02T00:55:54.157151+00:00"
+          "last_checked": "2027-01-02T01:01:19.253707+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1117,7 +1117,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798851353.2978337,
+      "last_discovery_epoch": 1798851678.4249895,
       "last_full_discovery_epoch": 1798839412.399634,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1192,14 +1192,14 @@
   },
   "proshop_detail_checks": {
     "3417744": 1798850550.1600826,
-    "3447592": 1798850252.40528,
+    "3447592": 1798851812.008187,
     "3478496": 1798850785.5134857,
     "3478497": 1798851548.4634957,
-    "3478498": 1798850310.4477868,
+    "3478498": 1798851865.9921665,
     "3519999": 1798850955.1960049,
-    "3530350": 1798849949.824995,
-    "3530351": 1798850205.5066586,
-    "3530352": 1798850205.5066586,
+    "3530350": 1798851650.2474647,
+    "3530351": 1798851753.6048574,
+    "3530352": 1798851753.6048574,
     "3530353": 1798850362.5067546,
     "3421827": 1798850730.318995,
     "3447590": 1798851331.3103974,
@@ -1211,22 +1211,22 @@
     "3519993": 1798850730.318995,
     "3519997": 1798851331.3103974,
     "3519992": 1798850489.523331,
-    "3502019": 1798850310.4477868,
+    "3502019": 1798851865.9921665,
     "3502022": 1798851493.5908983,
     "3502025": 1798850598.4258804,
     "3546679": 1798850362.5067546,
     "3546698": 1798850955.1960049,
-    "3546717": 1798849751.5248272,
-    "3546719": 1798850007.2085462,
+    "3546717": 1798851650.2474647,
+    "3546719": 1798851700.9283702,
     "3546720": 1798850434.3340452,
-    "3546721": 1798850007.2085462,
+    "3546721": 1798851700.9283702,
     "3546722": 1798850434.3340452,
     "3546725": 1798850654.8833532,
-    "3546726": 1798850252.40528,
+    "3546726": 1798851812.008187,
     "3546728": 1798850785.5134857,
     "3502018": 1798850654.8833532
   },
-  "proshop_broad_attempt_at": 1798851328.877031,
+  "proshop_broad_attempt_at": 1798851646.152094,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1246,15 +1246,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 15,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2027-01-02T00:59:08.463372+00:00",
-    "details_or_listings_count": 16
+    "checked_at": "2027-01-02T01:04:25.992074+00:00",
+    "details_or_listings_count": 0
   },
-  "proshop_last_usable_count": 16,
-  "proshop_last_usable_at": "2027-01-02T00:59:16.881090+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_count": 15,
+  "proshop_last_usable_at": "2027-01-02T01:02:42.569297+00:00",
+  "proshop_broad_next_index": 2
 }
