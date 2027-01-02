@@ -1032,12 +1032,12 @@
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-02T18:02:40.080195+00:00",
-      "last_success_at": "2027-01-02T18:04:43.169958+00:00"
+      "backoff_level": 1,
+      "next_allowed_at": 1798913476.882886,
+      "generic_failures": 2,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2027-01-02T18:09:16.882853+00:00",
+      "last_success_at": "2027-01-02T18:07:24.702204+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1073,14 +1073,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798913106.0920928,
+      "next_allowed_at": 1798913399.5030253,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2027-01-02T18:01:06.092058+00:00"
+      "last_success_at": "2027-01-02T18:05:59.502992+00:00"
     }
   },
-  "updated_at": "2027-01-02T18:05:00.609669+00:00",
+  "updated_at": "2027-01-02T18:09:34.140452+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1107,7 +1107,7 @@
           "candidates": [
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html"
           ],
-          "last_checked": "2027-01-02T18:01:04.786272+00:00"
+          "last_checked": "2027-01-02T18:05:58.174800+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1117,7 +1117,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798912864.0812683,
+      "last_discovery_epoch": 1798913157.3776093,
       "last_full_discovery_epoch": 1798904483.602768,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1194,25 +1194,25 @@
     "3417744": 1798912530.7342212,
     "3447592": 1798912582.9261587,
     "3478496": 1798913074.8313117,
-    "3478497": 1798912095.7432125,
+    "3478497": 1798913180.670436,
     "3478498": 1798912637.598864,
-    "3519999": 1798912095.7432125,
-    "3530350": 1798912361.5840962,
-    "3530351": 1798912247.146138,
-    "3530352": 1798912304.9134593,
+    "3519999": 1798913180.670436,
+    "3530350": 1798913348.2729254,
+    "3530351": 1798913235.7256339,
+    "3530352": 1798913293.327872,
     "3530353": 1798912842.9864933,
     "3421827": 1798913006.8172226,
     "3447590": 1798912582.9261587,
     "3478501": 1798912530.7342212,
     "3502023": 1798912637.598864,
     "3519996": 1798912842.9864933,
-    "3530348": 1798912247.146138,
-    "3530349": 1798912361.5840962,
-    "3519993": 1798911741.403403,
-    "3519997": 1798911741.403403,
+    "3530348": 1798913235.7256339,
+    "3530349": 1798913348.2729254,
+    "3519993": 1798913128.602517,
+    "3519997": 1798913128.602517,
     "3519992": 1798912695.1306288,
     "3502019": 1798912416.4564102,
-    "3502022": 1798912304.9134593,
+    "3502022": 1798913293.327872,
     "3502025": 1798912695.1306288,
     "3546679": 1798912897.5533586,
     "3546698": 1798912469.979721,
@@ -1246,15 +1246,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 15,
-    "broad_count": 4,
-    "checked_at": "2027-01-02T18:04:34.831211+00:00",
-    "details_or_listings_count": 15
+    "transport_status": "unavailable",
+    "primary_count": 0,
+    "broad_count": 0,
+    "checked_at": "2027-01-02T18:09:08.272849+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 15,
-  "proshop_last_usable_at": "2027-01-02T18:04:43.169988+00:00",
+  "proshop_last_usable_at": "2027-01-02T18:07:24.702233+00:00",
   "proshop_broad_next_index": 0
 }
