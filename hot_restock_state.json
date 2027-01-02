@@ -226,7 +226,7 @@
         "price": 329.0,
         "stock": "UDSOLGT",
         "url": "https://www.proshop.dk/Pokemon/Pokemon-TCG-2024-World-Championships-Deck/3421827",
-        "fetch_via": "jina_verified_detail"
+        "fetch_via": "preserved_previous_scan"
       },
       "3519996": {
         "name": "Pokemon TCG Ultra Premium Collection 30th Celebration - assorted",
@@ -1025,19 +1025,19 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798855054.058787,
-      "generic_failures": 3430,
+      "next_allowed_at": 1798855987.360427,
+      "generic_failures": 3431,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2027-01-02T01:42:34.058763+00:00",
+      "last_failure_at": "2027-01-02T01:58:07.360397+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798855002.0820749,
-      "generic_failures": 1,
-      "last_error": "Proshop Reader temporarily blocked: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.proshop.dk/pokemon-kort",
+      "backoff_level": 1,
+      "next_allowed_at": 1798855163.5063717,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2027-01-02T01:51:42.082065+00:00",
-      "last_success_at": "2027-01-02T01:49:17.594323+00:00"
+      "last_success_at": "2027-01-02T01:57:23.506350+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1064,23 +1064,23 @@
       "last_success_at": "2027-01-02T01:24:30.718931+00:00"
     },
     "boozt": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798855015.7124333,
-      "generic_failures": 1,
-      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "backoff_level": 1,
+      "next_allowed_at": 1798855181.2790287,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2027-01-02T01:51:55.712411+00:00",
-      "last_success_at": "2027-01-02T01:49:33.239793+00:00"
+      "last_success_at": "2027-01-02T01:57:41.279010+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798854905.9839659,
+      "next_allowed_at": 1798855179.0624442,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2027-01-02T01:51:05.983927+00:00"
+      "last_success_at": "2027-01-02T01:55:39.062407+00:00"
     }
   },
-  "updated_at": "2027-01-02T01:54:40.525473+00:00",
+  "updated_at": "2027-01-02T01:59:17.533269+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1107,7 +1107,7 @@
           "candidates": [
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html"
           ],
-          "last_checked": "2027-01-02T01:51:04.551171+00:00"
+          "last_checked": "2027-01-02T01:55:37.726689+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1117,7 +1117,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798854663.5910118,
+      "last_discovery_epoch": 1798854936.94581,
       "last_full_discovery_epoch": 1798839412.399634,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1193,10 +1193,10 @@
   "proshop_detail_checks": {
     "3417744": 1798853743.903876,
     "3447592": 1798851812.008187,
-    "3478496": 1798850785.5134857,
+    "3478496": 1798855035.7630157,
     "3478497": 1798851548.4634957,
     "3478498": 1798851865.9921665,
-    "3519999": 1798850955.1960049,
+    "3519999": 1798855035.7630157,
     "3530350": 1798851650.2474647,
     "3530351": 1798851753.6048574,
     "3530352": 1798851753.6048574,
@@ -1226,7 +1226,7 @@
     "3546728": 1798850785.5134857,
     "3502018": 1798853951.725397
   },
-  "proshop_broad_attempt_at": 1798854547.8190038,
+  "proshop_broad_attempt_at": 1798855034.180816,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1246,14 +1246,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "degraded",
+    "status": "ok",
     "coverage_status": "unverified",
-    "transport_status": "unavailable",
-    "primary_count": 0,
+    "transport_status": "available",
+    "primary_count": 15,
     "broad_count": 0,
-    "checked_at": "2027-01-02T01:51:42.082002+00:00"
+    "checked_at": "2027-01-02T01:57:15.762785+00:00",
+    "details_or_listings_count": 15
   },
-  "proshop_last_usable_count": 16,
-  "proshop_last_usable_at": "2027-01-02T01:49:17.594394+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_count": 15,
+  "proshop_last_usable_at": "2027-01-02T01:57:23.506396+00:00",
+  "proshop_broad_next_index": 2
 }
