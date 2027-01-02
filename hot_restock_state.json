@@ -1025,42 +1025,42 @@
   "source_controls": {
     "coolshop": {
       "backoff_level": 3,
-      "next_allowed_at": 1798852282.1348293,
-      "generic_failures": 3427,
+      "next_allowed_at": 1798853235.1871455,
+      "generic_failures": 3428,
       "last_error": "403 Client Error: Forbidden for url: https://www.coolshop.dk/api/search",
-      "last_failure_at": "2027-01-02T00:56:22.134799+00:00",
+      "last_failure_at": "2027-01-02T01:12:15.187128+00:00",
       "last_success_at": "2026-11-24T19:13:25.061152+00:00"
     },
     "proshop": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798852357.0403352,
-      "generic_failures": 3,
+      "backoff_level": 3,
+      "next_allowed_at": 1798853308.1690392,
+      "generic_failures": 4,
       "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
-      "last_failure_at": "2027-01-02T01:07:37.040298+00:00",
+      "last_failure_at": "2027-01-02T01:13:28.169021+00:00",
       "last_success_at": "2027-01-02T01:02:42.569267+00:00"
     },
     "br": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-01T21:09:07.173767+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798852708.1893816,
+      "generic_failures": 3,
+      "last_error": "404 Client Error: Not Found for url: https://www.br.dk/",
+      "last_failure_at": "2027-01-02T01:13:28.189370+00:00",
       "last_success_at": "2027-01-01T21:19:09.019698+00:00"
     },
     "bilka": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-01T21:09:07.198228+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798852708.216816,
+      "generic_failures": 3,
+      "last_error": "404 Client Error: Not Found for url: https://www.bilka.dk/",
+      "last_failure_at": "2027-01-02T01:13:28.216804+00:00",
       "last_success_at": "2027-01-01T21:19:11.318520+00:00"
     },
     "foetex": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-01T21:09:07.465626+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798852708.2361047,
+      "generic_failures": 3,
+      "last_error": "404 Client Error: Not Found for url: https://www.foetex.dk/",
+      "last_failure_at": "2027-01-02T01:13:28.236093+00:00",
       "last_success_at": "2027-01-01T21:19:15.361101+00:00"
     },
     "boozt": {
@@ -1073,14 +1073,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798852188.8015058,
+      "next_allowed_at": 1798852475.4853806,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2027-01-02T01:05:48.801469+00:00"
+      "last_success_at": "2027-01-02T01:10:35.485349+00:00"
     }
   },
-  "updated_at": "2027-01-02T01:09:21.964474+00:00",
+  "updated_at": "2027-01-02T01:14:10.505527+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1107,7 +1107,7 @@
           "candidates": [
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html"
           ],
-          "last_checked": "2027-01-02T01:05:47.054377+00:00"
+          "last_checked": "2027-01-02T01:10:34.194920+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1117,7 +1117,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798851945.8886487,
+      "last_discovery_epoch": 1798852233.4073966,
       "last_full_discovery_epoch": 1798839412.399634,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1218,15 +1218,15 @@
     "3546698": 1798850955.1960049,
     "3546717": 1798851650.2474647,
     "3546719": 1798851700.9283702,
-    "3546720": 1798850434.3340452,
+    "3546720": 1798852398.793556,
     "3546721": 1798851700.9283702,
-    "3546722": 1798850434.3340452,
+    "3546722": 1798852398.793556,
     "3546725": 1798850654.8833532,
     "3546726": 1798851812.008187,
     "3546728": 1798850785.5134857,
     "3502018": 1798850654.8833532
   },
-  "proshop_broad_attempt_at": 1798852041.1796196,
+  "proshop_broad_attempt_at": 1798852394.4068244,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1251,10 +1251,10 @@
     "transport_status": "unavailable",
     "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2027-01-02T01:07:24.741976+00:00",
+    "checked_at": "2027-01-02T01:13:18.793369+00:00",
     "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 15,
   "proshop_last_usable_at": "2027-01-02T01:02:42.569297+00:00",
-  "proshop_broad_next_index": 0
+  "proshop_broad_next_index": 1
 }
