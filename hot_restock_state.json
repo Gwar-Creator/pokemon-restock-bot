@@ -1040,47 +1040,47 @@
       "last_success_at": "2027-01-02T11:09:29.147084+00:00"
     },
     "br": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-02T08:24:17.967535+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798893056.9258902,
+      "generic_failures": 3,
+      "last_error": "404 Client Error: Not Found for url: https://www.br.dk/",
+      "last_failure_at": "2027-01-02T12:25:56.925871+00:00",
       "last_success_at": "2027-01-02T08:34:19.744451+00:00"
     },
     "bilka": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-02T08:24:17.989333+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798893056.9491196,
+      "generic_failures": 3,
+      "last_error": "404 Client Error: Not Found for url: https://www.bilka.dk/",
+      "last_failure_at": "2027-01-02T12:25:56.949108+00:00",
       "last_success_at": "2027-01-02T08:34:22.404850+00:00"
     },
     "foetex": {
-      "backoff_level": 0,
-      "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-02T08:24:18.010613+00:00",
+      "backoff_level": 2,
+      "next_allowed_at": 1798893056.9681852,
+      "generic_failures": 3,
+      "last_error": "404 Client Error: Not Found for url: https://www.foetex.dk/",
+      "last_failure_at": "2027-01-02T12:25:56.968173+00:00",
       "last_success_at": "2027-01-02T08:34:27.139008+00:00"
     },
     "boozt": {
-      "backoff_level": 2,
-      "next_allowed_at": 1798892593.4849362,
-      "generic_failures": 2,
-      "last_error": "BOOZT fejlede: Reader: 401 Client Error: Unauthorized for url: https://r.jina.ai/https://www.boozt.com/dk/da/pokemon-trading-cards/born | direct: 429 Client Error: Too Many Requests for url: https://www.boozt.com/dk/da/pokemon-trading-cards/born",
+      "backoff_level": 1,
+      "next_allowed_at": 1798892773.6082463,
+      "generic_failures": 0,
+      "last_error": null,
       "last_failure_at": "2027-01-02T12:18:13.484916+00:00",
-      "last_success_at": "2027-01-02T12:04:59.643832+00:00"
+      "last_success_at": "2027-01-02T12:24:13.608229+00:00"
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798892535.7225783,
+      "next_allowed_at": 1798892779.5950074,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2027-01-02T12:18:15.722545+00:00"
+      "last_success_at": "2027-01-02T12:22:19.594974+00:00"
     }
   },
-  "updated_at": "2027-01-02T12:21:56.741098+00:00",
+  "updated_at": "2027-01-02T12:25:56.968483+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1107,7 +1107,7 @@
           "candidates": [
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html"
           ],
-          "last_checked": "2027-01-02T12:18:14.429528+00:00"
+          "last_checked": "2027-01-02T12:22:18.071977+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1117,7 +1117,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798892293.4858427,
+      "last_discovery_epoch": 1798892537.4022691,
       "last_full_discovery_epoch": 1798882847.7947047,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
