@@ -1034,10 +1034,10 @@
     "proshop": {
       "backoff_level": 0,
       "next_allowed_at": 0.0,
-      "generic_failures": 0,
-      "last_error": null,
-      "last_failure_at": "2027-01-02T18:12:32.287794+00:00",
-      "last_success_at": "2027-01-02T18:14:15.212135+00:00"
+      "generic_failures": 1,
+      "last_error": "Proshop has neither fresh catalogue cards nor verified SKU details | primary Reader: Jina Reader returned too little raw Proshop data (0 product links)",
+      "last_failure_at": "2027-01-02T18:19:22.480956+00:00",
+      "last_success_at": "2027-01-02T18:18:20.374396+00:00"
     },
     "br": {
       "backoff_level": 0,
@@ -1073,14 +1073,14 @@
     },
     "magasin": {
       "backoff_level": 0,
-      "next_allowed_at": 1798913683.2064464,
+      "next_allowed_at": 1798914001.2270546,
       "generic_failures": 0,
       "last_error": null,
       "last_failure_at": "2026-12-21T23:10:06.699139+00:00",
-      "last_success_at": "2027-01-02T18:10:43.206410+00:00"
+      "last_success_at": "2027-01-02T18:16:01.227021+00:00"
     }
   },
-  "updated_at": "2027-01-02T18:14:28.236962+00:00",
+  "updated_at": "2027-01-02T18:19:38.595128+00:00",
   "proshop_discovery_version": 6,
   "retail_discovery_versions": {
     "boozt": 4,
@@ -1107,7 +1107,7 @@
           "candidates": [
             "https://www.magasin.dk/poke-battle-decks-30th-2/BTYW42-0008.html"
           ],
-          "last_checked": "2027-01-02T18:10:41.866266+00:00"
+          "last_checked": "2027-01-02T18:15:59.350608+00:00"
         },
         "https://www.magasin.dk/sitemap_3-product.xml": {
           "etag": "",
@@ -1117,7 +1117,7 @@
         }
       },
       "initialized": true,
-      "last_discovery_epoch": 1798913441.2167232,
+      "last_discovery_epoch": 1798913758.6176958,
       "last_full_discovery_epoch": 1798904483.602768,
       "product_sitemaps": [
         "https://www.magasin.dk/sitemap_0-product.xml",
@@ -1195,38 +1195,38 @@
     "3447592": 1798913648.2034125,
     "3478496": 1798913074.8313117,
     "3478497": 1798913180.670436,
-    "3478498": 1798912637.598864,
+    "3478498": 1798913732.5314238,
     "3519999": 1798913180.670436,
     "3530350": 1798913348.2729254,
     "3530351": 1798913235.7256339,
     "3530352": 1798913293.327872,
-    "3530353": 1798912842.9864933,
+    "3530353": 1798913951.8944354,
     "3421827": 1798913006.8172226,
     "3447590": 1798913648.2034125,
     "3478501": 1798913593.9333427,
-    "3502023": 1798912637.598864,
-    "3519996": 1798912842.9864933,
+    "3502023": 1798913732.5314238,
+    "3519996": 1798913894.445975,
     "3530348": 1798913235.7256339,
     "3530349": 1798913348.2729254,
     "3519993": 1798913128.602517,
     "3519997": 1798913128.602517,
-    "3519992": 1798912695.1306288,
+    "3519992": 1798913784.2766862,
     "3502019": 1798913492.522686,
     "3502022": 1798913293.327872,
-    "3502025": 1798912695.1306288,
-    "3546679": 1798912897.5533586,
+    "3502025": 1798913784.2766862,
+    "3546679": 1798913951.8944354,
     "3546698": 1798913542.8720753,
     "3546717": 1798913542.8720753,
-    "3546719": 1798912755.3079736,
+    "3546719": 1798913844.6311913,
     "3546720": 1798912951.8911562,
     "3546721": 1798912897.5533586,
     "3546722": 1798912951.8911562,
     "3546725": 1798913006.8172226,
     "3546726": 1798913492.522686,
-    "3546728": 1798912755.3079736,
+    "3546728": 1798913844.6311913,
     "3502018": 1798913074.8313117
   },
-  "proshop_broad_attempt_at": 1798913485.2358506,
+  "proshop_broad_attempt_at": 1798913842.9850056,
   "proshop_radar_alerts": {
     "3519996:BESTILLINGSVARE": 1795757061.9851942,
     "3519997:BESTILLINGSVARE": 1795095861.5824559,
@@ -1246,15 +1246,15 @@
   ],
   "proshop_broad_discovery_version": 1,
   "proshop_primary_health": {
-    "status": "ok",
+    "status": "degraded",
     "coverage_status": "unverified",
-    "transport_status": "available",
-    "primary_count": 15,
+    "transport_status": "unavailable",
+    "primary_count": 0,
     "broad_count": 0,
-    "checked_at": "2027-01-02T18:14:08.203316+00:00",
-    "details_or_listings_count": 15
+    "checked_at": "2027-01-02T18:19:11.894343+00:00",
+    "details_or_listings_count": 0
   },
   "proshop_last_usable_count": 15,
-  "proshop_last_usable_at": "2027-01-02T18:14:15.212164+00:00",
-  "proshop_broad_next_index": 1
+  "proshop_last_usable_at": "2027-01-02T18:18:20.374431+00:00",
+  "proshop_broad_next_index": 2
 }
